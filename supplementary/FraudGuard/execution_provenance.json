@@ -16,7 +16,7 @@
   ],
   "evidence_basis": "Downloaded executed notebook and matching saved results; hosted execution confirmed by coordinating chat.",
   "canvas_submission": "Submitted to Canvas by the main chat on December 6, 2026 at 2:27 p.m. Central; the receipt contains all three required files. No Canvas action was performed by this portfolio chat.",
-  "portfolio_publication": "Repository created by main chat; upload and anonymous-access verification pending",
+  "portfolio_publication": "VERIFIED PUBLIC: main-chat anonymous HTTPS clone and exact SHA-256 equality for the 357-file base snapshot at the recorded commit. Later document revisions are outside that historical snapshot.",
   "submission_status": {
     "project": "FraudGuard final",
     "status": "Submitted to Canvas by the main chat",
@@ -30,5 +30,6 @@
       "FraudGuard_Supplementary_Evidence.zip"
     ]
   },
-  "portfolio_repository_url": "https://github.com/HonestAbeLabs/applied-ai-coursework-2026"
+  "portfolio_repository_url": "https://github.com/HonestAbeLabs/applied-ai-coursework-2026",
+  "verified_publication_commit": "420cb4060305aa90dee089e66b2da2ca535d9f08"
 }
