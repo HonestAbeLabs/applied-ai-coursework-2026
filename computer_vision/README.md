@@ -19,10 +19,10 @@ The SVM experiment separates model selection from final testing and reports wher
 
 The selected projects are documented from existing work. Additional assignments may be incorporated after their notebooks, outputs, and reflections pass review; unfinished placeholders are not presented as completed projects here.
 
-Labs09–11 reflect completed clean Colab CPU runs from November 15, 2026. Their cloud results replace earlier local measurements; personal review and publication remain pending. Lab10’s missing runtime CSVs are explicitly documented and are not reconstructed from old local data.
+Labs09–11 reflect completed clean Colab CPU runs from November 15, 2026. Their cloud results replace earlier local measurements; personal review remains pending; the course files are included in the verified public repository. Lab10’s missing runtime CSVs are explicitly documented and are not reconstructed from old local data.
 
 ## Final system
 
-[Waste Classification Recycling Helper](final_waste_classifier/README.md) adds a completed December 6 classifier, local upload app, saved checkpoint and measured failures. Test accuracy is 329/381 (86.35%), macro F1 0.84293. CPU app median inference is 33.659 ms, excluding startup and browser/HTTP overhead. Public publication and narrated demonstration remain pending. The source explicitly credits the earlier proposal author and substantial AI assistance.
+[Waste Classification Recycling Helper](final_waste_classifier/README.md) adds a completed December 6 classifier, local upload app, saved checkpoint and measured failures. Test accuracy is 329/381 (86.35%), macro F1 0.84293. CPU app median inference is 33.659 ms, excluding startup and browser/HTTP overhead. The standalone final-project repository is verified public; the narrated demonstration remains pending. The source explicitly credits the earlier proposal author and substantial AI assistance.
 
-Shared repository course path: [computer_vision](https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/computer_vision). The repository has been created; this main-branch folder awaits upload and anonymous-access verification.
+Shared repository course path: [computer_vision](https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/computer_vision). The course folder is included in the verified public base snapshot, anonymously cloned and hash-matched by the main chat on December 6, 2026.
