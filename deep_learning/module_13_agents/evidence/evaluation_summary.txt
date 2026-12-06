@@ -1,0 +1,31 @@
+{
+  "passed": 18,
+  "total": 18,
+  "median_latency_ms": 0.5378124988055788,
+  "max_latency_ms": 2.3141249985201284
+}
+{
+  "description": "30 seeds, 300 interactions each; invented stationary Bernoulli usefulness rewards; not a user study.",
+  "reward_probabilities": {
+    "concise": 0.25,
+    "worked_example": 0.85,
+    "quiz": 0.45
+  },
+  "mean_ucb_reward": 0.7705555555555555,
+  "mean_fixed_reward": 0.25322222222222224,
+  "mean_uniform_reward": 0.52,
+  "mean_oracle_reward": 0.8476666666666667,
+  "mean_paired_improvement": 0.5173333333333333,
+  "paired_approx_95pct_ci": [
+    0.5058605355427194,
+    0.5288061311239473
+  ],
+  "early_best_action_share": 0.6473333333333333,
+  "late_best_action_share": 0.9146666666666666,
+  "final_greedy_best_count": 30
+}
+{
+  "description": "Three possible best actions, 30 seeds each, 300 steps per run; synthetic .85 vs .25 rewards.",
+  "correct_final_choices": 90,
+  "total": 90
+}

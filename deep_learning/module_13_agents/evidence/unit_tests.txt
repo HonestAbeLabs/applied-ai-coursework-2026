@@ -1,0 +1,51 @@
+test_bad_document_schema (test_agent.AgentTests.test_bad_document_schema) ... ok
+test_contexts_separate (test_agent.AgentTests.test_contexts_separate) ... ok
+test_control_invalid (test_agent.AgentTests.test_control_invalid) ... ok
+test_duplicate_feedback_rejected (test_agent.AgentTests.test_duplicate_feedback_rejected) ... ok
+test_empty_invalid (test_agent.AgentTests.test_empty_invalid) ... ok
+test_fallback_not_trainable (test_agent.AgentTests.test_fallback_not_trainable) ... ok
+test_feedback_persists_restart (test_agent.AgentTests.test_feedback_persists_restart) ... ok
+test_learns_preferred_format (test_agent.AgentTests.test_learns_preferred_format) ... ok
+test_missing_collection_fallback (test_agent.AgentTests.test_missing_collection_fallback) ... ok
+test_nan_feedback_rejected (test_agent.AgentTests.test_nan_feedback_rejected) ... ok
+test_oversize_invalid (test_agent.AgentTests.test_oversize_invalid) ... ok
+test_partial_tool_failure (test_agent.AgentTests.test_partial_tool_failure) ... ok
+test_prompt_text_cannot_execute (test_agent.AgentTests.test_prompt_text_cannot_execute) ... ok
+test_retrieval_cites_source (test_agent.AgentTests.test_retrieval_cites_source) ... ok
+test_two_tools_composed (test_agent.AgentTests.test_two_tools_composed) ... ok
+test_unknown_falls_back (test_agent.AgentTests.test_unknown_falls_back) ... ok
+test_document_instructions_are_data (test_agent.CalculatorTests.test_document_instructions_are_data) ... ok
+test_unsafe_expressions (test_agent.CalculatorTests.test_unsafe_expressions) ... ok
+test_valid_arithmetic (test_agent.CalculatorTests.test_valid_arithmetic) ... ok
+test_answer_key_withheld_before_submission (test_assessment.AssessmentTests.test_answer_key_withheld_before_submission) ... ok
+test_assessment_does_not_pollute_usefulness_policy (test_assessment.AssessmentTests.test_assessment_does_not_pollute_usefulness_policy) ... ok
+test_assessment_history_and_path_survive_restart (test_assessment.AssessmentTests.test_assessment_history_and_path_survive_restart) ... ok
+test_bad_topic_id_and_bank_rejected (test_assessment.AssessmentTests.test_bad_topic_id_and_bank_rejected) ... ok
+test_cli_assessment_across_processes (test_assessment.AssessmentTests.test_cli_assessment_across_processes) ... ok
+test_four_successes_move_path_to_next_topic (test_assessment.AssessmentTests.test_four_successes_move_path_to_next_topic) ... ok
+test_full_path_completes_twenty_distinct_items (test_assessment.AssessmentTests.test_full_path_completes_twenty_distinct_items) ... ok
+test_invalid_answer_preserves_pending_attempt (test_assessment.AssessmentTests.test_invalid_answer_preserves_pending_attempt) ... ok
+test_issued_snapshot_survives_bank_edit (test_assessment.AssessmentTests.test_issued_snapshot_survives_bank_edit) ... ok
+test_numeric_expressions_nonfinite_and_huge_rejected (test_assessment.AssessmentTests.test_numeric_expressions_nonfinite_and_huge_rejected) ... ok
+test_numeric_tolerance_and_wrong_number (test_assessment.AssessmentTests.test_numeric_tolerance_and_wrong_number) ... ok
+test_repeat_issue_reuses_pending_attempt (test_assessment.AssessmentTests.test_repeat_issue_reuses_pending_attempt) ... ok
+test_repeated_grade_cannot_change_history (test_assessment.AssessmentTests.test_repeated_grade_cannot_change_history) ... ok
+test_second_connection_cannot_grade_twice (test_assessment.AssessmentTests.test_second_connection_cannot_grade_twice) ... ok
+test_topic_isolation (test_assessment.AssessmentTests.test_topic_isolation) ... ok
+test_two_distinct_successes_raise_difficulty (test_assessment.AssessmentTests.test_two_distinct_successes_raise_difficulty) ... ok
+test_wrong_answer_recorded_with_constructive_feedback (test_assessment.AssessmentTests.test_wrong_answer_recorded_with_constructive_feedback) ... ok
+test_wrong_application_returns_to_foundation (test_assessment.AssessmentTests.test_wrong_application_returns_to_foundation) ... ok
+test_wrong_review_reopens_completed_topic (test_assessment.AssessmentTests.test_wrong_review_reopens_completed_topic) ... ok
+test_blank_required_field_rejected (test_boundaries.BoundaryTests.test_blank_required_field_rejected) ... ok
+test_corpus_cannot_override_retrieval_score (test_boundaries.BoundaryTests.test_corpus_cannot_override_retrieval_score) ... ok
+test_duplicate_topic_ids_rejected (test_boundaries.BoundaryTests.test_duplicate_topic_ids_rejected) ... ok
+test_feedback_id_must_be_integer (test_boundaries.BoundaryTests.test_feedback_id_must_be_integer) ... ok
+test_malformed_document_preserves_calculation (test_boundaries.BoundaryTests.test_malformed_document_preserves_calculation) ... ok
+test_non_object_collection_member (test_boundaries.BoundaryTests.test_non_object_collection_member) ... ok
+test_out_of_range_rewards_rejected (test_boundaries.BoundaryTests.test_out_of_range_rewards_rejected) ... ok
+test_unrated_episodes_do_not_train (test_boundaries.BoundaryTests.test_unrated_episodes_do_not_train) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 0.269s
+
+OK

@@ -1,0 +1,1227 @@
+StudyPilot | Ibrahim Hasan | Individual | ITAI 2376
+Actual execution. Ratings and practice answers below are scripted demonstration inputs, not a user study.
+
+Cited explanation
+You> What is overfitting?
+{
+  "status": "ok",
+  "plan": [
+    "Retrieve matching local learning notes and their source.",
+    "Check tool results, compose bounded output, and save the episode."
+  ],
+  "action": "concise",
+  "context": "overfitting",
+  "policy_reason": "Explore an untried format for this topic.",
+  "answer": "Overfitting occurs when a model fits training examples better than it generalizes to new examples. Compare training and validation performance before increasing model complexity.\n\nSource: https://www.deeplearningbook.org/contents/ml.html",
+  "sources": [
+    {
+      "id": "overfitting",
+      "url": "https://www.deeplearningbook.org/contents/ml.html",
+      "score": 1.0
+    }
+  ],
+  "calculations": [],
+  "errors": [],
+  "limitations": "Local lexical retrieval and templates; no language model or web browsing. Feedback measures usefulness, not mastery.",
+  "episode_id": 1
+}
+
+Feedback on concise format
+{
+  "context": "overfitting",
+  "action": "concise",
+  "n": 1,
+  "q": 0.2
+}
+
+Explore a worked example
+You> What is overfitting?
+{
+  "status": "ok",
+  "plan": [
+    "Retrieve matching local learning notes and their source.",
+    "Check tool results, compose bounded output, and save the episode."
+  ],
+  "action": "worked_example",
+  "context": "overfitting",
+  "policy_reason": "Explore an untried format for this topic.",
+  "answer": "Overfitting occurs when a model fits training examples better than it generalizes to new examples. Compare training and validation performance before increasing model complexity.\n\nWorked example: Training accuracy of 99% and validation accuracy of 72% suggest investigating a generalization gap; these two values alone do not identify its cause.\n\nSource: https://www.deeplearningbook.org/contents/ml.html",
+  "sources": [
+    {
+      "id": "overfitting",
+      "url": "https://www.deeplearningbook.org/contents/ml.html",
+      "score": 1.0
+    }
+  ],
+  "calculations": [],
+  "errors": [],
+  "limitations": "Local lexical retrieval and templates; no language model or web browsing. Feedback measures usefulness, not mastery.",
+  "episode_id": 2
+}
+
+Feedback on worked example
+{
+  "context": "overfitting",
+  "action": "worked_example",
+  "n": 1,
+  "q": 1.0
+}
+
+Explore a quiz
+You> What is overfitting?
+{
+  "status": "ok",
+  "plan": [
+    "Retrieve matching local learning notes and their source.",
+    "Check tool results, compose bounded output, and save the episode."
+  ],
+  "action": "quiz",
+  "context": "overfitting",
+  "policy_reason": "Explore an untried format for this topic.",
+  "answer": "Overfitting occurs when a model fits training examples better than it generalizes to new examples. Compare training and validation performance before increasing model complexity.\n\nSelf-check: Does perfect training accuracy guarantee good predictions on new data?\nAnswer after trying: No; evaluate on separate data.\n\nSource: https://www.deeplearningbook.org/contents/ml.html",
+  "sources": [
+    {
+      "id": "overfitting",
+      "url": "https://www.deeplearningbook.org/contents/ml.html",
+      "score": 1.0
+    }
+  ],
+  "calculations": [],
+  "errors": [],
+  "limitations": "Local lexical retrieval and templates; no language model or web browsing. Feedback measures usefulness, not mastery.",
+  "episode_id": 3
+}
+
+Feedback on quiz
+{
+  "context": "overfitting",
+  "action": "quiz",
+  "n": 1,
+  "q": 0.4
+}
+
+Use the learned preference
+You> What is overfitting?
+{
+  "status": "ok",
+  "plan": [
+    "Retrieve matching local learning notes and their source.",
+    "Check tool results, compose bounded output, and save the episode."
+  ],
+  "action": "worked_example",
+  "context": "overfitting",
+  "policy_reason": "Select format using stored reward estimates (greedy evaluation).",
+  "answer": "Overfitting occurs when a model fits training examples better than it generalizes to new examples. Compare training and validation performance before increasing model complexity.\n\nWorked example: Training accuracy of 99% and validation accuracy of 72% suggest investigating a generalization gap; these two values alone do not identify its cause.\n\nSource: https://www.deeplearningbook.org/contents/ml.html",
+  "sources": [
+    {
+      "id": "overfitting",
+      "url": "https://www.deeplearningbook.org/contents/ml.html",
+      "score": 1.0
+    }
+  ],
+  "calculations": [],
+  "errors": [],
+  "limitations": "Local lexical retrieval and templates; no language model or web browsing. Feedback measures usefulness, not mastery.",
+  "episode_id": 4
+}
+
+Two tools in one plan
+You> Explain gradient descent | calc: 2-0.1*3
+{
+  "status": "ok",
+  "plan": [
+    "Retrieve matching local learning notes and their source.",
+    "Validate and calculate the explicit arithmetic expression.",
+    "Check tool results, compose bounded output, and save the episode."
+  ],
+  "action": "concise",
+  "context": "gradient",
+  "policy_reason": "Explore an untried format for this topic.",
+  "answer": "Gradient descent updates parameters against the local gradient to reduce the objective. A simple update is new weight = old weight - learning rate * gradient.\n\nSource: https://www.deeplearningbook.org/contents/optimization.html\n\nCalculation: 2-0.1*3 = 1.7",
+  "sources": [
+    {
+      "id": "gradient",
+      "url": "https://www.deeplearningbook.org/contents/optimization.html",
+      "score": 1.0
+    }
+  ],
+  "calculations": [
+    {
+      "expression": "2-0.1*3",
+      "value": 1.7
+    }
+  ],
+  "errors": [],
+  "limitations": "Local lexical retrieval and templates; no language model or web browsing. Feedback measures usefulness, not mastery.",
+  "episode_id": 5
+}
+
+Safe tool failure
+You> overfitting | calc: 1/0
+{
+  "status": "partial",
+  "plan": [
+    "Retrieve matching local learning notes and their source.",
+    "Validate and calculate the explicit arithmetic expression.",
+    "Check tool results, compose bounded output, and save the episode."
+  ],
+  "action": "worked_example",
+  "context": "overfitting",
+  "policy_reason": "Select format using stored reward estimates and UCB exploration.",
+  "answer": "Overfitting occurs when a model fits training examples better than it generalizes to new examples. Compare training and validation performance before increasing model complexity.\n\nWorked example: Training accuracy of 99% and validation accuracy of 72% suggest investigating a generalization gap; these two values alone do not identify its cause.\n\nSource: https://www.deeplearningbook.org/contents/ml.html\n\nTool issue: Arithmetic failed: check syntax, division and magnitude.",
+  "sources": [
+    {
+      "id": "overfitting",
+      "url": "https://www.deeplearningbook.org/contents/ml.html",
+      "score": 1.0
+    }
+  ],
+  "calculations": [],
+  "errors": [
+    "Arithmetic failed: check syntax, division and magnitude."
+  ],
+  "limitations": "Local lexical retrieval and templates; no language model or web browsing. Feedback measures usefulness, not mastery.",
+  "episode_id": 6
+}
+
+Unsupported topic
+You> What is a convolution?
+{
+  "status": "fallback",
+  "plan": [
+    "Retrieve matching local learning notes and their source.",
+    "Check tool results, compose bounded output, and save the episode."
+  ],
+  "action": "none",
+  "context": "unknown",
+  "policy_reason": null,
+  "answer": "No supported local explanation found. Try overfitting, data splits, gradient descent, learning rate, or bandits.",
+  "sources": [],
+  "calculations": [],
+  "errors": [],
+  "limitations": "Local lexical retrieval and templates; no language model or web browsing. Feedback measures usefulness, not mastery.",
+  "episode_id": 7
+}
+
+Reject code execution
+You> calc: __import__("os")
+{
+  "status": "fallback",
+  "plan": [
+    "Validate and calculate the explicit arithmetic expression.",
+    "Check tool results, compose bounded output, and save the episode."
+  ],
+  "action": "none",
+  "context": "unknown",
+  "policy_reason": null,
+  "answer": "Tool issue: Only numbers, parentheses and + - * / ** are allowed.",
+  "sources": [],
+  "calculations": [],
+  "errors": [
+    "Only numbers, parentheses and + - * / ** are allowed."
+  ],
+  "limitations": "Local lexical retrieval and templates; no language model or web browsing. Feedback measures usefulness, not mastery.",
+  "episode_id": 8
+}
+
+Initial learning path
+{
+  "order": [
+    "splits",
+    "overfitting",
+    "gradient",
+    "rate",
+    "bandits"
+  ],
+  "recommendation": {
+    "topic": "splits",
+    "level": 1,
+    "action": "practice",
+    "reason": "First unfinished topic in the declared order; two distinct correct answers per level are required."
+  },
+  "topics": [
+    {
+      "topic": "splits",
+      "stage": "foundation",
+      "recommended_level": 1,
+      "distinct_correct_in_stage": 0,
+      "qualified_exercise_ids": [],
+      "graded_attempts": 0,
+      "correct_attempts": 0,
+      "accuracy_on_recorded_attempts": null,
+      "unique_exercises_answered": 0,
+      "pending_attempt_id": null,
+      "practice_complete": false
+    },
+    {
+      "topic": "overfitting",
+      "stage": "foundation",
+      "recommended_level": 1,
+      "distinct_correct_in_stage": 0,
+      "qualified_exercise_ids": [],
+      "graded_attempts": 0,
+      "correct_attempts": 0,
+      "accuracy_on_recorded_attempts": null,
+      "unique_exercises_answered": 0,
+      "pending_attempt_id": null,
+      "practice_complete": false
+    },
+    {
+      "topic": "gradient",
+      "stage": "foundation",
+      "recommended_level": 1,
+      "distinct_correct_in_stage": 0,
+      "qualified_exercise_ids": [],
+      "graded_attempts": 0,
+      "correct_attempts": 0,
+      "accuracy_on_recorded_attempts": null,
+      "unique_exercises_answered": 0,
+      "pending_attempt_id": null,
+      "practice_complete": false
+    },
+    {
+      "topic": "rate",
+      "stage": "foundation",
+      "recommended_level": 1,
+      "distinct_correct_in_stage": 0,
+      "qualified_exercise_ids": [],
+      "graded_attempts": 0,
+      "correct_attempts": 0,
+      "accuracy_on_recorded_attempts": null,
+      "unique_exercises_answered": 0,
+      "pending_attempt_id": null,
+      "practice_complete": false
+    },
+    {
+      "topic": "bandits",
+      "stage": "foundation",
+      "recommended_level": 1,
+      "distinct_correct_in_stage": 0,
+      "qualified_exercise_ids": [],
+      "graded_attempts": 0,
+      "correct_attempts": 0,
+      "accuracy_on_recorded_attempts": null,
+      "unique_exercises_answered": 0,
+      "pending_attempt_id": null,
+      "practice_complete": false
+    }
+  ],
+  "rule": "Two distinct correct answers advance foundation -> application -> practice_complete. Any wrong answer resets that topic to foundation review. Other topics are unchanged.",
+  "limitations": "Scores describe these authored practice answers only, not validated mastery. Repeated practice is visible in history; the answer bank is local and inspectable."
+}
+
+Practice question 1
+{
+  "status": "awaiting_answer",
+  "attempt_id": 1,
+  "exercise_id": "splits-f1",
+  "topic": "splits",
+  "level": 1,
+  "level_name": "foundation",
+  "prompt": "Which split should fit the model's weights?",
+  "reused_pending_attempt": false,
+  "answer_format": "A, B or C",
+  "plan": [
+    "Read the saved topic assessment history.",
+    "Select an exercise at the recommended level.",
+    "Save one pending attempt and withhold its answer key until grading."
+  ],
+  "limitations": "Scores describe these authored practice answers only, not validated mastery. Repeated practice is visible in history; the answer bank is local and inspectable.",
+  "choices": {
+    "A": "Test",
+    "B": "Training",
+    "C": "Validation"
+  }
+}
+
+Practice assessment 1
+{
+  "status": "graded",
+  "attempt_id": 1,
+  "topic": "splits",
+  "exercise_id": "splits-f1",
+  "response": "A",
+  "correct": false,
+  "score": 0,
+  "expected_answer": "B",
+  "feedback": "Review this idea. Training examples fit weights. Validation selects settings; the test split is reserved for final evaluation.",
+  "topic_progress": {
+    "topic": "splits",
+    "stage": "review",
+    "recommended_level": 1,
+    "distinct_correct_in_stage": 0,
+    "qualified_exercise_ids": [],
+    "graded_attempts": 1,
+    "correct_attempts": 0,
+    "accuracy_on_recorded_attempts": 0.0,
+    "unique_exercises_answered": 1,
+    "pending_attempt_id": null,
+    "practice_complete": false
+  },
+  "learning_path": {
+    "order": [
+      "splits",
+      "overfitting",
+      "gradient",
+      "rate",
+      "bandits"
+    ],
+    "recommendation": {
+      "topic": "splits",
+      "level": 1,
+      "action": "review_then_practice",
+      "reason": "First unfinished topic in the declared order; two distinct correct answers per level are required."
+    },
+    "topics": [
+      {
+        "topic": "splits",
+        "stage": "review",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 1,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": 0.0,
+        "unique_exercises_answered": 1,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      },
+      {
+        "topic": "overfitting",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 0,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": null,
+        "unique_exercises_answered": 0,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      },
+      {
+        "topic": "gradient",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 0,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": null,
+        "unique_exercises_answered": 0,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      },
+      {
+        "topic": "rate",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 0,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": null,
+        "unique_exercises_answered": 0,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      },
+      {
+        "topic": "bandits",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 0,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": null,
+        "unique_exercises_answered": 0,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      }
+    ],
+    "rule": "Two distinct correct answers advance foundation -> application -> practice_complete. Any wrong answer resets that topic to foundation review. Other topics are unchanged.",
+    "limitations": "Scores describe these authored practice answers only, not validated mastery. Repeated practice is visible in history; the answer bank is local and inspectable."
+  },
+  "limitations": "Scores describe these authored practice answers only, not validated mastery. Repeated practice is visible in history; the answer bank is local and inspectable."
+}
+
+Practice question 2
+{
+  "status": "awaiting_answer",
+  "attempt_id": 2,
+  "exercise_id": "splits-f2",
+  "topic": "splits",
+  "level": 1,
+  "level_name": "foundation",
+  "prompt": "Which split should compare candidate learning rates before the final evaluation?",
+  "reused_pending_attempt": false,
+  "answer_format": "A, B or C",
+  "plan": [
+    "Read the saved topic assessment history.",
+    "Select an exercise at the recommended level.",
+    "Save one pending attempt and withhold its answer key until grading."
+  ],
+  "limitations": "Scores describe these authored practice answers only, not validated mastery. Repeated practice is visible in history; the answer bank is local and inspectable.",
+  "choices": {
+    "A": "Validation",
+    "B": "Test repeatedly",
+    "C": "All data including the test labels"
+  }
+}
+
+Practice assessment 2
+{
+  "status": "graded",
+  "attempt_id": 2,
+  "topic": "splits",
+  "exercise_id": "splits-f2",
+  "response": "A",
+  "correct": true,
+  "score": 1,
+  "expected_answer": "A",
+  "feedback": "Correct. Choose hyperparameters using validation results, preserving the test data for a final evaluation.",
+  "topic_progress": {
+    "topic": "splits",
+    "stage": "foundation",
+    "recommended_level": 1,
+    "distinct_correct_in_stage": 1,
+    "qualified_exercise_ids": [
+      "splits-f2"
+    ],
+    "graded_attempts": 2,
+    "correct_attempts": 1,
+    "accuracy_on_recorded_attempts": 0.5,
+    "unique_exercises_answered": 2,
+    "pending_attempt_id": null,
+    "practice_complete": false
+  },
+  "learning_path": {
+    "order": [
+      "splits",
+      "overfitting",
+      "gradient",
+      "rate",
+      "bandits"
+    ],
+    "recommendation": {
+      "topic": "splits",
+      "level": 1,
+      "action": "practice",
+      "reason": "First unfinished topic in the declared order; two distinct correct answers per level are required."
+    },
+    "topics": [
+      {
+        "topic": "splits",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 1,
+        "qualified_exercise_ids": [
+          "splits-f2"
+        ],
+        "graded_attempts": 2,
+        "correct_attempts": 1,
+        "accuracy_on_recorded_attempts": 0.5,
+        "unique_exercises_answered": 2,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      },
+      {
+        "topic": "overfitting",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 0,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": null,
+        "unique_exercises_answered": 0,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      },
+      {
+        "topic": "gradient",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 0,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": null,
+        "unique_exercises_answered": 0,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      },
+      {
+        "topic": "rate",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 0,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": null,
+        "unique_exercises_answered": 0,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      },
+      {
+        "topic": "bandits",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 0,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": null,
+        "unique_exercises_answered": 0,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      }
+    ],
+    "rule": "Two distinct correct answers advance foundation -> application -> practice_complete. Any wrong answer resets that topic to foundation review. Other topics are unchanged.",
+    "limitations": "Scores describe these authored practice answers only, not validated mastery. Repeated practice is visible in history; the answer bank is local and inspectable."
+  },
+  "limitations": "Scores describe these authored practice answers only, not validated mastery. Repeated practice is visible in history; the answer bank is local and inspectable."
+}
+
+Practice question 3
+{
+  "status": "awaiting_answer",
+  "attempt_id": 3,
+  "exercise_id": "splits-f1",
+  "topic": "splits",
+  "level": 1,
+  "level_name": "foundation",
+  "prompt": "Which split should fit the model's weights?",
+  "reused_pending_attempt": false,
+  "answer_format": "A, B or C",
+  "plan": [
+    "Read the saved topic assessment history.",
+    "Select an exercise at the recommended level.",
+    "Save one pending attempt and withhold its answer key until grading."
+  ],
+  "limitations": "Scores describe these authored practice answers only, not validated mastery. Repeated practice is visible in history; the answer bank is local and inspectable.",
+  "choices": {
+    "A": "Test",
+    "B": "Training",
+    "C": "Validation"
+  }
+}
+
+Practice assessment 3
+{
+  "status": "graded",
+  "attempt_id": 3,
+  "topic": "splits",
+  "exercise_id": "splits-f1",
+  "response": "B",
+  "correct": true,
+  "score": 1,
+  "expected_answer": "B",
+  "feedback": "Correct. Training examples fit weights. Validation selects settings; the test split is reserved for final evaluation.",
+  "topic_progress": {
+    "topic": "splits",
+    "stage": "application",
+    "recommended_level": 2,
+    "distinct_correct_in_stage": 0,
+    "qualified_exercise_ids": [],
+    "graded_attempts": 3,
+    "correct_attempts": 2,
+    "accuracy_on_recorded_attempts": 0.6666666666666666,
+    "unique_exercises_answered": 2,
+    "pending_attempt_id": null,
+    "practice_complete": false
+  },
+  "learning_path": {
+    "order": [
+      "splits",
+      "overfitting",
+      "gradient",
+      "rate",
+      "bandits"
+    ],
+    "recommendation": {
+      "topic": "splits",
+      "level": 2,
+      "action": "practice",
+      "reason": "First unfinished topic in the declared order; two distinct correct answers per level are required."
+    },
+    "topics": [
+      {
+        "topic": "splits",
+        "stage": "application",
+        "recommended_level": 2,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 3,
+        "correct_attempts": 2,
+        "accuracy_on_recorded_attempts": 0.6666666666666666,
+        "unique_exercises_answered": 2,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      },
+      {
+        "topic": "overfitting",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 0,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": null,
+        "unique_exercises_answered": 0,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      },
+      {
+        "topic": "gradient",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 0,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": null,
+        "unique_exercises_answered": 0,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      },
+      {
+        "topic": "rate",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 0,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": null,
+        "unique_exercises_answered": 0,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      },
+      {
+        "topic": "bandits",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 0,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": null,
+        "unique_exercises_answered": 0,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      }
+    ],
+    "rule": "Two distinct correct answers advance foundation -> application -> practice_complete. Any wrong answer resets that topic to foundation review. Other topics are unchanged.",
+    "limitations": "Scores describe these authored practice answers only, not validated mastery. Repeated practice is visible in history; the answer bank is local and inspectable."
+  },
+  "limitations": "Scores describe these authored practice answers only, not validated mastery. Repeated practice is visible in history; the answer bank is local and inspectable."
+}
+
+Practice question 4
+{
+  "status": "awaiting_answer",
+  "attempt_id": 4,
+  "exercise_id": "splits-a1",
+  "topic": "splits",
+  "level": 2,
+  "level_name": "application",
+  "prompt": "A dataset has 600 examples. If 70 percent go to training, how many training examples are there? Enter a count.",
+  "reused_pending_attempt": false,
+  "answer_format": "A finite decimal number; no units or expressions",
+  "plan": [
+    "Read the saved topic assessment history.",
+    "Select an exercise at the recommended level.",
+    "Save one pending attempt and withhold its answer key until grading."
+  ],
+  "limitations": "Scores describe these authored practice answers only, not validated mastery. Repeated practice is visible in history; the answer bank is local and inspectable.",
+  "absolute_tolerance": "0"
+}
+
+Practice assessment 4
+{
+  "status": "graded",
+  "attempt_id": 4,
+  "topic": "splits",
+  "exercise_id": "splits-a1",
+  "response": "420",
+  "correct": true,
+  "score": 1,
+  "expected_answer": "420",
+  "feedback": "Correct. 600 multiplied by 0.70 equals 420 training examples.",
+  "topic_progress": {
+    "topic": "splits",
+    "stage": "application",
+    "recommended_level": 2,
+    "distinct_correct_in_stage": 1,
+    "qualified_exercise_ids": [
+      "splits-a1"
+    ],
+    "graded_attempts": 4,
+    "correct_attempts": 3,
+    "accuracy_on_recorded_attempts": 0.75,
+    "unique_exercises_answered": 3,
+    "pending_attempt_id": null,
+    "practice_complete": false
+  },
+  "learning_path": {
+    "order": [
+      "splits",
+      "overfitting",
+      "gradient",
+      "rate",
+      "bandits"
+    ],
+    "recommendation": {
+      "topic": "splits",
+      "level": 2,
+      "action": "practice",
+      "reason": "First unfinished topic in the declared order; two distinct correct answers per level are required."
+    },
+    "topics": [
+      {
+        "topic": "splits",
+        "stage": "application",
+        "recommended_level": 2,
+        "distinct_correct_in_stage": 1,
+        "qualified_exercise_ids": [
+          "splits-a1"
+        ],
+        "graded_attempts": 4,
+        "correct_attempts": 3,
+        "accuracy_on_recorded_attempts": 0.75,
+        "unique_exercises_answered": 3,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      },
+      {
+        "topic": "overfitting",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 0,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": null,
+        "unique_exercises_answered": 0,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      },
+      {
+        "topic": "gradient",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 0,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": null,
+        "unique_exercises_answered": 0,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      },
+      {
+        "topic": "rate",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 0,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": null,
+        "unique_exercises_answered": 0,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      },
+      {
+        "topic": "bandits",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 0,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": null,
+        "unique_exercises_answered": 0,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      }
+    ],
+    "rule": "Two distinct correct answers advance foundation -> application -> practice_complete. Any wrong answer resets that topic to foundation review. Other topics are unchanged.",
+    "limitations": "Scores describe these authored practice answers only, not validated mastery. Repeated practice is visible in history; the answer bank is local and inspectable."
+  },
+  "limitations": "Scores describe these authored practice answers only, not validated mastery. Repeated practice is visible in history; the answer bank is local and inspectable."
+}
+
+Practice question 5
+{
+  "status": "awaiting_answer",
+  "attempt_id": 5,
+  "exercise_id": "splits-a2",
+  "topic": "splits",
+  "level": 2,
+  "level_name": "application",
+  "prompt": "A team changes hyperparameters after checking the test score every time. What is the main problem?",
+  "reused_pending_attempt": false,
+  "answer_format": "A, B or C",
+  "plan": [
+    "Read the saved topic assessment history.",
+    "Select an exercise at the recommended level.",
+    "Save one pending attempt and withhold its answer key until grading."
+  ],
+  "limitations": "Scores describe these authored practice answers only, not validated mastery. Repeated practice is visible in history; the answer bank is local and inspectable.",
+  "choices": {
+    "A": "Training becomes impossible",
+    "B": "The dataset automatically doubles",
+    "C": "The test set is being used for selection, weakening independent evaluation"
+  }
+}
+
+Practice assessment 5
+{
+  "status": "graded",
+  "attempt_id": 5,
+  "topic": "splits",
+  "exercise_id": "splits-a2",
+  "response": "C",
+  "correct": true,
+  "score": 1,
+  "expected_answer": "C",
+  "feedback": "Correct. Repeated test-driven selection makes the test results part of model development. Preserve an independent final evaluation.",
+  "topic_progress": {
+    "topic": "splits",
+    "stage": "practice_complete",
+    "recommended_level": 2,
+    "distinct_correct_in_stage": 0,
+    "qualified_exercise_ids": [],
+    "graded_attempts": 5,
+    "correct_attempts": 4,
+    "accuracy_on_recorded_attempts": 0.8,
+    "unique_exercises_answered": 4,
+    "pending_attempt_id": null,
+    "practice_complete": true
+  },
+  "learning_path": {
+    "order": [
+      "splits",
+      "overfitting",
+      "gradient",
+      "rate",
+      "bandits"
+    ],
+    "recommendation": {
+      "topic": "overfitting",
+      "level": 1,
+      "action": "practice",
+      "reason": "First unfinished topic in the declared order; two distinct correct answers per level are required."
+    },
+    "topics": [
+      {
+        "topic": "splits",
+        "stage": "practice_complete",
+        "recommended_level": 2,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 5,
+        "correct_attempts": 4,
+        "accuracy_on_recorded_attempts": 0.8,
+        "unique_exercises_answered": 4,
+        "pending_attempt_id": null,
+        "practice_complete": true
+      },
+      {
+        "topic": "overfitting",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 0,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": null,
+        "unique_exercises_answered": 0,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      },
+      {
+        "topic": "gradient",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 0,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": null,
+        "unique_exercises_answered": 0,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      },
+      {
+        "topic": "rate",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 0,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": null,
+        "unique_exercises_answered": 0,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      },
+      {
+        "topic": "bandits",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 0,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": null,
+        "unique_exercises_answered": 0,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      }
+    ],
+    "rule": "Two distinct correct answers advance foundation -> application -> practice_complete. Any wrong answer resets that topic to foundation review. Other topics are unchanged.",
+    "limitations": "Scores describe these authored practice answers only, not validated mastery. Repeated practice is visible in history; the answer bank is local and inspectable."
+  },
+  "limitations": "Scores describe these authored practice answers only, not validated mastery. Repeated practice is visible in history; the answer bank is local and inspectable."
+}
+
+Repeated answer rejected
+{
+  "error": "This attempt already has a graded answer; request a new practice item."
+}
+
+Persistence after restart
+{
+  "equal_before_after": true,
+  "episodes": 8,
+  "policy": [
+    {
+      "context": "overfitting",
+      "action": "concise",
+      "n": 1,
+      "q": 0.2
+    },
+    {
+      "context": "overfitting",
+      "action": "quiz",
+      "n": 1,
+      "q": 0.4
+    },
+    {
+      "context": "overfitting",
+      "action": "worked_example",
+      "n": 1,
+      "q": 1.0
+    }
+  ],
+  "assessment": {
+    "topics": [
+      {
+        "topic": "splits",
+        "stage": "practice_complete",
+        "recommended_level": 2,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 5,
+        "correct_attempts": 4,
+        "accuracy_on_recorded_attempts": 0.8,
+        "unique_exercises_answered": 4,
+        "pending_attempt_id": null,
+        "practice_complete": true
+      },
+      {
+        "topic": "overfitting",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 0,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": null,
+        "unique_exercises_answered": 0,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      },
+      {
+        "topic": "gradient",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 0,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": null,
+        "unique_exercises_answered": 0,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      },
+      {
+        "topic": "rate",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 0,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": null,
+        "unique_exercises_answered": 0,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      },
+      {
+        "topic": "bandits",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 0,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": null,
+        "unique_exercises_answered": 0,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      }
+    ],
+    "history": [
+      {
+        "id": 1,
+        "topic": "splits",
+        "exercise_id": "splits-f1",
+        "level": 1,
+        "response": "A",
+        "correct": 0,
+        "created": "2026-12-06 20:22:24",
+        "answered": "2026-12-06 20:22:24"
+      },
+      {
+        "id": 2,
+        "topic": "splits",
+        "exercise_id": "splits-f2",
+        "level": 1,
+        "response": "A",
+        "correct": 1,
+        "created": "2026-12-06 20:22:24",
+        "answered": "2026-12-06 20:22:24"
+      },
+      {
+        "id": 3,
+        "topic": "splits",
+        "exercise_id": "splits-f1",
+        "level": 1,
+        "response": "B",
+        "correct": 1,
+        "created": "2026-12-06 20:22:24",
+        "answered": "2026-12-06 20:22:24"
+      },
+      {
+        "id": 4,
+        "topic": "splits",
+        "exercise_id": "splits-a1",
+        "level": 2,
+        "response": "420",
+        "correct": 1,
+        "created": "2026-12-06 20:22:24",
+        "answered": "2026-12-06 20:22:24"
+      },
+      {
+        "id": 5,
+        "topic": "splits",
+        "exercise_id": "splits-a2",
+        "level": 2,
+        "response": "C",
+        "correct": 1,
+        "created": "2026-12-06 20:22:24",
+        "answered": "2026-12-06 20:22:24"
+      }
+    ],
+    "limitations": "Scores describe these authored practice answers only, not validated mastery. Repeated practice is visible in history; the answer bank is local and inspectable."
+  },
+  "learning_path": {
+    "order": [
+      "splits",
+      "overfitting",
+      "gradient",
+      "rate",
+      "bandits"
+    ],
+    "recommendation": {
+      "topic": "overfitting",
+      "level": 1,
+      "action": "practice",
+      "reason": "First unfinished topic in the declared order; two distinct correct answers per level are required."
+    },
+    "topics": [
+      {
+        "topic": "splits",
+        "stage": "practice_complete",
+        "recommended_level": 2,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 5,
+        "correct_attempts": 4,
+        "accuracy_on_recorded_attempts": 0.8,
+        "unique_exercises_answered": 4,
+        "pending_attempt_id": null,
+        "practice_complete": true
+      },
+      {
+        "topic": "overfitting",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 0,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": null,
+        "unique_exercises_answered": 0,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      },
+      {
+        "topic": "gradient",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 0,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": null,
+        "unique_exercises_answered": 0,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      },
+      {
+        "topic": "rate",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 0,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": null,
+        "unique_exercises_answered": 0,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      },
+      {
+        "topic": "bandits",
+        "stage": "foundation",
+        "recommended_level": 1,
+        "distinct_correct_in_stage": 0,
+        "qualified_exercise_ids": [],
+        "graded_attempts": 0,
+        "correct_attempts": 0,
+        "accuracy_on_recorded_attempts": null,
+        "unique_exercises_answered": 0,
+        "pending_attempt_id": null,
+        "practice_complete": false
+      }
+    ],
+    "rule": "Two distinct correct answers advance foundation -> application -> practice_complete. Any wrong answer resets that topic to foundation review. Other topics are unchanged.",
+    "limitations": "Scores describe these authored practice answers only, not validated mastery. Repeated practice is visible in history; the answer bank is local and inspectable."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "generated_utc": "2026-12-06T20:22:24.316047+00:00",
+  "python": "3.14.3",
+  "provenance": "All responses are scripted developer-authored fixtures, not Ibrahim or other human learners.",
+  "grading_checks_passed": 40,
+  "grading_checks_total": 40,
+  "path_checks": {
+    "incorrect_answer_requests_review": true,
+    "two_distinct_foundation_successes_advance_level": true,
+    "application_successes_advance_topic": true,
+    "reopen_preserves_full_profile": true,
+    "repeated_grade_rejected": true,
+    "wrong_optional_review_reopens_prior_topic": true,
+    "twenty_distinct_correct_items_complete_path": true
+  },
+  "path_checks_passed": 7,
+  "path_checks_total": 7,
+  "limitations": "Tests verify deterministic grading and prescribed transitions. They do not estimate educational efficacy, transfer, retention or validated mastery."
+}
