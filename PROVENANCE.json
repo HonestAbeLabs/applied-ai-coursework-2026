@@ -3,7 +3,7 @@
     "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
     "source_sha256": "30efe7dae3e70117e81ff98569199ba599a9c3bf126b37cefeb72d5e2c8292e2",
     "path": "computer_vision/README.md",
-    "sha256": "887465bc54bcfef279231df7bff1f7ade7287e2f2e146134ae2202bb05ecb918",
+    "sha256": "52722c90ff05dfc64fbd9764c2340244374bcd49eab8ebf059f9f88de227967f",
     "transformation": "Public-copy metadata/path cleanup, portable documentation and/or provenance note. Numeric/image outputs and source code retained unless separately documented."
   },
   {
@@ -1282,45 +1282,45 @@
   },
   {
     "path": "computer_vision/final_waste_classifier/docs/PRESENTATION_NOTES.md",
-    "source_label": "computer_vision_final completed December 6 handoff",
-    "source_sha256": "d9b81bd8d80f97399e68104d62b34e3ec4b8d42f1db037d099a089846a93cd30",
-    "sha256": "d9b81bd8d80f97399e68104d62b34e3ec4b8d42f1db037d099a089846a93cd30",
-    "transformation": "none"
+    "source_label": "CV approved repository-link refresh, December 6, 2026",
+    "source_sha256": "8b9f37886c18114e6a688dc6bfa35aa8917f27f7e402bc9da6b51cc31e202741",
+    "sha256": "8b9f37886c18114e6a688dc6bfa35aa8917f27f7e402bc9da6b51cc31e202741",
+    "transformation": "Preserved source credits and URL updates; removed local environment/source-path details for public copies."
   },
   {
     "path": "computer_vision/final_waste_classifier/docs/presentation.pdf",
-    "source_label": "computer_vision_final completed December 6 handoff",
-    "source_sha256": "2204ef54877b2f1ec1a9c51fb8547ed99274f5e7279d89503e285dab781892b1",
-    "sha256": "2204ef54877b2f1ec1a9c51fb8547ed99274f5e7279d89503e285dab781892b1",
+    "source_label": "CV approved repository-link refresh, December 6, 2026",
+    "source_sha256": "eaddcc0df690859636e6f7bb2f711d934dfc6e323087b922693c143d6dbf15f5",
+    "sha256": "eaddcc0df690859636e6f7bb2f711d934dfc6e323087b922693c143d6dbf15f5",
     "transformation": "none"
   },
   {
     "path": "computer_vision/final_waste_classifier/docs/PROVENANCE.md",
-    "source_label": "computer_vision_final completed December 6 handoff",
-    "source_sha256": "756a6db896812d35c0a251ad4a8cfa61d210b86f8ee1f1a3f7b9437df8d9752f",
-    "sha256": "d00fdca7993d0bedcbcc90f9873dd998a3e0b8cb015fde3fcd79c4954f622320",
-    "transformation": "Public-copy metadata/path cleanup, portable documentation and/or provenance note. Numeric/image outputs and source code retained unless separately documented."
+    "source_label": "CV approved repository-link refresh, December 6, 2026",
+    "source_sha256": "f05d9b28872eaf81d83280ce9c1aa5a4ef7167d365f183fea6546aaa94df9fa4",
+    "sha256": "35d76462cb91034f370822401dc026ab131cd066001bf445d5f29e446cf28386",
+    "transformation": "Preserved source credits and URL updates; removed local environment/source-path details for public copies."
   },
   {
     "path": "computer_vision/final_waste_classifier/docs/proposal.pdf",
-    "source_label": "computer_vision_final completed December 6 handoff",
-    "source_sha256": "698fbd952b00d07a03aa69be54e8c15e1e8172e941bf99e98139a8ff040f4dd2",
-    "sha256": "698fbd952b00d07a03aa69be54e8c15e1e8172e941bf99e98139a8ff040f4dd2",
+    "source_label": "CV approved repository-link refresh, December 6, 2026",
+    "source_sha256": "425e5594f73b46d57c63a1d7b3736fa38a3d6e079c3351b08595f54a1bc6450c",
+    "sha256": "425e5594f73b46d57c63a1d7b3736fa38a3d6e079c3351b08595f54a1bc6450c",
     "transformation": "none"
   },
   {
     "path": "computer_vision/final_waste_classifier/docs/DEMO_RECORDING_PLAN.md",
-    "source_label": "computer_vision_final completed December 6 handoff",
-    "source_sha256": "6a87cdc6f0ddf03601413787d9a2cb4a8c480d946fb86672dd7b9f3698152fc1",
-    "sha256": "6a87cdc6f0ddf03601413787d9a2cb4a8c480d946fb86672dd7b9f3698152fc1",
-    "transformation": "none"
+    "source_label": "CV approved repository-link refresh, December 6, 2026",
+    "source_sha256": "f5f3a2b238e1aff59c5ce71639de5fd2bead84c9c368f613fb4fc83b6465ede1",
+    "sha256": "f5f3a2b238e1aff59c5ce71639de5fd2bead84c9c368f613fb4fc83b6465ede1",
+    "transformation": "Preserved source credits and URL updates; removed local environment/source-path details for public copies."
   },
   {
     "path": "computer_vision/final_waste_classifier/docs/AI_usage_log.md",
-    "source_label": "computer_vision_final completed December 6 handoff",
-    "source_sha256": "892bbc1de1c5f42d97a9672042018ae63fe8bb43ba736ba5846e0bf2fc069489",
-    "sha256": "892bbc1de1c5f42d97a9672042018ae63fe8bb43ba736ba5846e0bf2fc069489",
-    "transformation": "none"
+    "source_label": "CV approved repository-link refresh, December 6, 2026",
+    "source_sha256": "2a3810cc83efb35eb4db7668da043e5aeb716c146c6f555a5bc879cb53e9d699",
+    "sha256": "2a3810cc83efb35eb4db7668da043e5aeb716c146c6f555a5bc879cb53e9d699",
+    "transformation": "Preserved source credits and URL updates; removed local environment/source-path details for public copies."
   },
   {
     "path": "computer_vision/final_waste_classifier/docs/licenses/TrashNet-MIT.txt",
@@ -1478,24 +1478,24 @@
   },
   {
     "path": "computer_vision/final_waste_classifier/deliverables/MD_Hasan_Ibrahim_ITAI1378.pdf",
-    "source_label": "computer_vision_final completed December 6 handoff",
-    "source_sha256": "698fbd952b00d07a03aa69be54e8c15e1e8172e941bf99e98139a8ff040f4dd2",
-    "sha256": "698fbd952b00d07a03aa69be54e8c15e1e8172e941bf99e98139a8ff040f4dd2",
+    "source_label": "CV approved repository-link refresh, December 6, 2026",
+    "source_sha256": "425e5594f73b46d57c63a1d7b3736fa38a3d6e079c3351b08595f54a1bc6450c",
+    "sha256": "425e5594f73b46d57c63a1d7b3736fa38a3d6e079c3351b08595f54a1bc6450c",
     "transformation": "none"
   },
   {
     "path": "computer_vision/final_waste_classifier/deliverables/FP_Hasan_Ibrahim_ITAI1378.pdf",
-    "source_label": "computer_vision_final completed December 6 handoff",
-    "source_sha256": "2204ef54877b2f1ec1a9c51fb8547ed99274f5e7279d89503e285dab781892b1",
-    "sha256": "2204ef54877b2f1ec1a9c51fb8547ed99274f5e7279d89503e285dab781892b1",
+    "source_label": "CV approved repository-link refresh, December 6, 2026",
+    "source_sha256": "eaddcc0df690859636e6f7bb2f711d934dfc6e323087b922693c143d6dbf15f5",
+    "sha256": "eaddcc0df690859636e6f7bb2f711d934dfc6e323087b922693c143d6dbf15f5",
     "transformation": "none"
   },
   {
     "path": "computer_vision/final_waste_classifier/README.md",
-    "source_label": "computer_vision_final completed December 6 handoff",
-    "source_sha256": "ce54c2225d948f6e9d57fef0913784ed841a55614907eec7b153595cd1e3d9df",
-    "sha256": "e8ea5db9721f882f1e2718ba573b0f3453b975af5450d5751af404f7260dfb35",
-    "transformation": "Public-copy metadata/path cleanup, portable documentation and/or provenance note. Numeric/image outputs and source code retained unless separately documented."
+    "source_label": "CV approved repository-link refresh, December 6, 2026",
+    "source_sha256": "6fd8f1e1b5d5d0567d453a706e793d5c00936eedae35c58879cf50029003b116",
+    "sha256": "9abc60013ceb3ca4e6efcfff99de142d8138cc36a7ec7d677eeafdf8bdd0bdeb",
+    "transformation": "Preserved source credits and URL updates; removed local environment/source-path details for public copies."
   },
   {
     "path": "computer_vision/final_waste_classifier/requirements.txt",
@@ -1506,10 +1506,10 @@
   },
   {
     "path": "computer_vision/final_waste_classifier/AI_usage_log.md",
-    "source_label": "computer_vision_final completed December 6 handoff",
-    "source_sha256": "892bbc1de1c5f42d97a9672042018ae63fe8bb43ba736ba5846e0bf2fc069489",
-    "sha256": "892bbc1de1c5f42d97a9672042018ae63fe8bb43ba736ba5846e0bf2fc069489",
-    "transformation": "none"
+    "source_label": "CV approved repository-link refresh, December 6, 2026",
+    "source_sha256": "2a3810cc83efb35eb4db7668da043e5aeb716c146c6f555a5bc879cb53e9d699",
+    "sha256": "2a3810cc83efb35eb4db7668da043e5aeb716c146c6f555a5bc879cb53e9d699",
+    "transformation": "Preserved source credits and URL updates; removed local environment/source-path details for public copies."
   },
   {
     "path": "computer_vision/final_waste_classifier/.gitignore",
@@ -1639,10 +1639,10 @@
   },
   {
     "path": "computer_vision/final_waste_classifier/results/package_manifest.json",
-    "source_label": "computer_vision_final completed December 6 handoff",
-    "source_sha256": "2077e6519768611cbea845296be97477a0807f5a6f5127908d4bf2548d537c40",
-    "sha256": "2077e6519768611cbea845296be97477a0807f5a6f5127908d4bf2548d537c40",
-    "transformation": "none"
+    "source_label": "CV public-subset manifest regenerated after approved document refresh",
+    "source_sha256": "fb87586e94f0ae9bf60a3547a35c3674648af30f428117301080a9fdff567633",
+    "sha256": "311517b9e859aaad9d4fcc7cc321947604bd37baed85efeea4764fca1d4f1198",
+    "transformation": "Recomputed for 44 included public files; excludes self, coordination handoffs, local authoring and nested archive."
   },
   {
     "path": "computer_vision/final_waste_classifier/results/package_smoke_verification.json",
@@ -1662,7 +1662,7 @@
     "path": "capstone/facultyplan/README.md",
     "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
     "source_sha256": "43d9fdc8e350df953ce5b6ee3e5a0bfc0575ebbdc5c863f9df515b1362407e89",
-    "sha256": "437d2bf20c8c2739fa278e01185902a17bdacb9344cd080c814c371c4beb6886",
+    "sha256": "81ff4c75dbd689f81089a7d3df58437b0e1e368c06780110dc99c4ad224a1908",
     "transformation": "Public-copy metadata/path cleanup, portable documentation and/or provenance note. Numeric/image outputs and source code retained unless separately documented."
   },
   {
@@ -2117,7 +2117,7 @@
     "path": "deep_learning/module_13_agents/README.md",
     "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
     "source_sha256": "0b22085eed94ee1f5221530c5cb2b91ce63a8e52fb183abd29a0f49a41127147",
-    "sha256": "a2374105c9d22355293c6e7dd2a57d88362277ce05f5a9aba965065668badd28",
+    "sha256": "9fa9803897239f0e4e2dd84abd69b91863d6d2c7d08c0a14f827179d5000ec08",
     "transformation": "Public-copy metadata/path cleanup, portable documentation and/or provenance note. Numeric/image outputs and source code retained unless separately documented."
   },
   {
@@ -2370,6 +2370,20 @@
     "source_label": "FacultyPlan completed December 6 handoff, reviewed final delta",
     "source_sha256": "dbcdeeab106d45ec08c7d9882d163ae66763dec8d083e935e980e3d14ba034c9",
     "sha256": "dbcdeeab106d45ec08c7d9882d163ae66763dec8d083e935e980e3d14ba034c9",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/deliverables/FP_Hasan_Ibrahim_ITAI1378.pptx",
+    "source_label": "CV approved repository-link refresh, December 6, 2026",
+    "source_sha256": "1abfc663f39c221be5af229cfba0fdbf1561cca92aa340b728224385158d9a94",
+    "sha256": "1abfc663f39c221be5af229cfba0fdbf1561cca92aa340b728224385158d9a94",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/deliverables/MD_Hasan_Ibrahim_ITAI1378.pptx",
+    "source_label": "CV approved repository-link refresh, December 6, 2026",
+    "source_sha256": "ab9cbd0b2904f4dcac78ed5dce4d130200f48cf60954390bacad7c9ca5c7f5d0",
+    "sha256": "ab9cbd0b2904f4dcac78ed5dce4d130200f48cf60954390bacad7c9ca5c7f5d0",
     "transformation": "none"
   }
 ]

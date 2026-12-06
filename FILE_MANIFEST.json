@@ -8,32 +8,32 @@
     },
     {
       "path": "COURSE_COVERAGE.json",
-      "bytes": 3756,
-      "sha256": "d143c52ebcfddb69bb44659ca2c455aadcbadecf4a6980c4793b0df4afa99848",
+      "bytes": 4535,
+      "sha256": "36edb5584f6df7b12f9b935a1db5b9dd8f745313106a5f9d525bb553958ad0ae",
       "origin": "portfolio documentation or validation"
     },
     {
       "path": "PROVENANCE.json",
-      "bytes": 127013,
-      "sha256": "cc8446e667feed626c224140ea5a9948e7a5c204198b17324d30bcccee6e17b6",
+      "bytes": 128244,
+      "sha256": "f6513bb96ccf38c9cfd40faf33874ad6a5ac463ba46b837c05ac01e8afa9be6a",
       "origin": "portfolio documentation or validation"
     },
     {
       "path": "PUBLICATION_STATUS.json",
-      "bytes": 918,
-      "sha256": "b2598bc4d63b9929be80bb1642804454083c2de8ee940641d2b7dc418c8bbafa",
+      "bytes": 1706,
+      "sha256": "01b91a0b68c10882265e2fea2d3af59b205c3a60b28bc2bb100349465f8973eb",
       "origin": "portfolio documentation or validation"
     },
     {
       "path": "PUBLIC_READINESS.md",
-      "bytes": 2336,
-      "sha256": "a437e32e55c06d5cd90570373645986c69bd4449e070770fa8de9107c42318ed",
+      "bytes": 2641,
+      "sha256": "7800e1c7c54d461f2826655f6c854ad7951357776065ab8f88f1ba6ee9232617",
       "origin": "portfolio documentation or validation"
     },
     {
       "path": "README.md",
-      "bytes": 4025,
-      "sha256": "88af62a089eb365431ea8cccc0e19d76c0a7977cf10b39d483e080ce66f8f845",
+      "bytes": 4206,
+      "sha256": "e0299457e04725581e23b589068097d24ad655b1609d63b17777f291a0c70520",
       "origin": "portfolio documentation or validation"
     },
     {
@@ -44,14 +44,14 @@
     },
     {
       "path": "SUBMISSION_STATUS.json",
-      "bytes": 1195,
-      "sha256": "37855489b003272c1e8371199411b6b1f919596b5abe5f1d6310402adca1ea94",
+      "bytes": 1297,
+      "sha256": "95a95b5b9295ed46c63648b4562c9b597bd54981fe6af56152835202ababe4df",
       "origin": "portfolio documentation or validation"
     },
     {
       "path": "capstone/README.md",
-      "bytes": 2646,
-      "sha256": "8b2c9fe2517e60082a9ce493d52f358c5cf8a270ff37d507ba293a13cf11bd49",
+      "bytes": 2623,
+      "sha256": "ef2bf18b412df30b9ec3ad0bd3332f99a0b820dc194b7e4a9dd3ecabca6a5316",
       "origin": "portfolio documentation or validation"
     },
     {
@@ -68,8 +68,8 @@
     },
     {
       "path": "capstone/facultyplan/README.md",
-      "bytes": 5141,
-      "sha256": "437d2bf20c8c2739fa278e01185902a17bdacb9344cd080c814c371c4beb6886",
+      "bytes": 5182,
+      "sha256": "81ff4c75dbd689f81089a7d3df58437b0e1e368c06780110dc99c4ad224a1908",
       "origin": "imported coursework"
     },
     {
@@ -1298,8 +1298,8 @@
     },
     {
       "path": "computer_vision/README.md",
-      "bytes": 3896,
-      "sha256": "887465bc54bcfef279231df7bff1f7ade7287e2f2e146134ae2202bb05ecb918",
+      "bytes": 4024,
+      "sha256": "52722c90ff05dfc64fbd9764c2340244374bcd49eab8ebf059f9f88de227967f",
       "origin": "imported coursework"
     },
     {
@@ -1310,14 +1310,14 @@
     },
     {
       "path": "computer_vision/final_waste_classifier/AI_usage_log.md",
-      "bytes": 2735,
-      "sha256": "892bbc1de1c5f42d97a9672042018ae63fe8bb43ba736ba5846e0bf2fc069489",
+      "bytes": 2902,
+      "sha256": "2a3810cc83efb35eb4db7668da043e5aeb716c146c6f555a5bc879cb53e9d699",
       "origin": "imported coursework"
     },
     {
       "path": "computer_vision/final_waste_classifier/README.md",
-      "bytes": 8258,
-      "sha256": "e8ea5db9721f882f1e2718ba573b0f3453b975af5450d5751af404f7260dfb35",
+      "bytes": 8419,
+      "sha256": "9abc60013ceb3ca4e6efcfff99de142d8138cc36a7ec7d677eeafdf8bdd0bdeb",
       "origin": "imported coursework"
     },
     {
@@ -1328,38 +1328,50 @@
     },
     {
       "path": "computer_vision/final_waste_classifier/deliverables/FP_Hasan_Ibrahim_ITAI1378.pdf",
-      "bytes": 2324549,
-      "sha256": "2204ef54877b2f1ec1a9c51fb8547ed99274f5e7279d89503e285dab781892b1",
+      "bytes": 2325948,
+      "sha256": "eaddcc0df690859636e6f7bb2f711d934dfc6e323087b922693c143d6dbf15f5",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/deliverables/FP_Hasan_Ibrahim_ITAI1378.pptx",
+      "bytes": 91775,
+      "sha256": "1abfc663f39c221be5af229cfba0fdbf1561cca92aa340b728224385158d9a94",
       "origin": "imported coursework"
     },
     {
       "path": "computer_vision/final_waste_classifier/deliverables/MD_Hasan_Ibrahim_ITAI1378.pdf",
-      "bytes": 1467725,
-      "sha256": "698fbd952b00d07a03aa69be54e8c15e1e8172e941bf99e98139a8ff040f4dd2",
+      "bytes": 1482384,
+      "sha256": "425e5594f73b46d57c63a1d7b3736fa38a3d6e079c3351b08595f54a1bc6450c",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/deliverables/MD_Hasan_Ibrahim_ITAI1378.pptx",
+      "bytes": 58584,
+      "sha256": "ab9cbd0b2904f4dcac78ed5dce4d130200f48cf60954390bacad7c9ca5c7f5d0",
       "origin": "imported coursework"
     },
     {
       "path": "computer_vision/final_waste_classifier/docs/AI_usage_log.md",
-      "bytes": 2735,
-      "sha256": "892bbc1de1c5f42d97a9672042018ae63fe8bb43ba736ba5846e0bf2fc069489",
+      "bytes": 2902,
+      "sha256": "2a3810cc83efb35eb4db7668da043e5aeb716c146c6f555a5bc879cb53e9d699",
       "origin": "imported coursework"
     },
     {
       "path": "computer_vision/final_waste_classifier/docs/DEMO_RECORDING_PLAN.md",
-      "bytes": 2377,
-      "sha256": "6a87cdc6f0ddf03601413787d9a2cb4a8c480d946fb86672dd7b9f3698152fc1",
+      "bytes": 2576,
+      "sha256": "f5f3a2b238e1aff59c5ce71639de5fd2bead84c9c368f613fb4fc83b6465ede1",
       "origin": "imported coursework"
     },
     {
       "path": "computer_vision/final_waste_classifier/docs/PRESENTATION_NOTES.md",
-      "bytes": 2856,
-      "sha256": "d9b81bd8d80f97399e68104d62b34e3ec4b8d42f1db037d099a089846a93cd30",
+      "bytes": 3031,
+      "sha256": "8b9f37886c18114e6a688dc6bfa35aa8917f27f7e402bc9da6b51cc31e202741",
       "origin": "imported coursework"
     },
     {
       "path": "computer_vision/final_waste_classifier/docs/PROVENANCE.md",
-      "bytes": 2445,
-      "sha256": "d00fdca7993d0bedcbcc90f9873dd998a3e0b8cb015fde3fcd79c4954f622320",
+      "bytes": 2855,
+      "sha256": "35d76462cb91034f370822401dc026ab131cd066001bf445d5f29e446cf28386",
       "origin": "imported coursework"
     },
     {
@@ -1370,14 +1382,14 @@
     },
     {
       "path": "computer_vision/final_waste_classifier/docs/presentation.pdf",
-      "bytes": 2324549,
-      "sha256": "2204ef54877b2f1ec1a9c51fb8547ed99274f5e7279d89503e285dab781892b1",
+      "bytes": 2325948,
+      "sha256": "eaddcc0df690859636e6f7bb2f711d934dfc6e323087b922693c143d6dbf15f5",
       "origin": "imported coursework"
     },
     {
       "path": "computer_vision/final_waste_classifier/docs/proposal.pdf",
-      "bytes": 1467725,
-      "sha256": "698fbd952b00d07a03aa69be54e8c15e1e8172e941bf99e98139a8ff040f4dd2",
+      "bytes": 1482384,
+      "sha256": "425e5594f73b46d57c63a1d7b3736fa38a3d6e079c3351b08595f54a1bc6450c",
       "origin": "imported coursework"
     },
     {
@@ -1496,8 +1508,8 @@
     },
     {
       "path": "computer_vision/final_waste_classifier/results/package_manifest.json",
-      "bytes": 6780,
-      "sha256": "2077e6519768611cbea845296be97477a0807f5a6f5127908d4bf2548d537c40",
+      "bytes": 6122,
+      "sha256": "311517b9e859aaad9d4fcc7cc321947604bd37baed85efeea4764fca1d4f1198",
       "origin": "imported coursework"
     },
     {
@@ -1562,8 +1574,8 @@
     },
     {
       "path": "deep_learning/README.md",
-      "bytes": 1663,
-      "sha256": "c153b75f14983ecbdd7d11ef896cc54bccc2f94fccbe4547eb3be5a35d68cf87",
+      "bytes": 1699,
+      "sha256": "c327be5f75ad92320f328470a151a94773473a0a917fabbf917c80c2af43899a",
       "origin": "portfolio documentation or validation"
     },
     {
@@ -1832,8 +1844,8 @@
     },
     {
       "path": "deep_learning/module_13_agents/README.md",
-      "bytes": 9716,
-      "sha256": "a2374105c9d22355293c6e7dd2a57d88362277ce05f5a9aba965065668badd28",
+      "bytes": 9691,
+      "sha256": "9fa9803897239f0e4e2dd84abd69b91863d6d2c7d08c0a14f827179d5000ec08",
       "origin": "imported coursework"
     },
     {
@@ -1988,8 +2000,8 @@
     },
     {
       "path": "robotics/README.md",
-      "bytes": 1969,
-      "sha256": "43c8a9e52d52d110b9fcb631084a3c954248c507a8846be036b47314ec4ff252",
+      "bytes": 2005,
+      "sha256": "31a7a944b22eaed85e2833791e32eaecd82a3626efc23d4e7f6ee8179a4fbc8f",
       "origin": "portfolio documentation or validation"
     },
     {
@@ -2090,8 +2102,8 @@
     },
     {
       "path": "supplementary/FraudGuard/README.md",
-      "bytes": 2753,
-      "sha256": "aaeb722156e1c243f946d376172ff6c8131131fab731daaaceff308aa43656a9",
+      "bytes": 2856,
+      "sha256": "0588f90c95f8dcbef746d7280b0601d06bfd282a622840e7d4c3cedb4bc24c42",
       "origin": "portfolio documentation or validation"
     },
     {
@@ -2120,14 +2132,14 @@
     },
     {
       "path": "supplementary/FraudGuard/execution_provenance.json",
-      "bytes": 1439,
-      "sha256": "b6848bc4c576a3a13053b69af9db23fc8a238a10bbb870f7c27e8b86008f98c9",
+      "bytes": 1628,
+      "sha256": "9c4dc93233690b9df541d7805d279c3393c49cb2db85ca494fdda6df10ac1bb4",
       "origin": "portfolio documentation or validation"
     },
     {
       "path": "validation.json",
       "bytes": 5396,
-      "sha256": "451a2b629d7e7c9f0cd279401caa6b88c8de8e679f7f51463f0bc0777a872fd5",
+      "sha256": "0344e15b9cab260af1beaf1d6cc1bde497f3fa708f79e1eb3205bbb48cea5228",
       "origin": "portfolio documentation or validation"
     },
     {
@@ -2139,5 +2151,5 @@
   ],
   "date": "2026-12-06",
   "repository_url": "https://github.com/HonestAbeLabs/applied-ai-coursework-2026",
-  "repository_status": "Repository created by main chat; upload and anonymous-access verification pending"
+  "repository_status": "VERIFIED PUBLIC: main-chat anonymous HTTPS clone and exact SHA-256 equality for the 357-file base snapshot at the recorded commit. Later document revisions are outside that historical snapshot."
 }

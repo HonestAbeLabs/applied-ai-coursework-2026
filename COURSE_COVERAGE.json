@@ -45,15 +45,15 @@
   "capstone": {
     "included": "72-file completed FacultyPlan source package reconciled with prior public sanitation retained",
     "checks": "Completed-source rebuild, eight original test scripts and compiled-core integration/CSV/model check passed",
-    "pending": "Repository upload/access verification, student review, live presentation and Q&A"
+    "pending": "Student review, live presentation and Q&A"
   },
   "publication": {
     "repository_url": "https://github.com/HonestAbeLabs/applied-ai-coursework-2026",
     "identity_confirmed_by": "main chat",
     "created": true,
-    "content_uploaded": false,
-    "anonymous_access_verified": false,
-    "status": "Repository created by main chat; upload and anonymous-access verification pending",
+    "content_uploaded": true,
+    "anonymous_access_verified": true,
+    "status": "VERIFIED PUBLIC: main-chat anonymous HTTPS clone and exact SHA-256 equality for the 357-file base snapshot at the recorded commit. Later document revisions are outside that historical snapshot.",
     "intended_branch": "main",
     "course_folder_links": {
       "computer_vision": "https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/computer_vision",
@@ -61,8 +61,23 @@
       "robotics": "https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/robotics",
       "capstone": "https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/capstone"
     },
-    "course_link_status": "Prepared main-branch paths; not yet verified accessible",
-    "publication_actions_by_portfolio_chat": false
+    "course_link_status": "Course folders included in the verified public base snapshot",
+    "publication_actions_by_portfolio_chat": false,
+    "all_file_sha256_match": true,
+    "verified_commit": "420cb4060305aa90dee089e66b2da2ca535d9f08",
+    "verified_file_count": 357,
+    "verified_date": "2026-12-06",
+    "verified_by": "main chat",
+    "standalone_computer_vision": {
+      "url": "https://github.com/HonestAbeLabs/waste-classifier-itai1378",
+      "commit": "5d2ee5626db8c187fd8ad08c70ce55e23438fd0e",
+      "files": 43,
+      "anonymous_clone_verified": true,
+      "all_file_sha256_match": true,
+      "verified_date": "2026-12-06",
+      "snapshot": "before document-link refresh"
+    },
+    "later_revision_scope": "Subsequent document revisions and editable-deck additions are not covered by the historical base verification."
   },
   "supplementary_data_science": {
     "project": "FraudGuard, ITAI 2377",

@@ -1,6 +1,6 @@
 # Ibrahim Hasan - Applied AI coursework portfolio
 
-A local collection of documented course projects, code, executed notebooks and saved outputs. Prepared December 6, 2026. The [shared GitHub repository](https://github.com/HonestAbeLabs/applied-ai-coursework-2026) has been created by the main chat; file upload and anonymous-access verification are pending. This README does not claim course completion or independent authorship.
+A local collection of documented course projects, code, executed notebooks and saved outputs. Prepared December 6, 2026. The [shared GitHub repository](https://github.com/HonestAbeLabs/applied-ai-coursework-2026) is verified public: the main chat anonymously cloned all 357 files and matched every SHA-256 at commit `420cb4060305aa90dee089e66b2da2ca535d9f08` on December 6, 2026. Later document revisions and editable-deck additions are outside that recorded base snapshot. This README does not claim course completion or independent authorship.
 
 ## Explore the courses
 
@@ -30,11 +30,11 @@ Run `python3 verify_collection.py` from the repository. It verifies the file has
 
 ## Verified coursework submissions
 
-The main chat submitted the FraudGuard final (three files) and diffusion midterm (two files) to Canvas on December 6, 2026 at 2:27 p.m. Central. Diffusion is marked late. See [verified status](SUBMISSION_STATUS.json). This portfolio chat performed no Canvas actions; the four portfolio assignments, repository content upload and anonymous-access verification remain pending.
+The main chat submitted the FraudGuard final (three files) and diffusion midterm (two files) to Canvas on December 6, 2026 at 2:27 p.m. Central. Diffusion is marked late. See [verified status](SUBMISSION_STATUS.json). This portfolio chat performed no Canvas actions; the four portfolio assignments remain pending. Repository publication is verified separately.
 
 ## Public course paths
 
-These main-branch folder links are prepared for the created repository; content upload and access verification remain pending. Local navigation above already works.
+These course folders are included in the verified public base snapshot. Later document revisions are outside the recorded base snapshot. Local navigation reflects the files in this collection.
 
 - [Computer Vision](https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/computer_vision)
 - [Deep Learning](https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/deep_learning)

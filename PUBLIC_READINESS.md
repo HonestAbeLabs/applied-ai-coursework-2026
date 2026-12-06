@@ -1,6 +1,8 @@
 # Public readiness
 
-The local review copy targets the [created GitHub repository](https://github.com/HonestAbeLabs/applied-ai-coursework-2026). The main chat confirmed its identity; content upload and anonymous-access verification remain pending. This portfolio chat performed no GitHub or Canvas actions. See [publication status](PUBLICATION_STATUS.json).
+The [shared GitHub repository](https://github.com/HonestAbeLabs/applied-ai-coursework-2026) is **verified public**. On December 6, 2026, the main chat anonymously cloned all 357 files and matched every SHA-256 at commit `420cb4060305aa90dee089e66b2da2ca535d9f08`. The standalone CV repository was likewise verified for all 43 files at `5d2ee5626db8c187fd8ad08c70ce55e23438fd0e`. See [publication status](PUBLICATION_STATUS.json).
+
+Later document revisions and two added CV editable PPTX files are outside those recorded base snapshots. This portfolio chat performed no GitHub or Canvas actions.
 
 ## Included and excluded
 
@@ -16,4 +18,4 @@ FraudGuard is a hosted Colab run. The main chat verified the FraudGuard final an
 
 ## Before submission
 
-Upload the reviewed public subset through the main chat's authorized workflow and verify the repository and course folders open without account access. The portfolio PDFs now identify the created repository and disclose the pending upload/access checks. Review any course-specific authorship or demonstration requirements. The current repository does not certify completion of unperformed viewing, narrated recordings, hardware trials or unaided explanations.
+The repository-access requirement is backed by the main chat's anonymous clone and exact-hash receipts. The recorded verification applies to its named historical commit; it does not imply that later document revisions share the same hashes. The portfolio PDFs identify the verified public repository. Review any course-specific authorship or demonstration requirements. The current repository does not certify completion of unperformed viewing, narrated recordings, hardware trials or unaided explanations.
