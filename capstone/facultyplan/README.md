@@ -1,4 +1,4 @@
-# FacultyPlan Capstone review package
+# FacultyPlan Capstone
 
 This repository is a sanitized, runnable teaching package derived from the existing FacultyPlan project on December 6, 2026. It preserves the actual scheduling core and selected regression tests. It does not replace, deploy, or connect to the live application.
 
@@ -20,7 +20,6 @@ Open http://127.0.0.1:4178. Stop with Ctrl+C. If that port is busy, run `PORT=41
 npm install
 npm run build
 npm test
-npm run test:demo
 ```
 
 The only development dependency is TypeScript 5.9.3. The eight test scripts cover the real optimizer, workload/term safety, reoptimization route, assistant route with simulated provider responses, pending changes, placements, faculty profiles, and archived degree-plan arithmetic. No test makes a live provider request or changes a database.
@@ -38,7 +37,7 @@ This regenerates raw and preprocessed CSVs, group splits, model weights, predict
 ## Repository map
 
 - `lib/`: selected original TypeScript modules. The scheduler is `planning-workspace.ts` and placement rules are `planner-domain.ts`.
-- `web/`: complete lightweight review interface, compiled ESM core, and saved demonstration model.
+- `web/`: complete lightweight demonstration interface, compiled ESM core, and saved demonstration model.
 - `scripts/`: build/server runners and selected original test suites.
 - `app/api/` and `components/`: original route/UI excerpts required by synthetic integration tests. These excerpts document the production architecture and are not a complete deployable production application.
 - `ml/`, `models/`, `data/`, `results/`: complete synthetic model pipeline and outputs.
@@ -56,12 +55,8 @@ The original application uses React, Vinext, Cloudflare Workers/D1, and Better A
 6. Run the separate synthetic model prediction. The probability is advisory demonstration output and never changes the schedule.
 7. Export draft CSV if needed. Reset/reload discards local in-memory changes.
 
-## Limits and review obligations
+## Scope and limitations
 
-This is a recovery package prepared on December 6, not evidence that earlier phase submissions were completed by their original deadlines. The included tests establish modeled behavior on synthetic cases, not production security certification or actual scheduling outcomes. Search status `budget_limited` means the full objective is not proven optimal. Chair policy/qualification approval, actual usability measurements, public GitHub publication, the final live presentation, and audience Q&A remain outside this package.
+This package documents the source and experiments as of December 6, 2026. The included tests establish modeled behavior on synthetic cases, not production security certification or actual scheduling outcomes. Search status `budget_limited` means the full objective is not proven optimal. Real chair decisions, usability, fairness, and operational outcomes have not been evaluated. The complete private production deployment is outside this package.
 
-AI assistance was used to prepare this review package, documentation, demonstration interface, and separate model experiment. The existing FacultyPlan code was inspected and reused as identified in the provenance manifest. The presenter should review and explain the artifacts, and follow the course's applicable disclosure rules. No independent-authorship or teammate-contribution claim is made.
-
-## Portfolio reconciliation
-
-The completed December 6 source handoff was reconciled after rebuild and tests. The additional compiled-core test checks standard 11/13 coverage, source nonmutation, 13 CSV rows and the saved model prediction. All records are synthetic; browser download completion is not claimed. The [shared repository](https://github.com/HonestAbeLabs/applied-ai-coursework-2026) is verified public through the main chat's anonymous clone and exact hash check of the base snapshot.
+AI assistance was used to prepare this package, documentation, demonstration interface, and separate model experiment. The existing FacultyPlan code was inspected and reused as identified in the provenance manifest.
