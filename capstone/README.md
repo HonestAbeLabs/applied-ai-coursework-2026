@@ -14,10 +14,10 @@ From `facultyplan/`, run `npm start` with Node.js 22.13+ and open the printed lo
 
 ## Data, sources and privacy
 
-Included faculty profiles and all model records are synthetic. Archived public catalog definitions are reference metadata, not a claim of current curriculum approval. No original personnel workbook, live database, credential, school account or private raw record appears in this copy. The source provenance identifies reused code and modifications. Codex assisted the review package, model experiment and portfolio.
+Included faculty profiles and all model records are synthetic. Archived public catalog definitions are reference metadata, not a claim of current curriculum approval. No original personnel workbook, live database, credential, school account or private raw record appears in this copy. The source provenance identifies reused code and modifications. Codex assisted implementation, the model experiment and documentation.
 
-## Snapshot boundary
+## Evidence boundary
 
-The completed final handoff contains 72 source files. The portfolio reviewed five changed files, added nine files and removed an obsolete retry log; 58 existing public files remained unchanged. Prompt examples were anonymized, and a synthetic data dictionary, CSV export example and compiled-core test were added. The isolated rebuild, eight original test scripts and new integration/CSV/model check passed. Prior public sanitation was retained. This reconciliation does not assert Canvas submission of any Capstone phase. The repository is verified public. User review, live presentation and Q&A remain pending.
+The 72-file source includes the scheduling core, synthetic pipeline, model and test evidence. Eight test scripts and a compiled-core integration/CSV/model check passed. The local demonstration is not the complete private cloud deployment. No live presentation, audience Q&A or institutional rollout is evidenced here.
 
-Repository: [FacultyPlan course folder](https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/capstone). This course folder is included in the verified public base snapshot.
+Repository: [FacultyPlan course folder](https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/capstone).
