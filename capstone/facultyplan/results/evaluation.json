@@ -1,0 +1,154 @@
+{
+  "disclosure": "All examples and labels are synthetic. Test metrics estimate imitation of the specified generator, not real faculty suitability or deployment performance.",
+  "seed": 20261206,
+  "split_rows": {
+    "train": 720,
+    "validation": 240,
+    "test": 240
+  },
+  "split_positive": {
+    "train": 271,
+    "validation": 97,
+    "test": 88
+  },
+  "model_selection": [
+    {
+      "l2": 0.0,
+      "weights": [
+        -1.1732248554473113,
+        0.9004900296663358,
+        -0.5135884091561954,
+        -0.31108874304393597,
+        0.3083582091427995
+      ],
+      "intercept": -0.7161438981437572,
+      "validation_log_loss": 0.43994347950069423
+    },
+    {
+      "l2": 0.01,
+      "weights": [
+        -1.0567330478899257,
+        0.807663098526867,
+        -0.45832453441149623,
+        -0.27686736024514147,
+        0.2765628298859996
+      ],
+      "intercept": -0.6824436091873713,
+      "validation_log_loss": 0.4471913832432684
+    },
+    {
+      "l2": 0.1,
+      "weights": [
+        -0.6368561030492311,
+        0.4823329881703446,
+        -0.264126658396859,
+        -0.15809832615856875,
+        0.1617393767440138
+      ],
+      "intercept": -0.5788498419455124,
+      "validation_log_loss": 0.496972847264784
+    }
+  ],
+  "threshold_selection": "Highest validation F1 among 0.3,0.4,0.5,0.6,0.7; test untouched",
+  "threshold": 0.4,
+  "model": {
+    "train": {
+      "n": 720,
+      "accuracy": 0.7611111111111111,
+      "precision": 0.6655518394648829,
+      "recall": 0.7343173431734318,
+      "f1": 0.6982456140350877,
+      "roc_auc": 0.8310719187370047,
+      "brier": 0.15925065286136703,
+      "log_loss": 0.48541487722671445,
+      "confusion_matrix": {
+        "tn": 349,
+        "fp": 100,
+        "fn": 72,
+        "tp": 199
+      }
+    },
+    "validation": {
+      "n": 240,
+      "accuracy": 0.8208333333333333,
+      "precision": 0.8068181818181818,
+      "recall": 0.7319587628865979,
+      "f1": 0.7675675675675675,
+      "roc_auc": 0.8854804988825608,
+      "brier": 0.14048456860523093,
+      "log_loss": 0.43994347950069423,
+      "confusion_matrix": {
+        "tn": 126,
+        "fp": 17,
+        "fn": 26,
+        "tp": 71
+      }
+    },
+    "test": {
+      "n": 240,
+      "accuracy": 0.75,
+      "precision": 0.6346153846153846,
+      "recall": 0.75,
+      "f1": 0.6875,
+      "roc_auc": 0.8349656100478469,
+      "brier": 0.15601144522527116,
+      "log_loss": 0.4759986633025,
+      "confusion_matrix": {
+        "tn": 114,
+        "fp": 38,
+        "fn": 22,
+        "tp": 66
+      }
+    }
+  },
+  "baseline": {
+    "train": {
+      "n": 720,
+      "accuracy": 0.6236111111111111,
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "roc_auc": 0.5,
+      "brier": 0.23472029320987656,
+      "log_loss": 0.6622686049897244,
+      "confusion_matrix": {
+        "tn": 449,
+        "fp": 0,
+        "fn": 271,
+        "tp": 0
+      }
+    },
+    "validation": {
+      "n": 240,
+      "accuracy": 0.5958333333333333,
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "roc_auc": 0.5,
+      "brier": 0.24158757716049384,
+      "log_loss": 0.6762937179581286,
+      "confusion_matrix": {
+        "tn": 143,
+        "fp": 0,
+        "fn": 97,
+        "tp": 0
+      }
+    },
+    "test": {
+      "n": 240,
+      "accuracy": 0.6333333333333333,
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "roc_auc": 0.5,
+      "brier": 0.2323167438271605,
+      "log_loss": 0.6573598154507829,
+      "confusion_matrix": {
+        "tn": 152,
+        "fp": 0,
+        "fn": 88,
+        "tp": 0
+      }
+    }
+  }
+}

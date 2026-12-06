@@ -1,0 +1,25 @@
+PASS: Live route uses authorized history, a private response, and known source references
+PASS: Verified Alpha links return every Fall 2026 course in preview and live answers
+PASS: Missing, stale, and cross-profile history links fail closed
+PASS: Null and primitive context/array entries normalize safely
+PASS: Forged client history and private source fields never enter the provider packet
+PASS: No key is an explicitly labeled private preview with no upstream request
+PASS: Provider 401/429/500 and timeout use safe private preview fallback
+PASS: Incomplete, empty, malformed, refused, and invented citation responses fail closed
+PASS: Access rejection is returned before history or provider access
+PASS: Persistent rate limit prevents provider requests and is private
+PASS: Invalid body/question/content-type and oversized requests are controlled client errors
+PASS: Absent history never becomes invented audited evidence
+PASS: Failed or incomplete saved history never reaches the provider as complete evidence
+PASS: PT fallback respects two per term even with annual space and forged remaining fields
+PASS: Actual planner context counts current-term outside work toward the PT term cap exactly once
+PASS: Unknown or contradictory PT loads never become available zero-load faculty
+PASS: Editable degree-plan fallback retains draft provenance rather than inventing archived catalog authority
+PASS: Rule fallback keeps conflicting instructors in the concise answer and support in details
+PASS: Rule fallback keeps non-instructor source conflicts in the concise answer
+PASS: Unloaded sections never turn a supplied PT record into known capacity
+PASS: Dotted faculty names stay intact in the concise saved-profile answer
+PASS: Large PT lists use main-answer counts and retain every name in details
+PASS: Rule fallback keeps bounded-result counts in the concise answer
+PASS: Current course approval questions use saved authorized profiles, not client inventions or historical eligibility
+24 assistant route checks passed; 0 failed. All data and provider responses were synthetic.

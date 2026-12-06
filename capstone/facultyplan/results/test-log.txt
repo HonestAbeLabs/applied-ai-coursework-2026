@@ -1,0 +1,111 @@
+
+> facultyplan-capstone-review@1.0.0 test
+> node scripts/run-tests.mjs
+
+
+=== verify-optimizer.mjs ===
+PASS: A genuine greedy trap improves from three to all four assignments
+PASS: Small graph objectives equal an independent exhaustive oracle
+PASS: Meeting-constrained objectives match independent exhaustive enumeration
+PASS: Bounded search retains the greedy incumbent without claiming unproven optimality
+PASS: Existing assignments and locked empty sections remain byte-equivalent
+PASS: PT two-per-term and three-per-year limits include external load
+PASS: Schedule overlaps are blocked; back-to-back meetings remain possible
+PASS: History mode cannot bypass inactive, prohibited, degree, program, or course restrictions
+PASS: Wrapper returns the optimizer workspace and repeated runs preserve saved assignments
+  Dense fixture: 64ms; budget_limited; 74 search nodes.
+PASS: Dense 139-section / 65-faculty fixture remains bounded, safe, and no worse than greedy
+10 optimizer regression groups passed, including 51 independent exhaustive-oracle fixtures. Synthetic/in-memory only.
+
+=== verify-workspace-safety.mjs ===
+PASS: New semesters continue chronologically with an empty draft
+PASS: Semester defaults wrap Fall to Spring and retain academic year
+PASS: Semester defaults wrap Summer to Fall and advance academic year
+PASS: Semester defaults stop at the supported calendar-year boundary
+PASS: Adding a generated semester preserves saved terms and rejects duplicates
+PASS: Semester controls remain global and writer-gated in the header
+PASS: Baseline validated asynchronous assignment has no review issues
+PASS: PT outside-only term overload blocks approval without inventing an annual overload
+PASS: PT outside-only annual overload is checked across fall, spring, and summer
+PASS: Annual overload remains visible in a term with zero local or outside work
+PASS: Four outside sections surface both PT cap violations
+PASS: FT and FTT outside-only term caps use their separate configured maximums
+PASS: Inactive or needs-review status cannot hide existing PT outside workload
+PASS: Unknown employment with outside work requests review rather than assuming a zero cap
+PASS: At-limit PT and FT outside work remains acceptable
+PASS: Previous academic-year work does not consume this year’s PT cap
+PASS: Mixed local/outside overloads keep section diagnostics without duplicate faculty errors
+PASS: Term limit applies jointly across programs, not once per program
+PASS: Maximum teaching level and explicit course approval remain independent from employment
+PASS: Unconfirmed faculty and course information never silently grants assignment eligibility
+PASS: Matching respects annual outside loads, locks, and does not mutate the input
+PASS: Unavailable status does not waive workload maximums; it only excuses minimum review
+PASS: Faculty approvals and cross-term outside-load changes invalidate chair review
+Workspace safety verification passed: 23 groups.
+
+=== verify-reoptimization.mjs ===
+PASS: Explicit preview improves an existing greedy allocation without any database access or writes
+PASS: Default matching still fills only gaps and cannot be promoted to reassignment with forged options
+PASS: Access, revision, action, term, mode, workspace, and professor-reference guards reject without writes
+PASS: An assistant may preview changes but cannot approve the term
+PASS: Server revalidates optimized candidates instead of trusting optimizer output
+PASS: History preview retrieves department-scoped evidence and never trusts client-supplied history
+PASS: Applying a preview uses normal revision backup and CAS; stale saves fail
+PASS: Apply reloads current faculty and history so approval changes cannot be bypassed by a preview
+PASS: Locked assignments including history basis and all other-term state remain untouched in preview
+PASS: Locked empty sections are preserved byte-for-byte and cannot be filled by a preview
+PASS: A valid incumbent better than greedy survives a zero-search budget
+PASS: Equal objective solutions do not churn existing professor assignments
+PASS: Invalid unlocked existing assignments are removed and counted, never seeded as feasible
+13 reoptimization regression groups passed. Preview and apply are isolated; all fixtures and persistence responses are synthetic.
+
+=== verify-assistant-route.mjs ===
+PASS: Live route uses authorized history, a private response, and known source references
+PASS: Verified Alpha links return every Fall 2026 course in preview and live answers
+PASS: Missing, stale, and cross-profile history links fail closed
+PASS: Null and primitive context/array entries normalize safely
+PASS: Forged client history and private source fields never enter the provider packet
+PASS: No key is an explicitly labeled private preview with no upstream request
+PASS: Provider 401/429/500 and timeout use safe private preview fallback
+PASS: Incomplete, empty, malformed, refused, and invented citation responses fail closed
+PASS: Access rejection is returned before history or provider access
+PASS: Persistent rate limit prevents provider requests and is private
+PASS: Invalid body/question/content-type and oversized requests are controlled client errors
+PASS: Absent history never becomes invented audited evidence
+PASS: Failed or incomplete saved history never reaches the provider as complete evidence
+PASS: PT fallback respects two per term even with annual space and forged remaining fields
+PASS: Actual planner context counts current-term outside work toward the PT term cap exactly once
+PASS: Unknown or contradictory PT loads never become available zero-load faculty
+PASS: Editable degree-plan fallback retains draft provenance rather than inventing archived catalog authority
+PASS: Rule fallback keeps conflicting instructors in the concise answer and support in details
+PASS: Rule fallback keeps non-instructor source conflicts in the concise answer
+PASS: Unloaded sections never turn a supplied PT record into known capacity
+PASS: Dotted faculty names stay intact in the concise saved-profile answer
+PASS: Large PT lists use main-answer counts and retain every name in details
+PASS: Rule fallback keeps bounded-result counts in the concise answer
+PASS: Current course approval questions use saved authorized profiles, not client inventions or historical eligibility
+24 assistant route checks passed; 0 failed. All data and provider responses were synthetic.
+
+=== verify-pending-changes.mjs ===
+PASS: Opening unchanged editors, closing them, or reverting edits is clean
+PASS: Clean state never prompts or blocks navigation
+PASS: Changed editor prompts on reload, department switch, and sign-out; rejection preserves protection
+PASS: Multiple draft owners produce one combined confirmation and independent cleanup
+PASS: In-flight saves block account changes without a discard prompt and still warn on reload
+PASS: Accepting a switch/sign-out does not suppress warnings if its API later fails
+PASS: Only successful account changes suppress the final reload warning; new lifecycle resets suppression
+PASS: Matching review includes active incomplete profiles, excludes inactive, and matches ready count predicate
+8 pending-change/readiness regression groups passed.
+
+=== verify-planner-domain.ts ===
+Planner domain verification passed.
+
+=== verify-faculty-profiles.ts ===
+Faculty profile verification passed for 8 fictional profiles.
+
+=== verify-degree-plans.ts ===
+A.A.S.: 11 ITAI options; 29 included + 13 review + 18 excluded = 60 credits.
+B.A.T.: 21 ITAI options; 60 included + 18 review + 42 excluded = 120 credits.
+Degree plan verification passed.
+
+Test scripts: 8/8 passed.

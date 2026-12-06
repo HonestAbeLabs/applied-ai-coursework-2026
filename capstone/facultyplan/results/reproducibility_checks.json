@@ -1,0 +1,10 @@
+{
+  "group_leakage": false,
+  "preprocessing_fit": "train only",
+  "test_rows": 240,
+  "saved_model_prediction_identity": true,
+  "cleaning_count_checks": true,
+  "class_balance_not_stratified": "Group shuffle split; label balance reported separately",
+  "majority_class": 0,
+  "train_positive_prevalence": 0.3763888888888889
+}

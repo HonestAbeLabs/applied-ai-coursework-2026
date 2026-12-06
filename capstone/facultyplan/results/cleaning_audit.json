@@ -1,0 +1,39 @@
+{
+  "raw_rows": 1218,
+  "clean_rows": 1200,
+  "duplicates_removed": 12,
+  "invalid_rows_rejected": 6,
+  "remaining_capacity_missing": 66,
+  "rejected": [
+    {
+      "source_row": 1214,
+      "record_id": "INVALID-0",
+      "reason": "invalid type or range"
+    },
+    {
+      "source_row": 1215,
+      "record_id": "INVALID-1",
+      "reason": "invalid type or range"
+    },
+    {
+      "source_row": 1216,
+      "record_id": "INVALID-2",
+      "reason": "invalid type or range"
+    },
+    {
+      "source_row": 1217,
+      "record_id": "INVALID-3",
+      "reason": "invalid type or range"
+    },
+    {
+      "source_row": 1218,
+      "record_id": "INVALID-4",
+      "reason": "invalid type or range"
+    },
+    {
+      "source_row": 1219,
+      "record_id": "INVALID-5",
+      "reason": "invalid type or range"
+    }
+  ]
+}

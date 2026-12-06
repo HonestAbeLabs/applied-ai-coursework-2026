@@ -1,0 +1,5 @@
+
+> facultyplan-capstone-review@1.0.0 test:demo
+> node tests/verify-review-demo.mjs
+
+PASS: compiled core integration, 11/13 standard coverage, input nonmutation, 13-row CSV content, saved-model prediction. Browser download completion is not claimed.

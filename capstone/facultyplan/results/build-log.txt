@@ -1,0 +1,5 @@
+
+> facultyplan-capstone-review@1.0.0 build
+> node scripts/build.mjs
+
+Compiled the included FacultyPlan TypeScript modules to browser ESM.
