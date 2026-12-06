@@ -18,6 +18,6 @@ Included faculty profiles and all model records are synthetic. Archived public c
 
 ## Snapshot boundary
 
-The completed final handoff contains 72 source files. The portfolio reviewed five changed files, added nine files and removed an obsolete retry log; 58 existing public files remained unchanged. Prompt examples were anonymized, and a synthetic data dictionary, CSV export example and compiled-core test were added. The isolated rebuild, eight original test scripts and new integration/CSV/model check passed. Prior public sanitation was retained. This reconciliation does not assert Canvas submission of any Capstone phase. Repository upload/access verification, user review, live presentation and Q&A remain pending.
+The completed final handoff contains 72 source files. The portfolio reviewed five changed files, added nine files and removed an obsolete retry log; 58 existing public files remained unchanged. Prompt examples were anonymized, and a synthetic data dictionary, CSV export example and compiled-core test were added. The isolated rebuild, eight original test scripts and new integration/CSV/model check passed. Prior public sanitation was retained. This reconciliation does not assert Canvas submission of any Capstone phase. The repository is verified public. User review, live presentation and Q&A remain pending.
 
-Repository: [FacultyPlan course folder](https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/capstone). The repository is created; this folder awaits upload and anonymous-access verification.
+Repository: [FacultyPlan course folder](https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/capstone). This course folder is included in the verified public base snapshot.
