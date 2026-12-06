@@ -24,65 +24,51 @@
       "13 agent"
     ],
     "gaps": [
-      "Arrival viewing remains unfulfilled",
-      "Agent narrated recording and student review pending"
+      "No completed Arrival film-viewing reflection is documented.",
+      "No narrated agent recording is included."
     ],
     "agent_assessment": "20 original choice/numeric exercises; persistent scored history; prescribed performance-based difficulty/path updates. 46 unit tests, 40 grading fixtures, seven path checks; nine locally executed notebook cells.",
-    "agent_limits": "No free-text grading or validated mastery; public finite bank, fixed path rules, no LLM, no human learning outcomes.",
-    "diffusion_submission": "Submitted to Canvas by the main chat on December 6, 2026 at 2:27 p.m. Central; both required files appear in the verified receipt. Canvas marks this submission late. No Canvas action was performed by this portfolio chat."
+    "agent_limits": "No free-text grading or validated mastery; public finite bank, fixed path rules, no LLM, no human learning outcomes."
   },
   "robotics": {
-    "included": "Courtesy Greeter software, tests, simulated outputs, hardware checklist",
-    "gaps": [
-      "Physical PiDog run and new demo pending",
-      "Lab 1 actual Pi 5 proof pending",
-      "Lab 2 calibration records/observations pending",
-      "Lab 7 authentic steps/reflection pending",
-      "Midterm individual actions need confirmation"
+    "included": "Courtesy Greeter code, tests, synthetic simulation evidence and technical summary",
+    "evidence_limits": [
+      "No physical PiDog run or calibration record.",
+      "No complete individual hardware/lab account."
     ],
-    "excluded_for_public_review": "Private video frames and correction documents"
+    "excluded": "Unfilled hardware results, personal video frames and correction documents."
   },
   "capstone": {
-    "included": "72-file completed FacultyPlan source package reconciled with prior public sanitation retained",
+    "included": "72-file FacultyPlan source, synthetic pipeline/model and local demonstration",
     "checks": "Completed-source rebuild, eight original test scripts and compiled-core integration/CSV/model check passed",
-    "pending": "Student review, live presentation and Q&A"
+    "evidence_limits": "No live presentation, audience Q&A or institutional rollout is documented."
   },
   "publication": {
     "repository_url": "https://github.com/HonestAbeLabs/applied-ai-coursework-2026",
-    "identity_confirmed_by": "main chat",
-    "created": true,
-    "content_uploaded": true,
+    "status": "Verified public repository; the dated snapshot below records prior anonymous clone/hash verification. Later editorial revisions are outside that recorded snapshot.",
+    "verified_date": "2026-12-06",
+    "verified_commit": "374375843590f9c382ba035fa713e740c7b96a9b",
+    "verified_file_count": 359,
     "anonymous_access_verified": true,
-    "status": "VERIFIED PUBLIC: main-chat anonymous HTTPS clone and exact SHA-256 equality for the 357-file base snapshot at the recorded commit. Later document revisions are outside that historical snapshot.",
-    "intended_branch": "main",
+    "all_file_sha256_match": true,
     "course_folder_links": {
       "computer_vision": "https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/computer_vision",
       "deep_learning": "https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/deep_learning",
       "robotics": "https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/robotics",
       "capstone": "https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/capstone"
     },
-    "course_link_status": "Course folders included in the verified public base snapshot",
-    "publication_actions_by_portfolio_chat": false,
-    "all_file_sha256_match": true,
-    "verified_commit": "420cb4060305aa90dee089e66b2da2ca535d9f08",
-    "verified_file_count": 357,
-    "verified_date": "2026-12-06",
-    "verified_by": "main chat",
     "standalone_computer_vision": {
       "url": "https://github.com/HonestAbeLabs/waste-classifier-itai1378",
-      "commit": "5d2ee5626db8c187fd8ad08c70ce55e23438fd0e",
-      "files": 43,
-      "anonymous_clone_verified": true,
-      "all_file_sha256_match": true,
+      "verified_commit": "1c65f73ee37f55cb2a5d0c8c0625f328e07bfa78",
+      "verified_file_count": 45,
       "verified_date": "2026-12-06",
-      "snapshot": "before document-link refresh"
-    },
-    "later_revision_scope": "Subsequent document revisions and editable-deck additions are not covered by the historical base verification."
+      "anonymous_access_verified": true,
+      "all_file_sha256_match": true
+    }
   },
   "supplementary_data_science": {
     "project": "FraudGuard, ITAI 2377",
     "execution": "Hosted Colab CPU, December 6, 2026: all 11 cells and 144 response-structure checks passed",
-    "submission": "Submitted to Canvas by the main chat on December 6, 2026 at 2:27 p.m. Central; the receipt contains all three required files. No Canvas action was performed by this portfolio chat.",
     "scope": "Optional supplement; does not replace any of the four portfolio course requirements"
   }
 }
