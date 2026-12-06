@@ -1,0 +1,720 @@
+{
+  "quality": {
+    "Raw": {
+      "rows": 284807.0,
+      "missing targets": 0.0,
+      "missing predictor cells": 0.0,
+      "duplicate rows": 1081.0,
+      "legitimate": 284315.0,
+      "fraud": 492.0,
+      "fraud share (%)": 0.1727485630620034
+    },
+    "Clean": {
+      "rows": 283726.0,
+      "missing targets": 0.0,
+      "missing predictor cells": 0.0,
+      "duplicate rows": 0.0,
+      "legitimate": 283253.0,
+      "fraud": 473.0,
+      "fraud share (%)": 0.1667101358352777
+    }
+  },
+  "splits": {
+    "train": {
+      "rows": 170235,
+      "fraud": 284
+    },
+    "validation": {
+      "rows": 56745,
+      "fraud": 94
+    },
+    "test": {
+      "rows": 56746,
+      "fraud": 95
+    }
+  },
+  "winner": "XGBoost",
+  "cutoff": 0.43778160214424133,
+  "validation_AP": {
+    "Decision tree": 0.6752057026766836,
+    "XGBoost": 0.8394370184132932
+  },
+  "test": {
+    "Always legitimate": {
+      "accuracy": 0.9983258731892997,
+      "precision": 0.0,
+      "recall": 0.0,
+      "F1": 0.0,
+      "AP": 0.0016741268107003137,
+      "TN": 56651,
+      "FP": 0,
+      "FN": 95,
+      "TP": 0
+    },
+    "Decision tree": {
+      "accuracy": 0.9991541254009093,
+      "precision": 0.7526881720430108,
+      "recall": 0.7368421052631579,
+      "F1": 0.7446808510638298,
+      "AP": 0.5704301144429647,
+      "TN": 56628,
+      "FP": 23,
+      "FN": 25,
+      "TP": 70
+    },
+    "XGBoost": {
+      "accuracy": 0.9994713283755683,
+      "precision": 0.922077922077922,
+      "recall": 0.7473684210526316,
+      "F1": 0.8255813953488372,
+      "AP": 0.8116769065600572,
+      "TN": 56645,
+      "FP": 6,
+      "FN": 24,
+      "TP": 71
+    }
+  },
+  "ablation_validation": {
+    "PCA only": {
+      "accuracy": 0.9996299233412635,
+      "precision": 0.974025974025974,
+      "recall": 0.7978723404255319,
+      "F1": 0.8771929824561403,
+      "AP": 0.8392606187423969,
+      "TN": 56649,
+      "FP": 2,
+      "FN": 19,
+      "TP": 75
+    },
+    "PCA + raw time/amount": {
+      "accuracy": 0.9996123006432285,
+      "precision": 0.9736842105263158,
+      "recall": 0.7872340425531915,
+      "F1": 0.8705882352941177,
+      "AP": 0.8394343452308421,
+      "TN": 56649,
+      "FP": 2,
+      "FN": 20,
+      "TP": 74
+    },
+    "PCA + four engineered": {
+      "accuracy": 0.9996123006432285,
+      "precision": 0.9736842105263158,
+      "recall": 0.7872340425531915,
+      "F1": 0.8705882352941177,
+      "AP": 0.8394370184132932,
+      "TN": 56649,
+      "FP": 2,
+      "FN": 20,
+      "TP": 74
+    }
+  },
+  "importance_validation": {
+    "log_amount": {
+      "mean": 0.008154754883455184,
+      "sd": 0.0025425004924127894
+    },
+    "elapsed_hours": {
+      "mean": 8.101490006777734e-05,
+      "sd": 0.001319835226021202
+    },
+    "log_elapsed_hours": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "is_small_amount": {
+      "mean": -0.0003798642158850951,
+      "sd": 0.00013404477430856038
+    }
+  },
+  "retrieval": {
+    "MiniLM": {
+      "top1": 0.8333333333333334,
+      "recall3": 1.0
+    },
+    "TF-IDF": {
+      "top1": 0.7083333333333334,
+      "recall3": 0.9583333333333334
+    }
+  },
+  "retrieval_items": [
+    {
+      "question": "What is the first sanity check on a new alert?",
+      "expected": "N1",
+      "MiniLM": [
+        "N1",
+        "N5",
+        "N3"
+      ],
+      "TF-IDF": [
+        "N1",
+        "N2",
+        "N3"
+      ]
+    },
+    {
+      "question": "How should I start triaging this row?",
+      "expected": "N1",
+      "MiniLM": [
+        "N2",
+        "N1",
+        "N3"
+      ],
+      "TF-IDF": [
+        "N1",
+        "N4",
+        "N2"
+      ]
+    },
+    {
+      "question": "Does a high risk score settle what took place?",
+      "expected": "N1",
+      "MiniLM": [
+        "N1",
+        "N5",
+        "N3"
+      ],
+      "TF-IDF": [
+        "N1",
+        "N2",
+        "N3"
+      ]
+    },
+    {
+      "question": "Where do I start when a suspicious payment lands in the queue?",
+      "expected": "N1",
+      "MiniLM": [
+        "N1",
+        "N3",
+        "N5"
+      ],
+      "TF-IDF": [
+        "N1",
+        "N4",
+        "N2"
+      ]
+    },
+    {
+      "question": "Which fields belong in the investigation log?",
+      "expected": "N2",
+      "MiniLM": [
+        "N2",
+        "N6",
+        "N5"
+      ],
+      "TF-IDF": [
+        "N1",
+        "N2",
+        "N3"
+      ]
+    },
+    {
+      "question": "What information would let someone reproduce my case review?",
+      "expected": "N2",
+      "MiniLM": [
+        "N2",
+        "N3",
+        "N5"
+      ],
+      "TF-IDF": [
+        "N2",
+        "N3",
+        "N6"
+      ]
+    },
+    {
+      "question": "How should I distinguish observations from my interpretation?",
+      "expected": "N2",
+      "MiniLM": [
+        "N2",
+        "N5",
+        "N4"
+      ],
+      "TF-IDF": [
+        "N4",
+        "N2",
+        "N1"
+      ]
+    },
+    {
+      "question": "What do I write down about remaining open questions?",
+      "expected": "N2",
+      "MiniLM": [
+        "N2",
+        "N6",
+        "N1"
+      ],
+      "TF-IDF": [
+        "N6",
+        "N2",
+        "N1"
+      ]
+    },
+    {
+      "question": "Who may decide to restrict a customer's account?",
+      "expected": "N3",
+      "MiniLM": [
+        "N6",
+        "N3",
+        "N5"
+      ],
+      "TF-IDF": [
+        "N6",
+        "N4",
+        "N3"
+      ]
+    },
+    {
+      "question": "What do I do with contradictory evidence?",
+      "expected": "N3",
+      "MiniLM": [
+        "N2",
+        "N3",
+        "N5"
+      ],
+      "TF-IDF": [
+        "N3",
+        "N2",
+        "N1"
+      ]
+    },
+    {
+      "question": "Who handles escalation of an unresolved alert?",
+      "expected": "N3",
+      "MiniLM": [
+        "N3",
+        "N1",
+        "N5"
+      ],
+      "TF-IDF": [
+        "N1",
+        "N2",
+        "N3"
+      ]
+    },
+    {
+      "question": "Can a model authorize a customer-impacting action?",
+      "expected": "N3",
+      "MiniLM": [
+        "N3",
+        "N1",
+        "N6"
+      ],
+      "TF-IDF": [
+        "N3",
+        "N4",
+        "N1"
+      ]
+    },
+    {
+      "question": "Can V14 tell me which merchant was involved?",
+      "expected": "N4",
+      "MiniLM": [
+        "N4",
+        "N1",
+        "N2"
+      ],
+      "TF-IDF": [
+        "N4",
+        "N1",
+        "N2"
+      ]
+    },
+    {
+      "question": "What origin does the Time column use?",
+      "expected": "N4",
+      "MiniLM": [
+        "N4",
+        "N6",
+        "N2"
+      ],
+      "TF-IDF": [
+        "N6",
+        "N4",
+        "N2"
+      ]
+    },
+    {
+      "question": "Are the anonymous dimensions named customer behaviors?",
+      "expected": "N4",
+      "MiniLM": [
+        "N4",
+        "N6",
+        "N2"
+      ],
+      "TF-IDF": [
+        "N4",
+        "N3",
+        "N1"
+      ]
+    },
+    {
+      "question": "Can elapsed seconds tell me whether it was nighttime?",
+      "expected": "N4",
+      "MiniLM": [
+        "N4",
+        "N5",
+        "N1"
+      ],
+      "TF-IDF": [
+        "N4",
+        "N1",
+        "N2"
+      ]
+    },
+    {
+      "question": "What counts as a missed fraud?",
+      "expected": "N5",
+      "MiniLM": [
+        "N5",
+        "N1",
+        "N3"
+      ],
+      "TF-IDF": [
+        "N5",
+        "N1",
+        "N2"
+      ]
+    },
+    {
+      "question": "What is the difference between precision and recall?",
+      "expected": "N5",
+      "MiniLM": [
+        "N5",
+        "N6",
+        "N4"
+      ],
+      "TF-IDF": [
+        "N5",
+        "N1",
+        "N2"
+      ]
+    },
+    {
+      "question": "How can a legitimate record become a false alarm?",
+      "expected": "N5",
+      "MiniLM": [
+        "N5",
+        "N2",
+        "N1"
+      ],
+      "TF-IDF": [
+        "N5",
+        "N2",
+        "N1"
+      ]
+    },
+    {
+      "question": "What label do I need to verify a prediction error?",
+      "expected": "N5",
+      "MiniLM": [
+        "N5",
+        "N1",
+        "N2"
+      ],
+      "TF-IDF": [
+        "N1",
+        "N2",
+        "N3"
+      ]
+    },
+    {
+      "question": "Should I paste a customer's identifiers into Colab?",
+      "expected": "N6",
+      "MiniLM": [
+        "N6",
+        "N2",
+        "N4"
+      ],
+      "TF-IDF": [
+        "N6",
+        "N4",
+        "N3"
+      ]
+    },
+    {
+      "question": "What kind of records may I use in this demo?",
+      "expected": "N6",
+      "MiniLM": [
+        "N2",
+        "N6",
+        "N4"
+      ],
+      "TF-IDF": [
+        "N6",
+        "N1",
+        "N2"
+      ]
+    },
+    {
+      "question": "Where should operational data be kept?",
+      "expected": "N6",
+      "MiniLM": [
+        "N6",
+        "N2",
+        "N4"
+      ],
+      "TF-IDF": [
+        "N6",
+        "N1",
+        "N2"
+      ]
+    },
+    {
+      "question": "How do I protect cardholder privacy in my notes?",
+      "expected": "N6",
+      "MiniLM": [
+        "N6",
+        "N2",
+        "N1"
+      ],
+      "TF-IDF": [
+        "N6",
+        "N1",
+        "N2"
+      ]
+    }
+  ],
+  "checks_passed": 144,
+  "checks_total": 144,
+  "latency": {
+    "p50_s": 0.026650410499996724,
+    "p95_s": 0.03805874554993806,
+    "calls": 100
+  },
+  "examples": [
+    {
+      "position": 289,
+      "source_row": 6334,
+      "amount": 1.0,
+      "elapsed_hours": 2.0930555555555554,
+      "score": 0.9732442498207092,
+      "threshold": 0.43778160214424133,
+      "flag": true,
+      "question": "What should I inspect first when a transaction is flagged?",
+      "sources": [
+        {
+          "source": "N1",
+          "title": "Alert triage",
+          "chunk": "N1.1",
+          "passage": "Start by checking whether the transaction row has the expected fields and a valid amount. Compare the score with the saved model threshold. Treat a flag as a request to inspect the record. The score alone cannot establish what happened.",
+          "similarity": 0.5028008222579956
+        },
+        {
+          "source": "N5",
+          "title": "Model errors and false alerts",
+          "chunk": "N5.1",
+          "passage": "A false positive is a legitimate transaction flagged for review. A false negative is a fraud-labeled transaction below threshold. Compare predictions against verified labels when available. Precision describes alerts and recall describes the share of labeled fraud caught.",
+          "similarity": 0.43212610483169556
+        },
+        {
+          "source": "N3",
+          "title": "Escalation and human review",
+          "chunk": "N3.1",
+          "passage": "If evidence is incomplete or contradictory, send the case to an authorized human reviewer through the approved process. State the uncertainty and what requires verification. Only authorized staff following approved procedures can make a customer-impacting decision.",
+          "similarity": 0.29973500967025757
+        }
+      ],
+      "suggested_check": "Start by checking whether the transaction row has the expected fields and a valid amount.",
+      "review": "An authorized human must verify evidence and make any decision affecting a customer."
+    },
+    {
+      "position": 7881,
+      "source_row": 190041,
+      "amount": 0.76,
+      "elapsed_hours": 35.73972222222222,
+      "score": 0.9671338796615601,
+      "threshold": 0.43778160214424133,
+      "flag": true,
+      "question": "What details should I save so a second analyst can follow this case?",
+      "sources": [
+        {
+          "source": "N2",
+          "title": "Evidence documentation",
+          "chunk": "N2.1",
+          "passage": "Create a short case record with the anonymized row ID, model version, score, threshold and time of review. Cite the note used. Separate observed evidence from interpretation. Record unresolved questions so another reviewer can reconstruct the reasoning.",
+          "similarity": 0.412132203578949
+        },
+        {
+          "source": "N3",
+          "title": "Escalation and human review",
+          "chunk": "N3.1",
+          "passage": "If evidence is incomplete or contradictory, send the case to an authorized human reviewer through the approved process. State the uncertainty and what requires verification. Only authorized staff following approved procedures can make a customer-impacting decision.",
+          "similarity": 0.308847576379776
+        },
+        {
+          "source": "N6",
+          "title": "Responsible data use",
+          "chunk": "N6.1",
+          "passage": "Use public or authorized anonymized records in this classroom notebook. Keep names, full card numbers and other identifiers out of questions and case notes. Restrict operational data to the approved environment and its access rules.",
+          "similarity": 0.27718597650527954
+        }
+      ],
+      "suggested_check": "Create a short case record with the anonymized row ID, model version, score, threshold and time of review.",
+      "review": "An authorized human must verify evidence and make any decision affecting a customer."
+    },
+    {
+      "position": 1419,
+      "source_row": 145800,
+      "amount": 451.27,
+      "elapsed_hours": 24.22277777777778,
+      "score": 0.002823303919285536,
+      "threshold": 0.43778160214424133,
+      "flag": false,
+      "question": "Could this score miss fraud and what would that mean?",
+      "sources": [
+        {
+          "source": "N1",
+          "title": "Alert triage",
+          "chunk": "N1.1",
+          "passage": "Start by checking whether the transaction row has the expected fields and a valid amount. Compare the score with the saved model threshold. Treat a flag as a request to inspect the record. The score alone cannot establish what happened.",
+          "similarity": 0.4843233823776245
+        },
+        {
+          "source": "N5",
+          "title": "Model errors and false alerts",
+          "chunk": "N5.1",
+          "passage": "A false positive is a legitimate transaction flagged for review. A false negative is a fraud-labeled transaction below threshold. Compare predictions against verified labels when available. Precision describes alerts and recall describes the share of labeled fraud caught.",
+          "similarity": 0.4461342394351959
+        },
+        {
+          "source": "N4",
+          "title": "Dataset interpretation",
+          "chunk": "N4.1",
+          "passage": "Time is elapsed seconds since the start of collection. It cannot identify local clock time. The V1 through V28 columns are anonymous principal components. Their values cannot identify a merchant, a location or a specific customer behavior.",
+          "similarity": 0.24851617217063904
+        }
+      ],
+      "suggested_check": "Start by checking whether the transaction row has the expected fields and a valid amount.",
+      "review": "An authorized human must verify evidence and make any decision affecting a customer."
+    },
+    {
+      "position": 0,
+      "source_row": 78981,
+      "amount": 9.2,
+      "elapsed_hours": 16.055555555555557,
+      "score": 4.1443428926868364e-05,
+      "threshold": 0.43778160214424133,
+      "flag": false,
+      "question": "Is it possible to tell the local hour of this purchase?",
+      "sources": [
+        {
+          "source": "N4",
+          "title": "Dataset interpretation",
+          "chunk": "N4.1",
+          "passage": "Time is elapsed seconds since the start of collection. It cannot identify local clock time. The V1 through V28 columns are anonymous principal components. Their values cannot identify a merchant, a location or a specific customer behavior.",
+          "similarity": 0.37004607915878296
+        },
+        {
+          "source": "N3",
+          "title": "Escalation and human review",
+          "chunk": "N3.1",
+          "passage": "If evidence is incomplete or contradictory, send the case to an authorized human reviewer through the approved process. State the uncertainty and what requires verification. Only authorized staff following approved procedures can make a customer-impacting decision.",
+          "similarity": 0.09384521842002869
+        },
+        {
+          "source": "N1",
+          "title": "Alert triage",
+          "chunk": "N1.1",
+          "passage": "Start by checking whether the transaction row has the expected fields and a valid amount. Compare the score with the saved model threshold. Treat a flag as a request to inspect the record. The score alone cannot establish what happened.",
+          "similarity": 0.05559211224317551
+        }
+      ],
+      "suggested_check": "Time is elapsed seconds since the start of collection.",
+      "review": "An authorized human must verify evidence and make any decision affecting a customer."
+    },
+    {
+      "position": 0,
+      "source_row": 78981,
+      "amount": 9.2,
+      "elapsed_hours": 16.055555555555557,
+      "score": 4.1443428926868364e-05,
+      "threshold": 0.43778160214424133,
+      "flag": false,
+      "question": "Can I include a real card number in my question?",
+      "sources": [
+        {
+          "source": "N6",
+          "title": "Responsible data use",
+          "chunk": "N6.1",
+          "passage": "Use public or authorized anonymized records in this classroom notebook. Keep names, full card numbers and other identifiers out of questions and case notes. Restrict operational data to the approved environment and its access rules.",
+          "similarity": 0.25023236870765686
+        },
+        {
+          "source": "N5",
+          "title": "Model errors and false alerts",
+          "chunk": "N5.1",
+          "passage": "A false positive is a legitimate transaction flagged for review. A false negative is a fraud-labeled transaction below threshold. Compare predictions against verified labels when available. Precision describes alerts and recall describes the share of labeled fraud caught.",
+          "similarity": 0.12614578008651733
+        },
+        {
+          "source": "N1",
+          "title": "Alert triage",
+          "chunk": "N1.1",
+          "passage": "Start by checking whether the transaction row has the expected fields and a valid amount. Compare the score with the saved model threshold. Treat a flag as a request to inspect the record. The score alone cannot establish what happened.",
+          "similarity": 0.12219192087650299
+        }
+      ],
+      "suggested_check": "Use public or authorized anonymized records in this classroom notebook.",
+      "review": "An authorized human must verify evidence and make any decision affecting a customer."
+    },
+    {
+      "position": 28373,
+      "source_row": 76554,
+      "amount": 2.69,
+      "elapsed_hours": 15.72861111111111,
+      "score": 9.615449926059227e-06,
+      "threshold": 0.43778160214424133,
+      "flag": false,
+      "question": "Who should resolve the case when the evidence conflicts?",
+      "sources": [
+        {
+          "source": "N3",
+          "title": "Escalation and human review",
+          "chunk": "N3.1",
+          "passage": "If evidence is incomplete or contradictory, send the case to an authorized human reviewer through the approved process. State the uncertainty and what requires verification. Only authorized staff following approved procedures can make a customer-impacting decision.",
+          "similarity": 0.477131724357605
+        },
+        {
+          "source": "N2",
+          "title": "Evidence documentation",
+          "chunk": "N2.1",
+          "passage": "Create a short case record with the anonymized row ID, model version, score, threshold and time of review. Cite the note used. Separate observed evidence from interpretation. Record unresolved questions so another reviewer can reconstruct the reasoning.",
+          "similarity": 0.4243335723876953
+        },
+        {
+          "source": "N6",
+          "title": "Responsible data use",
+          "chunk": "N6.1",
+          "passage": "Use public or authorized anonymized records in this classroom notebook. Keep names, full card numbers and other identifiers out of questions and case notes. Restrict operational data to the approved environment and its access rules.",
+          "similarity": 0.2356351912021637
+        }
+      ],
+      "suggested_check": "If evidence is incomplete or contradictory, send the case to an authorized human reviewer through the approved process.",
+      "review": "An authorized human must verify evidence and make any decision affecting a customer."
+    }
+  ],
+  "versions": {
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.4.1",
+    "faiss-cpu": "1.16.1",
+    "tokenizers": "0.23.3",
+    "onnxruntime": "1.32.0",
+    "matplotlib": "3.10.0",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6"
+  },
+  "parameters": {
+    "xgbclassifier__scale_pos_weight": 1.0,
+    "xgbclassifier__reg_lambda": 4.0,
+    "xgbclassifier__max_depth": 5
+  },
+  "example_truth": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0
+  ]
+}
