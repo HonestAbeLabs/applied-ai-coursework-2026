@@ -1,0 +1,4 @@
+Colab CPU, clean restart/run all, November 15, 2026 (America/Chicago).
+ultralytics==8.4.211 (setup pin and saved configuration output)
+Other dependencies: opencv-python-headless, lap, pandas, matplotlib, torch, numpy, PyYAML.
+Complete installed versions and cloud Python version were not verified. Inherited language_info metadata is not runtime-version evidence.

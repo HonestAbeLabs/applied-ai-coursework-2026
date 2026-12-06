@@ -1,0 +1,6 @@
+Current evidence: fresh Colab CPU notebook, November 15, 2026 America/Chicago.
+metrics.json and configuration JSON extracted from saved text outputs in cells 29 and 25.
+Baseline summary CSV transcribed programmatically from complete saved cell 14 display; values retain displayed precision.
+Dwell CSVs derived from cell 22 printed dictionaries, rounded to one decimal; they are not original runtime CSV files.
+PNG files decoded directly from eight embedded cloud outputs.
+Full runtime tracking CSVs, changed summary CSV, raw timing arrays and analyzed_frames.json were not retrieved. They must not be reconstructed from old local artifacts. The saved verification output establishes that timestamp checks passed during the cloud run.

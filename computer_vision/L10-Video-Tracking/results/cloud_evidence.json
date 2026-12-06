@@ -1,0 +1,17 @@
+{
+  "run": "Actual clean Colab CPU run, 2026-11-15 America/Chicago",
+  "metrics_origin": "Saved cell 29 JSON output",
+  "config_origin": "Saved cell 25 JSON output",
+  "csv_origin": "Display-derived, with precision retained or explicitly rounded as named. See DATA_ORIGIN.txt.",
+  "unavailable": [
+    "full baseline/changed track CSVs",
+    "full changed summary CSV",
+    "raw timing arrays",
+    "analyzed_frames.json"
+  ],
+  "timestamp_check": "Saved final assertion output verifies identical timestamps; no per-frame index file is fabricated.",
+  "notebook_sha256": "ab10cb20a321117c8927a35dba45bd987b8f9db355a0153a71c99c7b1bdde76b",
+  "notebook": "Exact finalized canonical notebook; code and outputs equal raw saved Colab notebook.",
+  "retrieval": "Saved Drive notebook retrieved through the Drive connector; final narrative reconciled to cloud results.",
+  "experiments_rerun_for_portfolio": false
+}

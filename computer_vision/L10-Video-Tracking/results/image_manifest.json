@@ -1,0 +1,50 @@
+[
+  {
+    "file": "cell_06_output_01.png",
+    "source_cell_index": 6,
+    "source_output_index": 1,
+    "sha256": "a2ca6a68009528303430c789d1133bd6aa6ae263766a433d4f55b5dfa490ccfa"
+  },
+  {
+    "file": "cell_10_output_00.png",
+    "source_cell_index": 10,
+    "source_output_index": 0,
+    "sha256": "34673d154ef97e1dfd456f6ccebc98517b6b94ad1d3fbf5c6cc29c593ca1b8d5"
+  },
+  {
+    "file": "cell_15_output_00.png",
+    "source_cell_index": 15,
+    "source_output_index": 0,
+    "sha256": "b3295a0f6272af98dee7cbb2a6b3c6de5452cebba1d839834999c27ff1e5ebd2"
+  },
+  {
+    "file": "cell_17_output_01.png",
+    "source_cell_index": 17,
+    "source_output_index": 1,
+    "sha256": "56ffd759c44da83e963b4c0cbb4c8bbb652b614541a7c15c3a3e26266ca4d913"
+  },
+  {
+    "file": "cell_19_output_01.png",
+    "source_cell_index": 19,
+    "source_output_index": 1,
+    "sha256": "47719ab367bf12ea1742cf074bf36354cc2d589c779fea87d1edfbd0765b9c03"
+  },
+  {
+    "file": "cell_19_output_02.png",
+    "source_cell_index": 19,
+    "source_output_index": 2,
+    "sha256": "2fe5f396154366575755fcbcc752c2a753c8aeb919dd727d66e2952b7b83e0bb"
+  },
+  {
+    "file": "cell_19_output_03.png",
+    "source_cell_index": 19,
+    "source_output_index": 3,
+    "sha256": "82fe53b1ec7a3d310c80996cd0c9cac39bbf00dcecf8cee99a2914c676d4c500"
+  },
+  {
+    "file": "cell_22_output_00.png",
+    "source_cell_index": 22,
+    "source_output_index": 0,
+    "sha256": "49c543e3da2984e04d214c3a364c7a76bb2696314976ef25431ced2b2deaf080"
+  }
+]

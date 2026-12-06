@@ -1,0 +1,141 @@
+CELL 3, OUTPUT 0
+Ultralytics version: 8.4.211
+
+
+CELL 6, OUTPUT 0
+Capture rate: 59.94 FPS | frame size 1920x1080 | clip: 28 s to 58 s
+
+
+CELL 8, OUTPUT 0
+Analyze 1 of every 6 frames -> 10.0 analyzed frames per second, 300 frames per run
+
+
+CELL 12, OUTPUT 0
+Baseline ByteTrack settings:
+  tracker_type: bytetrack
+  track_high_thresh: 0.25
+  track_low_thresh: 0.1
+  new_track_thresh: 0.25
+  track_buffer: 30
+  match_thresh: 0.8
+  fuse_score: True
+baseline: 300 frames analyzed, median 114 ms per frame, p95 188 ms
+
+
+CELL 12, OUTPUT 1
+        run  frame  time_s  track_id           x1          y1           x2  \
+0  baseline   1678   27.99         1  1026.040405  159.609253  1272.268188   
+1  baseline   1684   28.09         1  1047.898926  156.762527  1287.333252   
+2  baseline   1690   28.19         1  1090.471313  152.518036  1319.422119   
+3  baseline   1696   28.29         1  1124.509644  151.101990  1347.214600   
+4  baseline   1702   28.40         1  1153.317505  148.111893  1374.008301   
+
+           y2      conf  
+0  706.357605  0.894072  
+1  690.205933  0.861460  
+2  667.571289  0.884535  
+3  657.423767  0.899708  
+4  650.677551  0.862887  
+
+CELL 14, OUTPUT 0
+baseline: 4 unique track IDs | 0 short tracks (< 1 s)
+
+
+CELL 14, OUTPUT 1
+          first_s  last_s  n_boxes  duration_s
+track_id                                      
+1           27.99   30.80       29        2.81
+3           34.10   43.21       92        9.11
+4           34.30   43.91       97        9.61
+6           48.01   55.82       79        7.81
+
+CELL 17, OUTPUT 0
+Settings that differ from the baseline: {'match_thresh': (0.8, 0.5)}
+changed: 300 frames analyzed, median 116 ms per frame, p95 190 ms
+changed: 14 unique track IDs | 8 short tracks (< 1 s)
+
+
+CELL 19, OUTPUT 0
+Chosen new-track timestamps: [34.1, 35.8, 48.01]
+
+
+CELL 22, OUTPUT 1
+baseline: 4 track IDs entered the zone | total dwell 10.8 s
+   dwell by ID (s): {1: 1.0, 3: 4.8, 4: 2.7, 6: 2.3}
+changed: 4 track IDs entered the zone | total dwell 10.8 s
+   dwell by ID (s): {1: 1.0, 7: 4.8, 8: 2.7, 15: 2.3}
+
+
+CELL 25, OUTPUT 0
+{
+  "clip": "https://github.com/intel-iot-devkit/sample-videos/raw/master/worker-zone-detection.mp4 (28 s to 58 s)",
+  "capture_fps": 59.94,
+  "analysis_fps": 9.99,
+  "detector": "yolov8n.pt",
+  "classes": [
+    "person"
+  ],
+  "ultralytics_version": "8.4.211",
+  "tracker": "ByteTrack",
+  "baseline_settings": {
+    "tracker_type": "bytetrack",
+    "track_high_thresh": 0.25,
+    "track_low_thresh": 0.1,
+    "new_track_thresh": 0.25,
+    "track_buffer": 30,
+    "match_thresh": 0.8,
+    "fuse_score": true
+  },
+  "one_change": {
+    "match_thresh": [
+      0.8,
+      0.5
+    ]
+  },
+  "median_ms_per_frame": {
+    "baseline": 114,
+    "changed": 116
+  },
+  "what_changed_in_the_results": "Changing only match_thresh to 0.5 produced 14 IDs versus 4 baseline IDs. Short tracks: 8 versus 0. Zone IDs: 4 versus 4. These are track counts, not counts of people.",
+  "limits_of_this_test": "One public camera clip, 28\u201358 seconds, person-only pretrained detector and no annotated ground truth. Track count is not accuracy; static snapshots cannot prove ID continuity. Dwell is sampled box-foot occupancy, not verified worker attendance. Colab CPU timings are hardware-dependent and exclude decoding and thumbnail creation."
+}
+
+
+CELL 29, OUTPUT 0
+Verification passed: stride 6; 300 frames per run; identical timestamps; exactly one setting changed; zone boundaries.
+{
+  "frames_per_run": 300,
+  "stride": 6,
+  "chosen_times": [
+    34.1,
+    35.8,
+    48.01
+  ],
+  "baseline_ids": 4,
+  "changed_ids": 14,
+  "baseline_short": 0,
+  "changed_short": 8,
+  "timings_ms": {
+    "baseline": {
+      "median": 113.67612750018452,
+      "p95": 187.5583201999689,
+      "under_100ms_fraction": 0.0
+    },
+    "changed": {
+      "median": 115.92064299998128,
+      "p95": 190.48056389981411,
+      "under_100ms_fraction": 0.0
+    }
+  },
+  "zone": {
+    "baseline": {
+      "ids": 4,
+      "total_s": 10.810800000000002
+    },
+    "changed": {
+      "ids": 4,
+      "total_s": 10.810800000000002
+    }
+  }
+}
+

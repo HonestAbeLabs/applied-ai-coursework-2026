@@ -1,0 +1,35 @@
+{
+  "frames_per_run": 300,
+  "stride": 6,
+  "chosen_times": [
+    34.1,
+    35.8,
+    48.01
+  ],
+  "baseline_ids": 4,
+  "changed_ids": 14,
+  "baseline_short": 0,
+  "changed_short": 8,
+  "timings_ms": {
+    "baseline": {
+      "median": 113.67612750018452,
+      "p95": 187.5583201999689,
+      "under_100ms_fraction": 0.0
+    },
+    "changed": {
+      "median": 115.92064299998128,
+      "p95": 190.48056389981411,
+      "under_100ms_fraction": 0.0
+    }
+  },
+  "zone": {
+    "baseline": {
+      "ids": 4,
+      "total_s": 10.810800000000002
+    },
+    "changed": {
+      "ids": 4,
+      "total_s": 10.810800000000002
+    }
+  }
+}
