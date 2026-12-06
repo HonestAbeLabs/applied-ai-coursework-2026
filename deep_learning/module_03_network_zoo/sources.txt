@@ -1,0 +1,15 @@
+[1] Goodfellow, I., Bengio, Y., & Courville, A. (2016). Deep Learning, ch. 6, Deep Feedforward Networks. MIT Press. https://www.deeplearningbook.org/contents/mlp.html
+
+[2] Goodfellow, I., Bengio, Y., & Courville, A. (2016). Deep Learning, ch. 9, Convolutional Networks. MIT Press. https://www.deeplearningbook.org/contents/convnets.html
+
+[3] Goodfellow, I., Bengio, Y., & Courville, A. (2016). Deep Learning, ch. 10, Sequence Modeling: Recurrent and Recursive Nets. MIT Press. https://www.deeplearningbook.org/contents/rnn.html
+
+[4] Stanford CS231n. Convolutional Neural Networks. Course notes. https://cs231n.github.io/convolutional-networks/
+
+[5] TensorFlow. Convolutional Neural Network (CNN). Official tutorial. https://www.tensorflow.org/tutorials/images/cnn
+
+[6] TensorFlow. tf.keras.layers.Conv2D. Official API documentation. https://www.tensorflow.org/api_docs/python/tf/keras/layers/Conv2D
+
+[7] Ronneberger, O., Fischer, P., & Brox, T. (2015). U-Net: Convolutional Networks for Biomedical Image Segmentation. https://arxiv.org/abs/1505.04597
+
+Accessed 2026-11-12 (America/Chicago).
