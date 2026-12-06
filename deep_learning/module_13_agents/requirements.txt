@@ -1,0 +1,2 @@
+# StudyPilot runtime and tests use Python 3.10+ standard library only.
+# No pip packages, model downloads, credentials, or network are required.

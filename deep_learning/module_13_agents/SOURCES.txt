@@ -1,0 +1,65 @@
+StudyPilot source and provenance record
+Ibrahim Hasan | Individual | ITAI 2376
+Rechecked December 6, 2026 (America/Chicago).
+
+[1] Auer, P., Cesa-Bianchi, N., & Fischer, P. (2002).
+Finite-time Analysis of the Multiarmed Bandit Problem. Machine Learning 47, 235-256.
+https://homes.di.unimi.it/~cesabian/Pubblicazioni/ml-02.pdf
+Primary paper inspected online. Basis for UCB1 exploration rule; this AI-assisted project
+implementation uses a separate table for each topic. This extension does not claim
+contextual generalization or the paper's guarantees for changing human preferences.
+
+[2] Goodfellow, I., Bengio, Y., & Courville, A. (2016). Deep Learning. MIT Press.
+Chapter 5, Machine Learning Basics.
+https://www.deeplearningbook.org/contents/ml.html
+Chapter 8, Optimization for Training Deep Models.
+https://www.deeplearningbook.org/contents/optimization.html
+Primary author-hosted chapters inspected online. Short study-note text is original
+paraphrase, not copied textbook prose. Numeric examples are constructed illustrations.
+
+[3] Python Software Foundation. Python 3.14 documentation: ast and sqlite3.
+https://docs.python.org/3.14/library/ast.html
+https://docs.python.org/3.14/library/sqlite3.html
+Official API documentation inspected. AST parsing does not itself make untrusted
+Python safe; this project's allowlist interpreter rejects all unimplemented nodes.
+
+[4] Sutton, R. S., & Barto, A. G. (2018). Reinforcement Learning: An Introduction,
+2nd ed. MIT Press. Chapter 2.
+https://mitpress.mit.edu/9780262039246/reinforcement-learning/
+https://www.andrew.cmu.edu/course/10-703/textbook/BartoSutton.pdf
+Publisher record verified. Full PDF could not be fetched by the web reader due to
+size. Bandit implementation is verified against [1], not claimed from an unread PDF.
+
+Course context: ITAI 2376 Final Project Instructions (Spring 2025 version) and
+Module 13 Creating_an_AI_agents_.ipynb were read locally. The notebook's conceptual
+state/action/reward and train/evaluate separation informed this design. No notebook
+code was copied or executed. This project uses immediate-reward bandits instead of
+the notebook's game-based Q-learning. Course files are not redistributed here.
+
+AI ASSISTANCE DISCLOSURE
+Codex assisted with implementation, tests, authored study-note paraphrases, evaluation
+execution, documentation, report/proposal drafts and demonstration materials. The
+student has not yet approved or demonstrated understanding of these drafts. No
+student testimony, human study data, teammate work or model-generated answers are
+invented. Synthetic feedback is explicitly labeled in code and evidence.
+
+RECOVERY PROVENANCE
+Recovered existing StudyPilot work from the local Deep Learning CAPSTONE folder.
+Re-executed tests/evaluation on December 6, 2026; added strict schema/feedback
+checks, measured uniform/oracle comparisons, best-action permutation tests and an
+embedded-source notebook. Original course PDFs/notebook are excluded from source ZIP.
+No new external service, paid API, publication or Canvas submission was used.
+The course notebook calls gym.make("TicTacToe-v0") without including a custom
+environment registration; it also uses the older four-value step API. It was
+inspected as a conceptual Q-learning example, not executed or asserted runnable.
+This project implements independent immediate-reward UCB1 policies instead.
+
+ASSESSMENT EXTENSION - December 6, 2026
+Codex assisted in authoring 20 new multiple-choice/numeric exercises, deterministic
+grading, persistent per-topic answer history and a transparent two-level practice
+path. Concepts are grounded in the existing primary-source references; exercise
+wording and numeric scenarios are project-authored. The recorded practice answers
+are scripted fixtures, not responses supplied by Ibrahim or any human study.
+Two distinct correct items advance a stage; a wrong answer resets that topic to
+foundation review. This is a declared rule, not a trained curriculum or mastery
+model. UCB usefulness rewards remain separate from practice correctness.

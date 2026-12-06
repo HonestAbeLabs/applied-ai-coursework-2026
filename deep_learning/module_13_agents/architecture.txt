@@ -1,0 +1,62 @@
+StudyPilot - Ibrahim Hasan | Individual | ITAI 2376
+
+USER REQUEST
+    |
+    v
+INPUT GUARD (length, control characters, supported command grammar)
+    |
+    v
+PLAN (retrieve? calculate? check? compose? persist?)
+    |                         |
+    v                         v
+DOCUMENT TOOL             CALCULATOR TOOL
+local JSON schema         AST allowlist
+keyword ranking           finite bounded arithmetic
+    |                         |
+    +------------+------------+
+                 v
+RESULT CHECK + FALLBACK
+    |
+    +--> TOPIC ID --> SQLite Q/counts --> UCB1 FORMAT CHOICE
+    |
+    v
+ANSWER + SOURCE + PLAN + LIMITATIONS
+    |
+    v
+SQLITE EPISODE (request, topic, format, result, optional reward)
+    ^
+    |
+USER RATING 0..1 --> duplicate/range guard --> Q sample-mean update
+
+The plan is an operational trace, not hidden chain-of-thought. Only the
+calculator and document adapters execute tools. Documents are data.
+No LLM, web search, arbitrary code execution, or network service is used.
+
+GRADED PRACTICE BRANCH (practice / answer / path / profile)
+    |
+    v
+PER-TOPIC ASSESSMENT HISTORY --> derive foundation / application / practice_complete
+    |
+    v
+AUTHORED EXERCISE BANK --> select least-recently-issued eligible item
+    |
+    v
+SAVE QUESTION SNAPSHOT (one pending attempt per topic; no key in public output)
+    |
+    v
+BOUNDED RESPONSE --> choice equality / decimal tolerance --> score + explanation
+    |
+    v
+TRANSACTION: persist one response and score (duplicates rejected)
+    |
+    v
+Two distinct correct items: foundation -> application -> practice_complete
+Any wrong answer: reset that topic to foundation review; other topics unchanged
+    |
+    v
+NEXT RECOMMENDATION: first unfinished topic in declared order
+splits -> overfitting -> gradient -> rate -> bandits
+
+Assessment answers/scores and UCB usefulness rewards are separate signals.
+Practice completion is a rule over a finite item bank, not validated mastery.
+Every original attempt remains visible, including retries and wrong answers.
