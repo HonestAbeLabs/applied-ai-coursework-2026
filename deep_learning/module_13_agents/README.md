@@ -157,7 +157,7 @@ authorship, human evaluation, personal learning testimony or teammate work is cl
 See `SOURCES.txt` for references and assistance details.
 
 The instructor requires a public GitHub repository and a narrated 3-5 minute
-screen recording. The GitHub identity is HonestAbeLabs and the [shared repository](https://github.com/HonestAbeLabs/applied-ai-coursework-2026) has been created. Content upload, anonymous-access verification and the actual recording remain separate final-review actions. The ZIP alone does not satisfy publication.
+screen recording. The GitHub identity is HonestAbeLabs and the [shared repository](https://github.com/HonestAbeLabs/applied-ai-coursework-2026) is verified public through the main chat's anonymous clone and exact hash check. The actual narrated recording and student review remain pending.
 
 ## Portfolio copy verification
 
