@@ -42,13 +42,4 @@ https://pip-assets.raspberrypi.com/categories/652-raspberry-pi-camera-module-2/d
 Supports: BGR888 produces arrays of [R,G,B]; RGB888 produces [B,G,R].
 Camera capture uses BGR888 and downsamples a 320x240 frame to 80x60.
 
-9. Local evidence inspected:
-MIDTERM.mov in Ibrahim's Downloads; 588.260 seconds; representative video frames.
-PiDog.pdf, September 5, 2026: existing sensor/safety one-pager, Ibrahim Hasan.
-PiDog_Robot_HAT_Raspberry_Pi_5.pptx and variants 2/3: existing conceptual deck.
-Three Assignment_*_PiDog PDFs: instructions/reference materials, not evidence
-that the physical activities were performed.
-
-AI assistance: code, tests, synthetic fixtures, packaging, evidence review and
-document drafts prepared by Codex. No live robot action was performed. Audio
-was not transcribed. No teammate roles or personal learning experiences inferred.
+AI assistance: code, tests, synthetic fixtures and documentation prepared by Codex. No live robot action was performed. This source record does not establish independent student authorship or hardware validation.

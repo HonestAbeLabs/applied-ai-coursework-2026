@@ -1,6 +1,6 @@
 # PiDog Courtesy Greeter
 
-AI-assisted Robotics final prototype for Ibrahim Hasan, ITAI 2374. Prepared December 6, 2026. **Software simulation is tested; real PiDog operation is pending.** This package does not establish independent student authorship. Ibrahim must inspect, understand and honestly identify his own subsequent changes and hardware work.
+AI-assisted Robotics final prototype for Ibrahim Hasan, ITAI 2374. Prepared December 6, 2026. **Software simulation is tested; this build has not run on a real PiDog.** The code was generated with AI assistance; independent student authorship is not established.
 
 ## Behavior
 
@@ -27,7 +27,7 @@ The default mode is simulation and never imports `pidog` or `picamera2`. The sup
 2. Follow the official setup and calibration instructions linked in SOURCES.txt for the installed kit. Do not blindly replace working vendor libraries. The hardware adapter requires `Pidog.ultrasonic` with `read_distance()` or `read()`, a shared `sensory_lock`, `tail_move`, `body_stop`, `rgb_strip.set_mode`, and `close`. Unsupported versions fail closed and require adapter review.
 3. Use Raspberry Pi OS with the vendor-supported PiDog/Robot HAT environment and Picamera2. Picamera2 is normally installed with the system package `python3-picamera2`. No additional vision package is needed. A virtual environment must expose these system/vendor packages.
 4. Close other camera applications. Copy this folder onto the Pi and open a terminal in it. Run `python3 collect_environment.py --output environment_evidence.json`. This is read-only and does not import PiDog. Review this file before sharing it.
-5. Read the one-page HARDWARE_RUN_CHECKLIST.pdf. Keep the calibrated robot on the floor in a clear supervised area. Keep fingers clear and the hardware power switch accessible.
+5. Keep the calibrated robot on the floor in a clear supervised area. Keep fingers clear and the hardware power switch accessible.
 
 ## Deliberately arm one bounded hardware run
 
@@ -52,10 +52,7 @@ The polling target is 50 ms and stale-data threshold is 0.8 s; neither is a meas
 - `collect_environment.py`: read-only Pi/model/software evidence collector.
 - `simulation_trace.jsonl`, `simulation_console.txt`: actual simulation evidence.
 - `SOURCES.txt`: upstream API and seeded-example references, with provenance.
-- `hardware_results.csv`: unfilled physical experiment record. PENDING is not a result.
 
-## Contribution boundary and final assessment
+## Contribution and validation boundary
 
-SunFounder supplies the robot drivers, calibration procedures, action concepts and seeded examples. The package adds a custom card-and-distance policy, connected-component visual gate, cooldown/release logic, freshness checks, arming gates, structured logs and software tests. These additions were generated with AI assistance. No independently authored contribution by Ibrahim has been verified in this preparation session. Record Ibrahim's actual code edits and hardware trials after they occur. Do not convert this distinction into a claim that he independently wrote the package.
-
-The final requires a real robot demonstration and a live explanation without notes prepared by others. This package deliberately contains no presentation script. Ibrahim should study and modify the code, then explain the actual design and results in his own words. Final rubric acceptance and any requirement for a different kind of motion remain instructor decisions.
+SunFounder supplies the robot drivers, calibration procedures, action concepts and seeded examples. This package adds a custom card-and-distance policy, connected-component visual gate, cooldown/release logic, freshness checks, arming gates, structured logs and software tests. AI generated these additions. No independently authored student modification is established for this build. Hardware compatibility, live sensor behavior and physical motion performance have not been validated. The historical midterm video does not demonstrate this new software.

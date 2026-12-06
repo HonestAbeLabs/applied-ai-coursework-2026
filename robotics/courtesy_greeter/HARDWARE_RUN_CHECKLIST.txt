@@ -1,6 +1,6 @@
 PIDOG HARDWARE RUN AND EVIDENCE CHECKLIST
 Ibrahim Hasan | Robotics final + lab evidence | December 6, 2026
-All physical steps are PENDING. Perform only with the operator present.
+Operating procedure. Perform only with the operator present; this checklist is not an execution record.
 
 1. PREPARE
 Confirm PiDog V2 / Pi 5-compatible HAT and servos. Verify assembly, power, camera cable and official calibration. Use a clear floor-level area, keep fingers away from joints, and keep the power switch accessible. Close other camera programs. Initialization and cleanup can move servos. Do not run unattended.
@@ -22,9 +22,6 @@ Show the robot plus terminal/log context. At about 80 cm: no card -> no greeting
 
 5. STOP AND RETAIN EVIDENCE
 Use Ctrl+C for normal cleanup. In a second terminal in the same folder, touch STOP requests a software stop. Use the physical power switch if software or movement is abnormal. close() returns to lie; keep clear. Inspect why STOP exists before removing it and restarting. Keep the real hardware JSONL log, environment JSON, video, and completed results CSV together. Label each repeat with its actual date.
-
-6. FINISH THE ASSESSMENT HONESTLY
-Update the final summary with measured hardware results and actual code edits. Complete personal-work/reflection fields in corrections. Record the real demo, then give the required live explanation in Ibrahim's own words without notes prepared by others. Preserve AI-assistance attribution. No supplied simulation or old midterm clip counts as the new hardware demo.
 
 Official calibration: docs.sunfounder.com/projects/pidog/en/latest/python/py_0_calibrate.html
 Full API sources and limitations: README.md and SOURCES.txt in final_project.

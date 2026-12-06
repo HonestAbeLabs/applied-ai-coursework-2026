@@ -1,7 +1,7 @@
 COURTESY GREETER - ROBOTICS FINAL SUMMARY
-Ibrahim Hasan | ITAI 2374 | Prepared December 6, 2026
+Ibrahim Hasan | ITAI 2374 | December 6, 2026
 Canvas 345557 / 8945498 | Due December 11, 2026
-Status: tested software prototype; physical execution and student explanation pending.
+Software prototype evaluated in simulation; no physical execution recorded for this build.
 
 PROBLEM AND BEHAVIOR
 A classroom robot should not greet repeatedly just because a person remains nearby. Courtesy Greeter combines a deliberate visual cue with distance sensing: a centered green card must appear in three distinct camera frames while the ultrasonic distance is 45-120 cm. PiDog then performs one short tail greeting. Afterward, the card must disappear for three frames and the cooldown must expire before a new encounter is eligible. The behavior is intended for a quiet, stationary classroom demonstration.
@@ -15,7 +15,7 @@ A distance of 35 cm or less produces BLOCKED. Invalid distance, unavailable came
 
 WHAT WAS REUSED AND WHAT WAS ADDED
 Seeded/vendor foundation: SunFounder supplies PiDog hardware APIs, calibration and servo control. Its Face Track example already demonstrates camera interaction and greeting, and its examples include preset movements and balance. These are credited rather than claimed as new work.
-Project-specific addition: a green-card-and-distance interaction policy, connected-component visual gate, fresh-frame confirmation, encounter release/cooldown, latched faults, explicit arming, evidence logging and a simulation/test harness. These additions are AI-assisted code prepared for review. They are not verified independent contributions by Ibrahim. No claim is made to have invented robot greeting, computer vision, or the vendor servo drivers.
+Project-specific addition: a green-card-and-distance interaction policy, connected-component visual gate, fresh-frame confirmation, encounter release/cooldown, latched faults, explicit arming, evidence logging and a simulation/test harness. AI generated these additions. They are not verified independent contributions by Ibrahim. No claim is made to have invented robot greeting, computer vision, or the vendor servo drivers.
 
 SOFTWARE RESULTS ACTUALLY OBTAINED
 Thirty automated software tests passed. They exercised the visual filter, permitted distance boundaries, no-card and too-close cases, stale/invalid values, repeated frames, timing limits, re-entry/cooldown, operator stop, mocked tail commands, default mode and log protection. The end-to-end simulation processed 150 synthetic observations. It commanded greetings at simulated 1.2 and 7.7 seconds, blocked at 4.5 seconds, and entered a latched stale-data fault at 13.5 seconds. These are real software outputs using artificial images and distances, not physical robot measurements. Test and trace files accompany the code.
@@ -23,19 +23,10 @@ Thirty automated software tests passed. They exercised the visual filter, permit
 LIMITATIONS AND REQUIRED PHYSICAL VALIDATION
 A green object with similar geometry may trigger the detector. Real lighting, camera exposure, distance readings, installed library APIs, servo speed and motion duration remain unmeasured. The 0.8-second freshness limit and 50 ms supervisor interval are configured software thresholds, not certified stopping times. body_stop() may allow an in-flight servo operation to finish. The power switch remains the physical stop option. The prototype has not been connected to Ibrahim's PiDog in this session.
 
-FINAL RUBRIC STATUS
-Motion: implemented with bounded tail motion; real demonstration pending.
-Sensors: ultrasonic adapter and fault policy implemented; hardware values pending.
-Vision: color/geometry detector implemented and tested with synthetic pixels; camera trial pending.
-Behavior beyond a seeded example: custom combined policy documented; student review and honest contribution account pending.
-Code and seeded-versus-added summary: supplied with AI provenance.
-Real robot demonstration: PENDING - use the hardware checklist and record results.
-Live explanation without notes prepared by others: PENDING - Ibrahim must explain his own understanding and actual work. No presentation script is supplied.
-
 SOURCES AND ASSISTANCE
 Source URLs and API distinctions are in SOURCES.txt. Principal references:
 https://docs.sunfounder.com/projects/pidog/en/latest/python/py_7_face_track.html
 https://docs.sunfounder.com/projects/pidog/en/latest/python/py_b4_tail_move.html
 https://docs.sunfounder.com/projects/pidog/en/latest/python/py_b5_stop_action.html
 https://github.com/sunfounder/pidog/blob/main/pidog/pidog.py
-AI assisted implementation, tests, simulation and report preparation. Ibrahim's verified independent edits and hardware trials must be recorded after they occur. The existing midterm recording is historical evidence only; it does not demonstrate this new final behavior.
+AI assisted implementation, tests, simulation and report preparation. No independently authored student modification or hardware trial is established for this build. The existing midterm recording is historical evidence only; it does not demonstrate this new final behavior.
