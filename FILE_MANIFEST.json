@@ -1,0 +1,2143 @@
+{
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 725,
+      "sha256": "d15925fe8f11500332143e8878ce76ffa2dc8bbbd0f42071de1bd79e4f6b639b",
+      "origin": "portfolio documentation or validation"
+    },
+    {
+      "path": "COURSE_COVERAGE.json",
+      "bytes": 3756,
+      "sha256": "d143c52ebcfddb69bb44659ca2c455aadcbadecf4a6980c4793b0df4afa99848",
+      "origin": "portfolio documentation or validation"
+    },
+    {
+      "path": "PROVENANCE.json",
+      "bytes": 127013,
+      "sha256": "cc8446e667feed626c224140ea5a9948e7a5c204198b17324d30bcccee6e17b6",
+      "origin": "portfolio documentation or validation"
+    },
+    {
+      "path": "PUBLICATION_STATUS.json",
+      "bytes": 918,
+      "sha256": "b2598bc4d63b9929be80bb1642804454083c2de8ee940641d2b7dc418c8bbafa",
+      "origin": "portfolio documentation or validation"
+    },
+    {
+      "path": "PUBLIC_READINESS.md",
+      "bytes": 2336,
+      "sha256": "a437e32e55c06d5cd90570373645986c69bd4449e070770fa8de9107c42318ed",
+      "origin": "portfolio documentation or validation"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4025,
+      "sha256": "88af62a089eb365431ea8cccc0e19d76c0a7977cf10b39d483e080ce66f8f845",
+      "origin": "portfolio documentation or validation"
+    },
+    {
+      "path": "SOURCES.md",
+      "bytes": 2112,
+      "sha256": "10feab154635a8182a2d3d2a08420d5462d71bc570d94cc2e9aea3395bb96457",
+      "origin": "portfolio documentation or validation"
+    },
+    {
+      "path": "SUBMISSION_STATUS.json",
+      "bytes": 1195,
+      "sha256": "37855489b003272c1e8371199411b6b1f919596b5abe5f1d6310402adca1ea94",
+      "origin": "portfolio documentation or validation"
+    },
+    {
+      "path": "capstone/README.md",
+      "bytes": 2646,
+      "sha256": "8b2c9fe2517e60082a9ce493d52f358c5cf8a270ff37d507ba293a13cf11bd49",
+      "origin": "portfolio documentation or validation"
+    },
+    {
+      "path": "capstone/facultyplan/.gitignore",
+      "bytes": 70,
+      "sha256": "1fe2dca03a9dd1d85b61a9cbd318c546a3e38c8bf6c94875add2fb4aa5f8e018",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/PROVENANCE.json",
+      "bytes": 6971,
+      "sha256": "83deb170507229f383057fbc5e6e4edc589ae0ae2de26b010eac4053f84d2472",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/README.md",
+      "bytes": 5141,
+      "sha256": "437d2bf20c8c2739fa278e01185902a17bdacb9344cd080c814c371c4beb6886",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/app/api/assistant/route.ts",
+      "bytes": 29038,
+      "sha256": "79d6279bc4b7b653e46d51705fff71eb473f1cbc402a0d1c74564c3b8267b0db",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/app/api/planning/route.ts",
+      "bytes": 10485,
+      "sha256": "63f1dc9bb070dab02dedae32f4c0caa08c822c57b530bf964bc6b50a58d11517",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/components/planning-console.tsx",
+      "bytes": 160560,
+      "sha256": "2cb98eb31ba2c4067990515b42d14ca164b9beb1d689780e559c808a1b86e1fe",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/data/DATA_DICTIONARY.txt",
+      "bytes": 1491,
+      "sha256": "09e40917a4b476ebc845d6a86a2241844f6ade6e8a8e4875c04bb13da5e3b64e",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/data/synthetic_clean.csv",
+      "bytes": 46627,
+      "sha256": "a56493196a22163869ab21fd215fd4dcf43fbe535378cdbd8b1160f80681f448",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/data/synthetic_preprocessed.csv",
+      "bytes": 115920,
+      "sha256": "de42f8c33c257bc6a0b480fedc38eb5078975adcd05129dec60cd5db12cc4983",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/data/synthetic_raw.csv",
+      "bytes": 39037,
+      "sha256": "ae18bfaf3deb9f6bed084d6984895299916232804269172575f369e90bb02063",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/lib/assistant-history-server.ts",
+      "bytes": 4582,
+      "sha256": "0d73a328e0cd0df19f25e0f69a1e6e8519c4b86201d98b6f214f9fa6fcb71756",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/lib/assistant-history.ts",
+      "bytes": 34957,
+      "sha256": "96c2f127b738b620fa3e0607bbd565af40e163bdf1c4c69416a08d7e3479e703",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/lib/assistant-model.ts",
+      "bytes": 11900,
+      "sha256": "bc9ae980053e564c4b7ecf6ce9b4ce225969dc7db9876bc09879910cab89890f",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/lib/degree-plan-data.ts",
+      "bytes": 13270,
+      "sha256": "608a918fc9b9e90d3b589ad0829aeec5198d7ba3c67cf5606782c42e474256f1",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/lib/faculty-history.ts",
+      "bytes": 14286,
+      "sha256": "3575ab551cc833fc6f754568f636608ecda1343ed5b4a0983f7fe368421f7c98",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/lib/faculty-profile-data.ts",
+      "bytes": 5234,
+      "sha256": "955f16959f264e9f620decdbd2ba53d7034ddeec7be9d2d506891d15c3f999ea",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/lib/faculty-readiness.ts",
+      "bytes": 486,
+      "sha256": "63a15a17982a6cb1f926b6264bf6a708b1632737b894d87d2abf0c095006aafa",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/lib/history-data.ts",
+      "bytes": 6693,
+      "sha256": "fc453b51f231c4f278d2ba71f6a718c6c42f54fa134458e4cf184e91bf696074",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/lib/pending-changes.ts",
+      "bytes": 3922,
+      "sha256": "68c1fe73e094dfc72da0ebe857aca2634e560078a4b43140303f8635e483d668",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/lib/planner-domain.ts",
+      "bytes": 8001,
+      "sha256": "2994740377210d0f04451d06319f6fdb34df35b8c67cdf1b31537aeead5245d5",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/lib/planning-server.ts",
+      "bytes": 2743,
+      "sha256": "8a8c4bb30e719568cbf8cbf86d0966b303484c41ef141c3b163e1e3078aa7889",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/lib/planning-workspace.ts",
+      "bytes": 54987,
+      "sha256": "1fa9d1e6226476d2f1bad1c3cd636704e67d8c6320b476dd64b30ae22b662fc8",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/lib/request-body.ts",
+      "bytes": 2502,
+      "sha256": "7fc307e6b055f387afb0a5542a080ccb1f66f11108687e32fc7f1421494bdcb7",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/lib/server-data.ts",
+      "bytes": 895,
+      "sha256": "09eeb03b6ff65cfb59d87780201caf33a784a3ef1eca621e76d71dad47b70fc8",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/ml/train.py",
+      "bytes": 9770,
+      "sha256": "9e1140494e1d907fff88a8dfe1f4fc809f661538b6b3c1014e1769d39a5df0b4",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/models/MODEL_CARD.txt",
+      "bytes": 739,
+      "sha256": "b5d2b0f5832291f62307676ed07966ff5da93ac165eebfde61e0198ca67f84ea",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/models/review_risk.json",
+      "bytes": 905,
+      "sha256": "9cceed5b3bdb3a73ad8b91b0b55271d1292e44fb109f852c8c22d3e0467ecdc5",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/package-lock.json",
+      "bytes": 801,
+      "sha256": "0435b5c7d917861836cb0386e4836fc5695a060bb3fa322844b45cd370f912db",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/package.json",
+      "bytes": 432,
+      "sha256": "5c5c2c739506a3f79225fc0ba2a62f07bf68b4d474d2d424ed54422a510aec64",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/results/assistant-final-log.txt",
+      "bytes": 2078,
+      "sha256": "d4ea5651a9e34610ac3190ecb1f24b44d52d58b046c3ab67dfdfa1a7df953fc4",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/results/build-log.txt",
+      "bytes": 138,
+      "sha256": "1e521d648af5dafa114baee70e0e13369ae12f6f87fe8e0ec67ea0da50a20402",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/results/cleaning_audit.json",
+      "bytes": 825,
+      "sha256": "f842d341126f93540121ca0232eaa3f45f0ca5b34684068ba77a6c858116e42f",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/results/eda.json",
+      "bytes": 1042,
+      "sha256": "60b0eeffc44960ac3b1c9d82fa6d0095aff29dc1350a397018385049dfadbf26",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/results/evaluation.json",
+      "bytes": 3585,
+      "sha256": "ff167b2305514198f67665d6c2fd106c51c75029bc7a137b8382a3afdb52a6d3",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/results/reproducibility_checks.json",
+      "bytes": 328,
+      "sha256": "ef8a7c5d5ed6953c2c8d58c8412b0ba2c6d5c35bfdd05e704bdd4471292bc02e",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/results/review-demo-test-log.txt",
+      "bytes": 249,
+      "sha256": "2a0e3bca4dc92504dc7596bfa88fb975dd3ab507e2cfae06d2e246086c742bab",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/results/synthetic_export_example.csv",
+      "bytes": 2832,
+      "sha256": "0455549d7621e46e4503fa1aa2e88b0d6ea82b4d84fc8cb4abab5dc221202004",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/results/test-log.txt",
+      "bytes": 7627,
+      "sha256": "d359f5f2c66c1b82149c2b3b967981254dd48c588aea83406f605905566e7553",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/results/test_predictions.csv",
+      "bytes": 12109,
+      "sha256": "5edf646e99e538b122f7de0afc2322f6512f0c290c32e3dfc06c21630d0b033d",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/results/train_predictions.csv",
+      "bytes": 36751,
+      "sha256": "d59f61e76b7817b2a00acbe8a6781d7e0c430103cd6ba2065d0e7dfd861294ef",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/results/training-log.txt",
+      "bytes": 848,
+      "sha256": "919c4aa59c33941ac55464f6654eb0ff15864bdb4ccd1e80013e6e35130ad160",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/results/validation_predictions.csv",
+      "bytes": 13557,
+      "sha256": "ffeef442d672b695165b63be5a73c1a8845a13e065c9804ff2aca7e2f98f0416",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/scripts/build.mjs",
+      "bytes": 997,
+      "sha256": "c1b977fc4dee850a72eb14b5783ffc7ef0d1d54c56f0858b1e24d0dcc127d62d",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/scripts/run-tests.mjs",
+      "bytes": 1492,
+      "sha256": "765de8ec91249c5278fac5d15c94d502f8f6827840194d4bfc091770f1a54d20",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/scripts/serve.mjs",
+      "bytes": 1044,
+      "sha256": "1fe623620a082ab56321129b969d6cda152b2d3341ee427e546080ef61fa35fa",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/scripts/verify-assistant-route.mjs",
+      "bytes": 37709,
+      "sha256": "b01066ec1600a193332068351c6a2191840dcc4196b408544178c344067b2d6d",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/scripts/verify-degree-plans.ts",
+      "bytes": 5148,
+      "sha256": "d70166023d100155147883d810d53a31d7e0bb35d180e6224665d918852a575d",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/scripts/verify-faculty-profiles.ts",
+      "bytes": 1933,
+      "sha256": "abd2544bc94fe5dec8ea4af03a8bd87bb1456a970121f4719ba00264d43fd5df",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/scripts/verify-optimizer.mjs",
+      "bytes": 17397,
+      "sha256": "eacb02bd1e4be1d27f9a2513343c3b927d5e483f2f73f29f61af8d24d22a1478",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/scripts/verify-pending-changes.mjs",
+      "bytes": 7566,
+      "sha256": "3ee9a106271dac082fc694c7ac61e1c1cd7e5165c0cc77be3b406267ba3e180a",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/scripts/verify-planner-domain.ts",
+      "bytes": 2582,
+      "sha256": "5a5c0e43f106ebbe702c556fb6195a56c061e8f36b9f82b9a873516581d13c68",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/scripts/verify-reoptimization.mjs",
+      "bytes": 19536,
+      "sha256": "c576b84883235e341c8258b92c5e156f7bbe79e4ef8146b9cf8a0d7a0998901e",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/scripts/verify-workspace-safety.mjs",
+      "bytes": 12541,
+      "sha256": "66d3be4cf655be030cca41ca8921a01bdc54c277e303ab908913984b6b3c7652",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/tests/verify-review-demo.mjs",
+      "bytes": 1357,
+      "sha256": "e93d8aed620768658e9720dc14d4e03dc35874a2aa3b079c843cfd934820a26a",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/web/app.js",
+      "bytes": 5692,
+      "sha256": "7a47f01f03291faf0d585255b9c333600a02466a9de9393acc5472aa5f831bdb",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/web/core/assistant-history-server.js",
+      "bytes": 3893,
+      "sha256": "80dcae9a38f45049a978d917d02ef57aaa70313463059bd2e1da3fa813b8ee63",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/web/core/assistant-history.js",
+      "bytes": 32364,
+      "sha256": "4766b1a04108610cb056d8243fbaf33b12e55a899d14659897153890c3ad3b44",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/web/core/assistant-model.js",
+      "bytes": 12221,
+      "sha256": "ef9616953042f566646803e58034d11e6147bafffcf5e6c277d6d3453a8ce9a7",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/web/core/degree-plan-data.js",
+      "bytes": 12667,
+      "sha256": "ed666f6abd7b0c88615a832abd791bd7d2828ec9080766cb6ab63b26684d6eb0",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/web/core/faculty-history.js",
+      "bytes": 12797,
+      "sha256": "0a4affa21bd21ec1cb54d2ba7039add433bb6fd43f824d7d339d15ed87ee46ef",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/web/core/faculty-profile-data.js",
+      "bytes": 4656,
+      "sha256": "65b06ba75bdc6de228a48f96a4e269e34781b9040d3cc7e58784e8dfe6c4bf10",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/web/core/faculty-readiness.js",
+      "bytes": 402,
+      "sha256": "65ce972761ee96de76e1e4c04eabe8a26cdc94a55c063689d2bc93d187a859c9",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/web/core/history-data.js",
+      "bytes": 4533,
+      "sha256": "2ca203fcf0dd6eae89a5d21ec34f380a7931849ccec78cdff8eaba90c81da390",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/web/core/pending-changes.js",
+      "bytes": 3489,
+      "sha256": "66f9ecc7a78b6318180b9e5df33006553f24f9fd0493d84fd92a2ebe71183b39",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/web/core/planner-domain.js",
+      "bytes": 7368,
+      "sha256": "f54e9cfccbca6e16842464e7e3c14d38feae59ded4c4bcd1dc51438ff725bdc6",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/web/core/planning-server.js",
+      "bytes": 2365,
+      "sha256": "b88b636f12c4ee00bb3262a6886e7dafbbb9153eddd500f9f089bc2452507964",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/web/core/planning-workspace.js",
+      "bytes": 52136,
+      "sha256": "8a9e10a2d8173f34d70eef3c4094ea759ab8938f54b4c565c859ddf62fd1dd74",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/web/core/request-body.js",
+      "bytes": 2493,
+      "sha256": "d8484f1e25b8fe0486618e0ccdb4cc8df68879d095c30e16f542776c8c3fbb5e",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/web/core/server-data.js",
+      "bytes": 898,
+      "sha256": "dbcdeeab106d45ec08c7d9882d163ae66763dec8d083e935e980e3d14ba034c9",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/web/index.html",
+      "bytes": 2840,
+      "sha256": "2bf0d3a25f618eb0277a8e5c60695f6bdeb3407ff5c2a11f9b20297a611fad89",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/web/model.json",
+      "bytes": 905,
+      "sha256": "9cceed5b3bdb3a73ad8b91b0b55271d1292e44fb109f852c8c22d3e0467ecdc5",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "capstone/facultyplan/web/style.css",
+      "bytes": 2024,
+      "sha256": "b025f47f59dd35fdc3a9ed17d845c5d8a0a67de9a4ceb9b3d0194df3c82dfd1d",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L03-SVM-Image-Classification/L03B_Ibrahim_Hasan_ITAI_1378.ipynb",
+      "bytes": 375412,
+      "sha256": "0acb8e9d4529c05296a5b6e2d0068d5314ce4d4eabc812dfa2fc944d6c2e3c17",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L03-SVM-Image-Classification/README.md",
+      "bytes": 4555,
+      "sha256": "d1a2dca554e499aff401580565827fb82b7f3ff99e2dd708ac86a4484560e9ff",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L03-SVM-Image-Classification/results/confusion_matrix.png",
+      "bytes": 26135,
+      "sha256": "cd1563e5096e073df5a97f349fa7188a01e57932eca0c77970b0e69f17f87e20",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L03-SVM-Image-Classification/results/grayscale_images.png",
+      "bytes": 23820,
+      "sha256": "cdfb8362db3dd74f27ddf5244bed78de7c4c1942cb8c8b35c111aca1bf35be36",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L03-SVM-Image-Classification/results/image_manifest.json",
+      "bytes": 1298,
+      "sha256": "92a5dd1767a47789b9047384ab237c722f809c1b8f355816f0e210ba7c86c9c5",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L03-SVM-Image-Classification/results/metrics.json",
+      "bytes": 377,
+      "sha256": "dae2eb7916ae8bfcb032fc8d9d16205d86d5bde15e16dbe9a3d994740470d40d",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L03-SVM-Image-Classification/results/normalized_images.png",
+      "bytes": 25649,
+      "sha256": "f971cb97ee841145ed64b4b6923fe2296f27345299d0d925f1f816889d335b88",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L03-SVM-Image-Classification/results/original_images.png",
+      "bytes": 28281,
+      "sha256": "eefddfcd7d54ff667d1716ddc692ac1cf0ac8d1581c00fc84ffceb1aac46e20e",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L03-SVM-Image-Classification/results/sample_images.png",
+      "bytes": 56592,
+      "sha256": "340cd2c4dbaf38324cefd762cfa8a05375df7a167a63f9ba61baddf2989751e4",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L03-SVM-Image-Classification/results/sample_predictions.png",
+      "bytes": 76335,
+      "sha256": "e63a32528cc5fe3d32905244ed2422a3d6da698d82f7d7460cb7cf1d419ae32b",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L03-SVM-Image-Classification/results/saved_outputs.txt",
+      "bytes": 1475,
+      "sha256": "19df2b0764e58168b4556234eebcae2260b35336ef185d7eda7b770e9e6c6b4e",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L03-SVM-Image-Classification/results/validation_comparison.png",
+      "bytes": 27679,
+      "sha256": "a49f822b92dce1d21c01cc7b0ceb7eb3c599ea2d2262a663546ed43a854da1f2",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L03-SVM-Image-Classification/results/validation_metrics.csv",
+      "bytes": 168,
+      "sha256": "63ed0d6f17659df54424d13d8dbffbedb19b5a51d038b780361496ea706ad9a9",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L04-MLP-Chihuahua-Muffin/L04_IbrahimHasan_ITAI_1378.pdf",
+      "bytes": 7664,
+      "sha256": "e43c826ea9d369551137c5dacfd0c05c9097db191c8cd42fe2a4d65f2fa9f5f2",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L04-MLP-Chihuahua-Muffin/Lab_04_Hasan_Ibrahim_ITAI1378.ipynb",
+      "bytes": 8448698,
+      "sha256": "5089fe5d942eeba0dab06558d337b522d2b469f78f0105cf921c72fc49564b00",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L04-MLP-Chihuahua-Muffin/README.md",
+      "bytes": 5668,
+      "sha256": "1a271aea47161ea48595f81a9da17fab3d5311b41c8751732c0629d7cfc034ea",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L04-MLP-Chihuahua-Muffin/results/comparison.csv",
+      "bytes": 441,
+      "sha256": "51fc1364dc3f2a28ec25c580b73cfeecbcbd2b3f2a17097f31fc526cc282329c",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L04-MLP-Chihuahua-Muffin/results/dataset_manifest.json",
+      "bytes": 25851,
+      "sha256": "10cef79a22dc5d34795a9348d84baf419f6da2022bdaf9f289e5c33602f44a49",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L04-MLP-Chihuahua-Muffin/results/environment-recorded.txt",
+      "bytes": 1645,
+      "sha256": "389bc716231eb5800ac044021b4cf0caa72ee102af07f31eb4f0d8c3848e774a",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L04-MLP-Chihuahua-Muffin/results/experiments.json",
+      "bytes": 56334,
+      "sha256": "fb6d7756eef519961f420bfef58a326f7bf14a784dc4a545e5eefbc0c50db327",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L04-MLP-Chihuahua-Muffin/results/image_manifest.json",
+      "bytes": 756,
+      "sha256": "1751c54b16a1f304543d632d26025a18c3de481c573bbfc046aad9145c19faf9",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L04-MLP-Chihuahua-Muffin/results/learning_curves.csv",
+      "bytes": 9344,
+      "sha256": "84d3084729e6df964c1b8c6cf5776c8aee853764ce7498789c9daea187c788c4",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L04-MLP-Chihuahua-Muffin/results/learning_curves.png",
+      "bytes": 69480,
+      "sha256": "192b7367b4fe48dfc0680299764134b7abd5ce314e56f9e88696d05ed26396a0",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L04-MLP-Chihuahua-Muffin/results/original_protocol_predictions.png",
+      "bytes": 3549784,
+      "sha256": "b0156e7dfec79024e54a8fad4b0fcb8eb9117cec0a260d790063eab9757c35c0",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L04-MLP-Chihuahua-Muffin/results/run_metadata.json",
+      "bytes": 701,
+      "sha256": "1f44c081f68226a475a94a12d4065b3eb5667f661bafd3f760e66ced7a385cda",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L04-MLP-Chihuahua-Muffin/results/sample_images.png",
+      "bytes": 447991,
+      "sha256": "8fb3cde7e705b833b0ca9fc02a4c71661717339111c5691b5d80c700b977d627",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L04-MLP-Chihuahua-Muffin/results/saved_outputs.txt",
+      "bytes": 13643,
+      "sha256": "d84ce7fb023c29a16b624f86a1adbfaf6e9727a6179dfdca9abc367f77c69043",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L04-MLP-Chihuahua-Muffin/results/selected_predictions.png",
+      "bytes": 2222009,
+      "sha256": "677d5dab037db92cf63aa41c5035a7cd66a73aca99ae700ad05aa0e3c7943f99",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L04-MLP-Chihuahua-Muffin/results/selected_validation_predictions.csv",
+      "bytes": 2876,
+      "sha256": "42008444427d31f575937b2172087b724e8909fff8c49437551615be71a237f6",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L05-CNN-Chihuahua-Muffin/L05_Ibrahim_Hasan_ITAI_1378.pdf",
+      "bytes": 6462,
+      "sha256": "842f56e98188398b39f3780241ef87d1bf720bbf1ca96f4148799b131b03a52b",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L05-CNN-Chihuahua-Muffin/Lab05_CNN_Chihuahua_Muffin.ipynb",
+      "bytes": 7065129,
+      "sha256": "c0646393094178de42022a828aee5e4130c14f7d8fcf3ef6994435bb24bf5000",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L05-CNN-Chihuahua-Muffin/README.md",
+      "bytes": 7068,
+      "sha256": "8ac22678ef310953c8cdf37c644bf6a77667c3aa1b6ce137008b63c535e54b46",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L05-CNN-Chihuahua-Muffin/evidence/dataset_manifest.json",
+      "bytes": 21330,
+      "sha256": "3a7a47ba8cfcb127a87967828e9c005f830692f358109d143f5394ec4449fac2",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L05-CNN-Chihuahua-Muffin/results/baseline_errors.png",
+      "bytes": 366797,
+      "sha256": "55150e14a6c0e388b82072e5f52b76c93458e8372fc9429707310d28f152311b",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L05-CNN-Chihuahua-Muffin/results/environment-recorded.txt",
+      "bytes": 1669,
+      "sha256": "45c985f09bf57d07c237916258707a167e96c5a8f1497bad36e7ede0a744a8ca",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L05-CNN-Chihuahua-Muffin/results/experiments.json",
+      "bytes": 22803,
+      "sha256": "f5b3d32eb61f06155a8553093869607347c6bb63cf63fb7c7e698b632e0ab9aa",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L05-CNN-Chihuahua-Muffin/results/image_manifest.json",
+      "bytes": 555,
+      "sha256": "85dc4dfb69ecf8a06e7b65e8e026b8af4367cc682796f4310fd64ca9f23b00a1",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L05-CNN-Chihuahua-Muffin/results/learning_curves.png",
+      "bytes": 76692,
+      "sha256": "4e125d021b1b17229d68fef712bc8e441d134cc02152f1df4fafc1ffb58d1886",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L05-CNN-Chihuahua-Muffin/results/prediction_grid.png",
+      "bytes": 4819053,
+      "sha256": "f151ec496e63e39ad71c8f8c9c01651bf8e05b50843d205d0269387ae9863190",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L05-CNN-Chihuahua-Muffin/results/predictions.json",
+      "bytes": 26004,
+      "sha256": "8b0169032615a660a121f7d7eab9e75aeb34cab2b7e9deb77c17bc8e9e0cf271",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L05-CNN-Chihuahua-Muffin/results/saved_outputs.txt",
+      "bytes": 6607,
+      "sha256": "082f38ae916e3cc903417af67a2043a90c5b87a34ff90c98bcb41f2fe1fe9915",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L05-CNN-Chihuahua-Muffin/results/summary.csv",
+      "bytes": 990,
+      "sha256": "587ba6b59a62af4c673613aa109242588aebaf7a8fbcdbf15ad03a52d67bad29",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L06-Detection-and-Segmentation/Lab_06_Hasan_Ibrahim_ITAI1378.ipynb",
+      "bytes": 9635099,
+      "sha256": "50bc23e3c9246827eabe198d9a296747fdaf7f975f0c175bf2569a0e3ab17f4c",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L06-Detection-and-Segmentation/README.md",
+      "bytes": 4590,
+      "sha256": "40b1fb1835a9982e93a4a4d162f8523a315dfeabf211c54e57054cf012e35980",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L06-Detection-and-Segmentation/outputs/custom_detection.jpg",
+      "bytes": 87150,
+      "sha256": "e6fc412e8cb7512f3b6cdb4a6fcee503cffda24b942f5b394f2bbda363fab886",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L06-Detection-and-Segmentation/outputs/custom_segmentation.jpg",
+      "bytes": 81110,
+      "sha256": "7507030535295c359b99d408fce1fbc6b739fcc0f362704e17f1f2e4de4fe63c",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L06-Detection-and-Segmentation/outputs/execution_validation.json",
+      "bytes": 248,
+      "sha256": "7a7ff27ba1d57fd870356575bd5dfe0b2ae96885cf2641a70da3110594bc587b",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L06-Detection-and-Segmentation/outputs/iou_visualization.png",
+      "bytes": 51171,
+      "sha256": "862f0a384cc5e8d6c059370cb9868365ec2acd65f6c1dad9270666a4c1590636",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L06-Detection-and-Segmentation/outputs/run_summary.json",
+      "bytes": 2736,
+      "sha256": "8ae44ecc2560e1e628f8487256220de759e9f6acbb827d1875008eee5c3e08bd",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L06-Detection-and-Segmentation/outputs/sam2_masks.jpg",
+      "bytes": 179020,
+      "sha256": "c3492fbee207c51987a05397119b5b75e617ed91e0da6eb6a1c1d7b800d52f9c",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L06-Detection-and-Segmentation/outputs/sample_detection.jpg",
+      "bytes": 206464,
+      "sha256": "8c7af6a0c451ce4d57b582007e255ca330cd6609ab429e60e3bb2c95cbc33eaf",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L06-Detection-and-Segmentation/outputs/sample_segmentation.jpg",
+      "bytes": 192975,
+      "sha256": "0b74670d0ca2e83f2a9e9125093a13fcc363c7304ce3df271ba474eba44c05d0",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L06-Detection-and-Segmentation/outputs/single_mask.png",
+      "bytes": 4221,
+      "sha256": "9b634c4a644017b7b476dbbef906a00b7927d5c5001c7a50ca1eec68146c073b",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L06-Detection-and-Segmentation/outputs/threshold_comparison.png",
+      "bytes": 2539518,
+      "sha256": "74c576a9fe031980bd0650e80d9cfef86c307df0503410e2b225f9386dbb602f",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L06-Detection-and-Segmentation/results/boxes_and_masks.png",
+      "bytes": 2161542,
+      "sha256": "05d33e8add078966e5cc7f5ebdfc9b7699b02590a8bc96995c6eea72e7714688",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L06-Detection-and-Segmentation/results/custom_detection.png",
+      "bytes": 415381,
+      "sha256": "2703533855d0280d8153e187d2eab4a25247c8cadee3ecea76fec170b3c2be6b",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L06-Detection-and-Segmentation/results/custom_segmentation.png",
+      "bytes": 385293,
+      "sha256": "c11edc6673650a4c469c1f38291ea4e6d14d0114056b0aa76486a1d7d7b9c50f",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L06-Detection-and-Segmentation/results/environment-recorded.txt",
+      "bytes": 1809,
+      "sha256": "caa80ff250131923d9bf3c24f37fb38319a23308dfff41f53bf7e2cc6acbf037",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L06-Detection-and-Segmentation/results/image_manifest.json",
+      "bytes": 1846,
+      "sha256": "fa0e93cf7d7dc1177f60dde0657711302bc765b20ed8e0d5deb88e2451168b8b",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L06-Detection-and-Segmentation/results/iou_visualization.png",
+      "bytes": 30856,
+      "sha256": "f2726be098cc4e9834f07b3021e189a89ad0a675ebe3854e9cfd9f54f1ce2d2a",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L06-Detection-and-Segmentation/results/sam_masks.png",
+      "bytes": 734563,
+      "sha256": "4cc454da0c0263f8d0fa636b66a907c02a6b2df0103cb7817187c5a4c117a1b4",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L06-Detection-and-Segmentation/results/sample_detection.png",
+      "bytes": 1049708,
+      "sha256": "15c12ec41a18a22f8a2694309368b17a29dc17f92eb9cf3944e49255ad31b39d",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L06-Detection-and-Segmentation/results/sample_image.png",
+      "bytes": 522364,
+      "sha256": "ef12e582a4397bcb7da38b779e156599afac0c82a57ca6b72bb5f00c1844e960",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L06-Detection-and-Segmentation/results/sample_segmentation.png",
+      "bytes": 981365,
+      "sha256": "dde7db0a873ebc62c2c73af7731bc0c253fd041486927222391c0382fd45652e",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L06-Detection-and-Segmentation/results/saved_outputs.txt",
+      "bytes": 5850,
+      "sha256": "10c9f3573e63dfba60bc551c5ced9401996a0e2c48667c28b54ef1b0c9505665",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L06-Detection-and-Segmentation/results/single_mask.png",
+      "bytes": 19660,
+      "sha256": "5acba9ae0215cf8e08906119892cc55f577074530a818933ed4427435c5946c2",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L06-Detection-and-Segmentation/results/threshold_comparison.png",
+      "bytes": 880012,
+      "sha256": "75927526a394a8002c5bd457e7b941b610fdfd1a7b1a690b73e574b888cdd02a",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L08-VLM-Reliability-Audit/L08_hasan_ibrahim_ITAI1378.ipynb",
+      "bytes": 570781,
+      "sha256": "0c3c7634e5f8b42fe04ff26b01b250596858d735616e318e787aebf129239161",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L08-VLM-Reliability-Audit/README.md",
+      "bytes": 5435,
+      "sha256": "53b9151c09a1e967defc61d725cb31d9300c7c02a27bafa86b10e14b3058529e",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L08-VLM-Reliability-Audit/results/audit_chart_a.png",
+      "bytes": 22040,
+      "sha256": "095003b7709045bb554f4589a30ec451fc9792c0999b837040a7953a875badc1",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L08-VLM-Reliability-Audit/results/audit_chart_b.png",
+      "bytes": 20179,
+      "sha256": "2e657680b73c373d5bd203793b168ffa1772061fcf89e322912fe2b1c2e8fe19",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L08-VLM-Reliability-Audit/results/audit_chart_c.png",
+      "bytes": 20145,
+      "sha256": "50059b82e2e8076e4d192e2e2ed7a8b12e86b169800e33f6346318fa80ce854a",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L08-VLM-Reliability-Audit/results/cat_patch_grid.png",
+      "bytes": 241203,
+      "sha256": "d42bb04799939d24b7d0e5ac15c144773f650143f31f055a589a83b24bee355b",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L08-VLM-Reliability-Audit/results/image_manifest.json",
+      "bytes": 1100,
+      "sha256": "549014a563f8cb2fe9f7ebf70cadb7efda6fb8da1c1cc06a9d5aba95ccd848d7",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L08-VLM-Reliability-Audit/results/metrics.json",
+      "bytes": 420,
+      "sha256": "1bd6fe6abac4d9d40a799e7038de58376ba699daea5e5dccadc5187c4e4c6fb5",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L08-VLM-Reliability-Audit/results/sales_chart.png",
+      "bytes": 19035,
+      "sha256": "24034f4853649113b9e15394fbffb888c4780a016cbe2fd663036062d2b35c36",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L08-VLM-Reliability-Audit/results/saved_outputs.txt",
+      "bytes": 3993,
+      "sha256": "b3b18cdb5a732e598c8b6ac8c0e443930f4ddc368fde76163d3c9674e69a8e53",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L09-Visual-Monitoring-Agent/Lab_09_Hasan_Ibrahim_ITAI1378.ipynb",
+      "bytes": 1737632,
+      "sha256": "246e28715f19e2dd47bbc1da71a40463ac2fa72d623b09c0bb1f89f8f8e1efce",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L09-Visual-Monitoring-Agent/README.md",
+      "bytes": 5814,
+      "sha256": "94c8741f54e9cb82eebf2ca4594e4dd267cff1ef951432bdc4d3cf874526e763",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L09-Visual-Monitoring-Agent/VIDEO_LICENSE.txt",
+      "bytes": 18652,
+      "sha256": "e7edaaaeb0cd6da6a3dd97c54f3e8443ef027be685253fab64bf6eed2419ee7e",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L09-Visual-Monitoring-Agent/results/basic_log.json",
+      "bytes": 6486,
+      "sha256": "d5f9012cbfd8e8e2a93f47005624c755ea778e988d01fb45f87ac82c15f9dd0e",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L09-Visual-Monitoring-Agent/results/cell_06_output_01.png",
+      "bytes": 175226,
+      "sha256": "e2de1cb00df4b82157c367465b93a72f4215836feca2606943709acbf5cc9636",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L09-Visual-Monitoring-Agent/results/cell_14_output_01.png",
+      "bytes": 193439,
+      "sha256": "73e012b03eedde0e2258d67a4153ae0af541f5c58c0038f021190bb49b41dcde",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L09-Visual-Monitoring-Agent/results/cell_14_output_03.png",
+      "bytes": 192535,
+      "sha256": "68e5f640d61174c1b587b9849de23981db3c74a45eb554969d0714ece1d027bc",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L09-Visual-Monitoring-Agent/results/cell_14_output_05.png",
+      "bytes": 192743,
+      "sha256": "aea0e4d3b86e1b7ecb7804b9519eb33c43016091b44887427f328b94f2ecaa7c",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L09-Visual-Monitoring-Agent/results/cell_20_output_00.png",
+      "bytes": 177247,
+      "sha256": "d6b5a1c23071c17776ad2a5e13d8f60b6d476669cc0346852166b5c647e0488a",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L09-Visual-Monitoring-Agent/results/cell_20_output_02.png",
+      "bytes": 169692,
+      "sha256": "adb6ac4afd4c1f74ce9e3b04ad455e8ad04684ddc95779aa8d65792606cf903c",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L09-Visual-Monitoring-Agent/results/cell_20_output_04.png",
+      "bytes": 169951,
+      "sha256": "1319ada991c307b042200df2ea94ff1540cdaa786ab01f8777906ed787b4ecc8",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L09-Visual-Monitoring-Agent/results/cloud_evidence.json",
+      "bytes": 756,
+      "sha256": "1e843bca628dc45552840237979b96828ab6ffb38ebad254daf1f3d522d702b6",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L09-Visual-Monitoring-Agent/results/cup_log.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L09-Visual-Monitoring-Agent/results/environment-recorded.txt",
+      "bytes": 259,
+      "sha256": "7b1497eca3198792e471ff259ebba5c69fcddc34264461e8fc927d1ee79cdd0c",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L09-Visual-Monitoring-Agent/results/image_manifest.json",
+      "bytes": 1304,
+      "sha256": "f7e7d1f849d3947afe4fa2c5bed9942bec6003d854381acb27885b15eeaf3bde",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L09-Visual-Monitoring-Agent/results/memory_log.json",
+      "bytes": 457,
+      "sha256": "d83b5c44398e4de0d455027c56c8c51aa55ee5af2ffc1f2543689331a9f04c35",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L09-Visual-Monitoring-Agent/results/react_trace.json",
+      "bytes": 23021,
+      "sha256": "17b12d6161cd66a7ef4d39594a90223291797370507a9aab52f30b224ef19465",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L09-Visual-Monitoring-Agent/results/saved_outputs.txt",
+      "bytes": 5562,
+      "sha256": "dbf31dd88bcd247c4e3d37a79f126b90874694ff06297e813c58bfe094e986b6",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L09-Visual-Monitoring-Agent/results/source_manifest.json",
+      "bytes": 381,
+      "sha256": "c81f24e585cc40c6cda0e4cb00ffc5d2b8b7bd0ee974c65c05cc345d1fe6436c",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L09-Visual-Monitoring-Agent/results/summary.json",
+      "bytes": 656,
+      "sha256": "154cd0d5242be39e3155adf315eb15339511d0b7f2221f04e2067f245f16f384",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L09-Visual-Monitoring-Agent/results/zone_log.json",
+      "bytes": 4233,
+      "sha256": "e319be0d0fdeb36a9076c7c117b0ece690ee2a511529e54056277414875b0f8c",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L10-Video-Tracking/Lab_10_Hasan_Ibrahim_ITAI1378.ipynb",
+      "bytes": 1975127,
+      "sha256": "b48a14b88ada3c785cc0015c98352def0e27347488a2e5fe7d109ff1b74f4c27",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L10-Video-Tracking/README.md",
+      "bytes": 6153,
+      "sha256": "591e4c5508e36363f89ad8f058d1f700527b7f1c078b49e9f1efa27cd45351f5",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L10-Video-Tracking/VIDEO_LICENSE.txt",
+      "bytes": 18652,
+      "sha256": "e7edaaaeb0cd6da6a3dd97c54f3e8443ef027be685253fab64bf6eed2419ee7e",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L10-Video-Tracking/baseline_bytetrack.yaml",
+      "bytes": 145,
+      "sha256": "750ac5895f53bea814a5dc3a215ba3d754f026e8bb78890bdcf8563b1193477d",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L10-Video-Tracking/changed_bytetrack.yaml",
+      "bytes": 145,
+      "sha256": "a5034b27fe7632a5e39a46c1cd2add9d408eb08e49a0f872e7b68fe0b356da4b",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L10-Video-Tracking/lab10_config_record.json",
+      "bytes": 1224,
+      "sha256": "4b8c580b6ce17fcd034fda049f9f7cc9553e694c69d1b312d8c6557321221795",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L10-Video-Tracking/results/DATA_ORIGIN.txt",
+      "bytes": 734,
+      "sha256": "82790596fa13c649ee5fb7b35263a939f502a138915753ef100bc48e83263aad",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L10-Video-Tracking/results/baseline_dwell_from_display_rounded.csv",
+      "bytes": 58,
+      "sha256": "39406b58cd9d584083fedb2c0603a670292031ec26f7e6843058c5923d092b03",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L10-Video-Tracking/results/baseline_summary_from_display.csv",
+      "bytes": 133,
+      "sha256": "28b21ed848315e97f1806fc93db5c55db00ecd63eca9f2310f73db416784a295",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L10-Video-Tracking/results/cell_06_output_01.png",
+      "bytes": 183393,
+      "sha256": "a2ca6a68009528303430c789d1133bd6aa6ae263766a433d4f55b5dfa490ccfa",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L10-Video-Tracking/results/cell_10_output_00.png",
+      "bytes": 364849,
+      "sha256": "34673d154ef97e1dfd456f6ccebc98517b6b94ad1d3fbf5c6cc29c593ca1b8d5",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L10-Video-Tracking/results/cell_15_output_00.png",
+      "bytes": 15863,
+      "sha256": "b3295a0f6272af98dee7cbb2a6b3c6de5452cebba1d839834999c27ff1e5ebd2",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L10-Video-Tracking/results/cell_17_output_01.png",
+      "bytes": 20396,
+      "sha256": "56ffd759c44da83e963b4c0cbb4c8bbb652b614541a7c15c3a3e26266ca4d913",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L10-Video-Tracking/results/cell_19_output_01.png",
+      "bytes": 229239,
+      "sha256": "47719ab367bf12ea1742cf074bf36354cc2d589c779fea87d1edfbd0765b9c03",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L10-Video-Tracking/results/cell_19_output_02.png",
+      "bytes": 216192,
+      "sha256": "2fe5f396154366575755fcbcc752c2a753c8aeb919dd727d66e2952b7b83e0bb",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L10-Video-Tracking/results/cell_19_output_03.png",
+      "bytes": 223270,
+      "sha256": "82fe53b1ec7a3d310c80996cd0c9cac39bbf00dcecf8cee99a2914c676d4c500",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L10-Video-Tracking/results/cell_22_output_00.png",
+      "bytes": 181459,
+      "sha256": "49c543e3da2984e04d214c3a364c7a76bb2696314976ef25431ced2b2deaf080",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L10-Video-Tracking/results/changed_dwell_from_display_rounded.csv",
+      "bytes": 59,
+      "sha256": "5c41716fd66f2ab2cc9739c042676f52993421842fe7ac1cedbf7fcba121a1a9",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L10-Video-Tracking/results/cloud_evidence.json",
+      "bytes": 909,
+      "sha256": "b85754caa7efb6b91f091f6c4b00f408a13d73ced28f5a99118033d483a0ed75",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L10-Video-Tracking/results/environment-recorded.txt",
+      "bytes": 364,
+      "sha256": "abfc2d8c52c36006bea91b04dac964b2e808105d0ddf65ea9841d774e87eeed1",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L10-Video-Tracking/results/image_manifest.json",
+      "bytes": 1490,
+      "sha256": "875be04b86148e9275270986fba0b1d1d269096dee7b923ff6203cad98164d37",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L10-Video-Tracking/results/metrics.json",
+      "bytes": 629,
+      "sha256": "c9b7001172a2c604d87d08a90f932d3576ecfb0a7f1731399bbe6336dacd431f",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L10-Video-Tracking/results/saved_outputs.txt",
+      "bytes": 4068,
+      "sha256": "f6a3d45f6360a1189649c145bd8a587c14de2ebf4fd81969325424be0aae0e43",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L11-Optimization-and-API/Lab_11_Hasan_Ibrahim_ITAI1378.ipynb",
+      "bytes": 425678,
+      "sha256": "39b70011224d765e0d21cc56fde1ba14652ffad269a59a59f540b7e65ff5a8d6",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L11-Optimization-and-API/README.md",
+      "bytes": 6056,
+      "sha256": "af695ec0a4454ff39e54de2ccc8d46ea8a4dc640d55051affb697391ff27f775",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L11-Optimization-and-API/active_config.json",
+      "bytes": 181,
+      "sha256": "ed9ee7e67dfa7c79e09f20a97121dc2cb1235021d04f0422d77f04173d2fae7e",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L11-Optimization-and-API/detection_api.py",
+      "bytes": 1575,
+      "sha256": "b21cfb4248a75694bc486ec16b4b93f25636b13c28695cea4c1a4cde16476cdb",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L11-Optimization-and-API/requirements.txt",
+      "bytes": 287,
+      "sha256": "270f8cea112d9fb0c6ad4ef5f3ffeb10cb35759fc2604115ecb172828108ed49",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L11-Optimization-and-API/results/benchmark_raw.json",
+      "bytes": 5386,
+      "sha256": "06a4cf4b0723301d40d4aecd39760110814717c96d032d2fa703d3037af4a46e",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L11-Optimization-and-API/results/cloud_evidence.json",
+      "bytes": 1688,
+      "sha256": "3e35835311ea89226cd847e91f9c588849cfbbc768b23d8bdb65edf2b7998d1e",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L11-Optimization-and-API/results/detection_comparison.png",
+      "bytes": 253422,
+      "sha256": "b4340d2d0dfca59a2f5a95aec499bad2c38702fcaa7b09f0aaeba0a48edf9797",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L11-Optimization-and-API/results/environment-recorded.txt",
+      "bytes": 342,
+      "sha256": "fd90c3e04e171a73de65dbf9da97a0ff9b52875c975f42b7e8d482b71f1361d3",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L11-Optimization-and-API/results/image_manifest.json",
+      "bytes": 377,
+      "sha256": "32adc213f42a6ef0602484838baa6318f71a774db2ddb3d41231fd9d5698bac3",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L11-Optimization-and-API/results/lab_record_derived.csv",
+      "bytes": 204,
+      "sha256": "4c88ad2553f8ff04f9a74a7d19f657336945db77db1aff6d3cc8ea34ba957afe",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L11-Optimization-and-API/results/quality_per_image_derived.csv",
+      "bytes": 341,
+      "sha256": "24c9b851f152111813c35c6257b0f356b153f9c42d1599e780f6d23d57ab2f4d",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L11-Optimization-and-API/results/saved_outputs.txt",
+      "bytes": 3162,
+      "sha256": "7818aff789f1e1b5455770944bf7327e439e43b20955eb85568f97b117ec4941",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/L11-Optimization-and-API/results/timing_comparison.png",
+      "bytes": 17753,
+      "sha256": "78f11b36dee04bb8fd076ae9f65e0f1b1587654e5963d468ec40c0c07c096480",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/README.md",
+      "bytes": 3896,
+      "sha256": "887465bc54bcfef279231df7bff1f7ade7287e2f2e146134ae2202bb05ecb918",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/.gitignore",
+      "bytes": 120,
+      "sha256": "4e1d7ca45ceacf768c5007a92cb5ac522132d40da8a3b5376120c4a53c0d4008",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/AI_usage_log.md",
+      "bytes": 2735,
+      "sha256": "892bbc1de1c5f42d97a9672042018ae63fe8bb43ba736ba5846e0bf2fc069489",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/README.md",
+      "bytes": 8258,
+      "sha256": "e8ea5db9721f882f1e2718ba573b0f3453b975af5450d5751af404f7260dfb35",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/data/README.md",
+      "bytes": 1421,
+      "sha256": "adc0d09d9515008810fd0844d8e92fc2b625f4069cb83432b4c1bcd7b5eda02b",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/deliverables/FP_Hasan_Ibrahim_ITAI1378.pdf",
+      "bytes": 2324549,
+      "sha256": "2204ef54877b2f1ec1a9c51fb8547ed99274f5e7279d89503e285dab781892b1",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/deliverables/MD_Hasan_Ibrahim_ITAI1378.pdf",
+      "bytes": 1467725,
+      "sha256": "698fbd952b00d07a03aa69be54e8c15e1e8172e941bf99e98139a8ff040f4dd2",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/docs/AI_usage_log.md",
+      "bytes": 2735,
+      "sha256": "892bbc1de1c5f42d97a9672042018ae63fe8bb43ba736ba5846e0bf2fc069489",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/docs/DEMO_RECORDING_PLAN.md",
+      "bytes": 2377,
+      "sha256": "6a87cdc6f0ddf03601413787d9a2cb4a8c480d946fb86672dd7b9f3698152fc1",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/docs/PRESENTATION_NOTES.md",
+      "bytes": 2856,
+      "sha256": "d9b81bd8d80f97399e68104d62b34e3ec4b8d42f1db037d099a089846a93cd30",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/docs/PROVENANCE.md",
+      "bytes": 2445,
+      "sha256": "d00fdca7993d0bedcbcc90f9873dd998a3e0b8cb015fde3fcd79c4954f622320",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/docs/licenses/TrashNet-MIT.txt",
+      "bytes": 1067,
+      "sha256": "e33347ae1589c1c7d7de5cf2e433e6c8060256273c7287a29d7c6e1e45c466f1",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/docs/presentation.pdf",
+      "bytes": 2324549,
+      "sha256": "2204ef54877b2f1ec1a9c51fb8547ed99274f5e7279d89503e285dab781892b1",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/docs/proposal.pdf",
+      "bytes": 1467725,
+      "sha256": "698fbd952b00d07a03aa69be54e8c15e1e8172e941bf99e98139a8ff040f4dd2",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/models/waste_classifier.pt",
+      "bytes": 4144559,
+      "sha256": "7de93f168c23623ee4d82e02af2aeaf51de6c8f974b74eaec4aed7ac95a42573",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/requirements.txt",
+      "bytes": 81,
+      "sha256": "02bd98c6f1c12ba13f4660e5b0f81a8b14a124879ed80bd262051fdd294894fa",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/results/app_failure.png",
+      "bytes": 175105,
+      "sha256": "6c6aaf7fdbcf11ae1400b9e8cbdecd64e0adad0b3e72f0762b19db7df927bb16",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/results/app_latency.json",
+      "bytes": 34348,
+      "sha256": "7dd8320c45cf77d31cf3a8060eb003def51bcb234b86ea55b00b125d189fbc02",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/results/app_success.png",
+      "bytes": 146704,
+      "sha256": "1becf6b7e76f2311cc2b2327a07ecde146131e8498937998d2702d39559c476a",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/results/browser_verification.json",
+      "bytes": 212,
+      "sha256": "250556d7c6027f9ab0d597223ee4d6cb83c7889b7d0748092695bb4d452e5574",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/results/cli_example.json",
+      "bytes": 523,
+      "sha256": "cc7c73f7e397238fdc5385b8378b191a27d7b71d6cacfa7b2d90dbccd1d564b3",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/results/confusion_matrix.png",
+      "bytes": 68648,
+      "sha256": "82c89cd0c098ae7dc9bb02d90e16b53a96494d168d7d4621e1299d58b96c66ae",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/results/data_audit.json",
+      "bytes": 1925,
+      "sha256": "3ef3174826b92c4e232b69996f4af490dc8f4d6eaf5a7463d56d9872925aea68",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/results/deck_verification.json",
+      "bytes": 2119,
+      "sha256": "6215919a28ff639fc2bf21991a49f43fcf67122843e1838a05bde310fdf3cf77",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/results/demo_examples.json",
+      "bytes": 750,
+      "sha256": "362c604615a1c28f0f6c3f46cd07124a4f4f7c6c261fef380e5249859e5080c2",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/results/demo_images/paper409_failure.jpg",
+      "bytes": 14242,
+      "sha256": "d1537715f2321342c5346657f36e404b78d82acd7eadf4e188d1cc2037249522",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/results/demo_images/plastic10_success.jpg",
+      "bytes": 7727,
+      "sha256": "506370e2423c2b1f319eab858cabb55417b813900286171480c871d619dbd25b",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/results/demo_images/plastic459_failure.jpg",
+      "bytes": 18887,
+      "sha256": "9dd81632241ccdb51b0c6cbf90a20577af604173ebc3a5454510aca49540ffc4",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/results/demo_images/trash89_failure.jpg",
+      "bytes": 9977,
+      "sha256": "1d416f486a470529d9877655665dd68ef27c7f464d5b5757e62eae79f83a5be3",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/results/environment.json",
+      "bytes": 365,
+      "sha256": "68a8582949105b2bc3201eb1a6b0b02379bc92eedb195e4d427b6dde38d33349",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/results/examples.png",
+      "bytes": 999004,
+      "sha256": "5bfa724aa86c052565a9efb140726baa65b9a52b9886bfb7c85d27e27b5748b6",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/results/learning_curves.png",
+      "bytes": 65831,
+      "sha256": "1815fbcb984fa67260c0f166fbf8a0b035ca11ce4bbacae206761e0414dc9986",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/results/metrics.json",
+      "bytes": 21837,
+      "sha256": "a79a447dfa51971ce7fa97b1d06db8ebbd88692678642640c681df4f9ddd72f9",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/results/package_manifest.json",
+      "bytes": 6780,
+      "sha256": "2077e6519768611cbea845296be97477a0807f5a6f5127908d4bf2548d537c40",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/results/package_smoke_verification.json",
+      "bytes": 214,
+      "sha256": "00c12b6e5fa9c1e2c9b6a411b3ff6a8d0d7bf56d56a3effe3b314dd5871ade06",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/results/per_class_metrics.csv",
+      "bytes": 414,
+      "sha256": "93ad5f5141a8d627d40b931fc58832ad031fb473fbb4e55a6f418812dae5462c",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/results/predictions.json",
+      "bytes": 63323,
+      "sha256": "0a6e90db52ad1f6cd6c8a842a0167a56dd3100b44f83991f147557c668739c9e",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/results/split_manifest.csv",
+      "bytes": 280827,
+      "sha256": "c973cb4b152d33a78fc01c27e93b6f38317e662c7f2ad47762711aefa0b0ca68",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/results/verification.json",
+      "bytes": 4776,
+      "sha256": "ee265b4ed511db6fa5b051bbe9708a9363e7bd2e79cf00a8bc84bd65363d0e41",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/src/app.py",
+      "bytes": 4326,
+      "sha256": "62c1d508a88fdc1ab0acc091e800bee6df0e695fd714d2e2319bc83775690642",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/src/benchmark.py",
+      "bytes": 1252,
+      "sha256": "473185da5b9364009fe55608e5f00eaef6ca5f959e58965f0187cff0c7baf891",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/src/infer.py",
+      "bytes": 2382,
+      "sha256": "d77e3d08a40ff583ec753140657b1842c18caeb5dca64209212fd169e58af8f7",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/src/train.py",
+      "bytes": 11433,
+      "sha256": "450a6cf7f79b69c74d36c5da7ffbd1adcc75a43c8c621d821b00ec14a74d358c",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/tests/verify_pipeline.py",
+      "bytes": 2739,
+      "sha256": "b33711bace10b8ee9cf323eba170e679eaa29748ce427d69f5f69811b83af7e3",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/README.md",
+      "bytes": 1663,
+      "sha256": "c153b75f14983ecbdd7d11ef896cc54bccc2f94fccbe4547eb3be5a35d68cf87",
+      "origin": "portfolio documentation or validation"
+    },
+    {
+      "path": "deep_learning/module_02_frameworks/A02a_Individual_IbrahimHasan_ITA2376.pptx",
+      "bytes": 66216,
+      "sha256": "9c03312cd16f97f09a6c241cad8c5b38a1555bea34cad0d2d9b042d624c2818c",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_02_frameworks/A02b_Individual_IbrahimHasan_ITA2376.pdf",
+      "bytes": 60952,
+      "sha256": "455df6038474bf7c934d7eb2b283fe4c5a36f20d6e91404b1fe12239a1be1aae",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_02_frameworks/README.md",
+      "bytes": 914,
+      "sha256": "1818337aad813385efec121ff9fe16f9a6d95968621890bc380a5ab358d364d9",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_03_network_zoo/A03_Individual_IbrahimHasan_ITAI2376.pdf",
+      "bytes": 750442,
+      "sha256": "26ed697e5c4b86b4821de53d1c1f4d3e4c304924e4337d0e7dff9b94a8eb7ed0",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_03_network_zoo/A03_Individual_IbrahimHasan_ITAI2376.pptx",
+      "bytes": 3165854,
+      "sha256": "f0018e6d44ddbc0ecbed18f2a54b46086d73161137dadb22e9abb4a9b51acf1d",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_03_network_zoo/README.md",
+      "bytes": 1086,
+      "sha256": "9d34e2371a3821c9186ef205258ef04b76e5c0e473d3941b604c859860fc8762",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_03_network_zoo/sources.txt",
+      "bytes": 1091,
+      "sha256": "75769c280b5755eefce15cdc7673db764e808714e4f2f8c01d16388513d40727",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_03_network_zoo/zoo_illustration.png",
+      "bytes": 3147216,
+      "sha256": "ef380ad6e0dfb9e7319c7c805204fa58785d52068c705ac1ba3f5cb6ca8b33f9",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_04_optimization/A04_Individual_IbrahimHasan_ITAI2376.pptx",
+      "bytes": 1760696,
+      "sha256": "2bb3c4fea485b58e30c516ee87bee8ecaccc4581b705fb3c9fb658cd7f58213c",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_04_optimization/README.md",
+      "bytes": 1237,
+      "sha256": "d0f4dea1236e204f43f132f49529fd2a70b837400d7cd13f5b46e96969b79df7",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_04_optimization/a04_chart.csv",
+      "bytes": 56,
+      "sha256": "03ca2f834b2e749863dc113ab4dff1bc13b31a0384cd068d52955c847d1e912c",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_04_optimization/gradient_demo.csv",
+      "bytes": 408,
+      "sha256": "dc564d0c76908449e618865fd5b28e79aaae1870aa223c8053eb47dad013d65c",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_04_optimization/gradient_demo.py",
+      "bytes": 500,
+      "sha256": "9cf59a352c08d66a2d6b6a33fbeebf64b749c82beeb54878ceea68733106eaae",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_05_nlp/A05_Individual_IbrahimHasan_ITAI2376.pdf",
+      "bytes": 97500,
+      "sha256": "b22fc638d6a8845b30c8ab4083ca2a21643def1192a8240f21c1b4c85e605d89",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_05_nlp/A05_Individual_IbrahimHasan_ITAI2376.pptx",
+      "bytes": 65138,
+      "sha256": "df3cbe95c305135b745267fa35888ace4f2fc004d4accc74b24b236e2be60f74",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_05_nlp/README.md",
+      "bytes": 1208,
+      "sha256": "5aa36542c06cc33551f6f13e850266cf7b049ba80892bea5f12c569392b69d85",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_09_diffusion/MD_Notebook_Ibrahim_Hasan_ITAI.ipynb",
+      "bytes": 856898,
+      "sha256": "c2cac5aa4b0831b60d41aa369b1d9c1b10fc79f76e7df2a66d79b36d36b9af04",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_09_diffusion/MD_Report_Ibrahim_Hasan_ITAI.pdf",
+      "bytes": 559299,
+      "sha256": "f5b2e68ebe1b96571eab70df15903960fa8a6526a63433bb8f36a81768cf7ec9",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_09_diffusion/README.md",
+      "bytes": 2822,
+      "sha256": "c9400bdbca6ed6f34eff34515fcd67ff4b0a61618fe1fc45447ffb7217de43cf",
+      "origin": "portfolio documentation or validation"
+    },
+    {
+      "path": "deep_learning/module_09_diffusion/requirements.txt",
+      "bytes": 89,
+      "sha256": "897a4c6649dfc4df32f569a3c177b8775f9bdea5e0b3c6e116cc444c26976495",
+      "origin": "portfolio documentation or validation"
+    },
+    {
+      "path": "deep_learning/module_09_diffusion/starter_results/assessment_answers.txt",
+      "bytes": 8010,
+      "sha256": "63367f144dc07a655d9700242425c7d4ef696279ad98518a7fb627e8b74fe61a",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_09_diffusion/starter_results/clip_extremes.png",
+      "bytes": 12887,
+      "sha256": "04ab29abb2c40b353310116bef9e67e4656634fc408701c06b85046aaf8d1596",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_09_diffusion/starter_results/clip_metrics.json",
+      "bytes": 4393,
+      "sha256": "fc568810726a8faa6e2435e931ba4d390a088843f3ab49d3abe345869b866292",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_09_diffusion/starter_results/config.json",
+      "bytes": 490,
+      "sha256": "cf2ab2e8d1c5f44350681b427a8629eb82d0822aeadd3420532e15cf64f53551",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_09_diffusion/starter_results/digit_3_variations.png",
+      "bytes": 27030,
+      "sha256": "c57908248361d5e7900e430c4adf08f08a410d4ddd33001bd3ba44a1f969d326",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_09_diffusion/starter_results/forward_diffusion.png",
+      "bytes": 41326,
+      "sha256": "dedce68a04e40a44921972b16f06076c8d3300013f49969963640bf610e881a1",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_09_diffusion/starter_results/history.json",
+      "bytes": 2757,
+      "sha256": "cc5560532dacc1aeb0f434f716fb3bae888b0b149e269ddc00342f968c93da4d",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_09_diffusion/starter_results/loss_curve.png",
+      "bytes": 61598,
+      "sha256": "e4d692cd266aa64e6ba686604ce9713b31e319b997ff4cbbfc15124eb673c686",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_09_diffusion/starter_results/noise_metrics.json",
+      "bytes": 264,
+      "sha256": "52f72a4f15690537b3bd829fc10ab45c9a83788f7d0720f3c256be404eb1bc92",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_09_diffusion/starter_results/numerical_checks.json",
+      "bytes": 236,
+      "sha256": "aca788bcc02bf118c52140eb87b540f3093dd9858514de62b1bece8b6b45d160",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_09_diffusion/starter_results/reverse_trajectories.png",
+      "bytes": 258680,
+      "sha256": "f11aa8c9786709b0d229b9cc00d1048d3f86fd97bad6002eaa69ba5ed340ea02",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_09_diffusion/starter_results/samples_best.png",
+      "bytes": 68645,
+      "sha256": "98bc4dadf007e2232ebf5eb80a7fbfe8b83f658cb645e81db4b951c13d3f2911",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_09_diffusion/starter_results/samples_epoch_00.png",
+      "bytes": 131004,
+      "sha256": "ae5e77206efd29b9cc4e5dd41076c04bb45181cfed5ab87b25ce2111cfa4bb5a",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_09_diffusion/starter_results/samples_epoch_01.png",
+      "bytes": 86471,
+      "sha256": "d7cdc38707f71f01e90125feea3302ff6245939af042a3ac0c5e6156dc704dc6",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_09_diffusion/starter_results/samples_epoch_04.png",
+      "bytes": 77894,
+      "sha256": "b30104b7df254d0627c37c5ec9a30a9eebdde5c18a75f51787265c89078ae119",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_09_diffusion/starter_results/samples_epoch_08.png",
+      "bytes": 70225,
+      "sha256": "aff6ced7d8aa660cfb0393d85010fbbc741f23d97850591b06133ba4e02e2361",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_09_diffusion/starter_results/samples_epoch_12.png",
+      "bytes": 70651,
+      "sha256": "bcdf53f3537734db8efb06e8872cd9dc68a04a0539d9c1d0c4e1e1e62f191b90",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_09_diffusion/starter_results/trajectory_report.png",
+      "bytes": 134106,
+      "sha256": "af5ebfc5eca7ab0d26efdee145c7cb8c403008dd1dd4bcb221549042930cf083",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_09_diffusion/starter_results/visual_observations.json",
+      "bytes": 1813,
+      "sha256": "9c69630f9bfe04e1913b782518bc37cc9abcb7d3c66d13a064f26aa5eb290b8b",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/.env.example",
+      "bytes": 115,
+      "sha256": "42eeaef18ef6168ede55fb86e8a284fa5d3625e3d68884b216693d749f776d1d",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/.gitignore",
+      "bytes": 56,
+      "sha256": "903020893bac3e31314e753028b8307cd81c077b5b86a751b93b14c0aeabacf8",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/FN_Notebook_IbrahimHasan_Individual_ITAI2376.ipynb",
+      "bytes": 184881,
+      "sha256": "fa735009027b08703209f567112fa46f95d1ea7d1b29a577649a28f4c7b35a27",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/FN_Proposal_IbrahimHasan_Individual_ITAI2376.pdf",
+      "bytes": 74618,
+      "sha256": "4974a95d9d4ea7a1baeb364b88d96c4ee3778dff668faeb61a68c3f122d84086",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/FN_Report_IbrahimHasan_Individual_ITAI2376.pdf",
+      "bytes": 81982,
+      "sha256": "cc8824625e8d678f3778a0ffc40e3319e2b33c55c351e8e01474cfb63a8609a2",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/README.md",
+      "bytes": 9716,
+      "sha256": "a2374105c9d22355293c6e7dd2a57d88362277ce05f5a9aba965065668badd28",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/SOURCES.txt",
+      "bytes": 4035,
+      "sha256": "b6a8510093fe44b2ee2a34cd219690ecbca778368818a1518cc7e200851ce507",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/architecture.txt",
+      "bytes": 2032,
+      "sha256": "72260173a5a3a44905ee334f374eff9e163fa923bba2d720be012680718a2b3d",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/data/exercises.json",
+      "bytes": 7727,
+      "sha256": "b45b5eb8ec6952e46ad9fb877af8d2204840fb22c75de005b4544757bea663b9",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/data/notes.json",
+      "bytes": 2863,
+      "sha256": "e2aff8f332571d3f1666681003e03b5524daaf7a8e98347a32eac7a472083782",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/demo.py",
+      "bytes": 2708,
+      "sha256": "2168b1614afa6051303173b7412ebf7bdf313935420c9ae5ad637b68ffcdf8d5",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/evaluate.py",
+      "bytes": 5498,
+      "sha256": "d0f0430a21555eb7086c8208d8c9d91cec9fda4d600df8a87bce2ba859fb4a39",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/evaluate_assessment.py",
+      "bytes": 5023,
+      "sha256": "9f96d77d23a521845c00f5c48bff968597a930d9afd421d8f04db704e649e332",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/evidence/assessment_evaluation.json",
+      "bytes": 53090,
+      "sha256": "4cf2c533ac919be85b9f0324af55690452653e45f2a6e6e52c21581b0b743dbe",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/evidence/assessment_evaluation_summary.txt",
+      "bytes": 845,
+      "sha256": "c55db42c63e0f0a10bd8491fc47c5f68233a8146a12cfa15a25de41c124e6f22",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/evidence/cli_smoke.json",
+      "bytes": 1037,
+      "sha256": "1f0307dc051262f3dfabbe7ce2071b7daaecfee28b88f05ac9f42d19ae3c9976",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/evidence/demo_trace.json",
+      "bytes": 45670,
+      "sha256": "9a636c0f3469f7af1675a53ec06268063a672a6b9813f1a69cdc189717598fac",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/evidence/demo_transcript.txt",
+      "bytes": 40228,
+      "sha256": "222da028f9bb70e6e8119f7ba5b92e1f491545ad7339d80330e9e318ca238fbc",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/evidence/evaluation.json",
+      "bytes": 401702,
+      "sha256": "9625136764d9b0bba180e27f866c5bb0ff55ec4a726d08d930736897a4777849",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/evidence/evaluation_summary.txt",
+      "bytes": 923,
+      "sha256": "66b6e4e47de3f274dee7bf1c7197339eb62b9f3a3ae8be7bc60462786bc7610b",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/evidence/unit_tests.txt",
+      "bytes": 5036,
+      "sha256": "cfca4f6a1f6dc701c89d76c1368466c1d707a0569a63afb11610e3d21a64cec6",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/learning_companion/__init__.py",
+      "bytes": 58,
+      "sha256": "4b3089827f815463dd29549f6ce3d738f0f63346e75dfa8399fddbf18b991d6a",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/learning_companion/__main__.py",
+      "bytes": 2873,
+      "sha256": "5e5d9d34c78cd0bf14cbadbc0add60de7e906c0896ce78aec40b10023cc99a25",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/learning_companion/agent.py",
+      "bytes": 4388,
+      "sha256": "5f41832a7434c8cd90df963aaf64fa4742e7afbb69db61bf370ee1054dfd51ed",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/learning_companion/assessment.py",
+      "bytes": 12103,
+      "sha256": "ccc4583001084b2df66efa2d9f9e16e59bcea4b1c6370aeaf6463e7f37d4a98a",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/learning_companion/memory.py",
+      "bytes": 3358,
+      "sha256": "9e33c117cac23725d6333980d515f49b1406a61572dcb93940c03d8dfbd2b282",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/learning_companion/tools.py",
+      "bytes": 4268,
+      "sha256": "3dbc80888043f85db4d0bfeace06c9f12ec02a1a61b96983486d65a44ebe9c22",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/requirements.txt",
+      "bytes": 145,
+      "sha256": "868bc4e0a2bc3c90227678c765619c86bad15c2fa033ceddf5e078a047c42563",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/tests/test_agent.py",
+      "bytes": 4502,
+      "sha256": "29fc0ba4230f5f623f58c9ee5f5d223ce7c85e76a8ab82497b0b26c468819c0e",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/tests/test_assessment.py",
+      "bytes": 9190,
+      "sha256": "5d33a7b25275518ed6646fddc1f85c74f8a27f2369be6cf0338c288080515ace",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "deep_learning/module_13_agents/tests/test_boundaries.py",
+      "bytes": 2680,
+      "sha256": "7ec9e48160ff35056513878670789fa92617a2a05d3b528853855b8e186ab192",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "robotics/README.md",
+      "bytes": 1969,
+      "sha256": "43c8a9e52d52d110b9fcb631084a3c954248c507a8846be036b47314ec4ff252",
+      "origin": "portfolio documentation or validation"
+    },
+    {
+      "path": "robotics/courtesy_greeter/FINAL_project_summary.pdf",
+      "bytes": 7338,
+      "sha256": "3e70e5b5c12e28620cc67eeed2c490d56e94f4c68b9616f022d6ce57736852f9",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "robotics/courtesy_greeter/FINAL_project_summary.txt",
+      "bytes": 5319,
+      "sha256": "31860cde0890196c96fcc4931a408f21a6735ad31dba114b32f72f473a50d7b2",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "robotics/courtesy_greeter/HARDWARE_RUN_CHECKLIST.pdf",
+      "bytes": 4013,
+      "sha256": "cb07a0ea4e5fce393d5979f610d5f1651342b6fbf73f98a29e1000f433d4dd43",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "robotics/courtesy_greeter/HARDWARE_RUN_CHECKLIST.txt",
+      "bytes": 2846,
+      "sha256": "23c6e9380bf5233dabd88f631c761c62cea0e3c82a7f9822b2a16e1ac2b631ab",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "robotics/courtesy_greeter/README.md",
+      "bytes": 6362,
+      "sha256": "0fee93cbf585db537d3e7deec9df56a753bcba7c5ea10edc6e80c63c6e171924",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "robotics/courtesy_greeter/SOURCES.txt",
+      "bytes": 3203,
+      "sha256": "1f7bdd10eb1305e70f8d1fdf66b8d819212c5eac964e2e0080a35fcd6d40a762",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "robotics/courtesy_greeter/collect_environment.py",
+      "bytes": 2212,
+      "sha256": "bb4a2c2e3f1886547da7d3cb11b5296c7985ad16f9a29dff493555ff856fb4dc",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "robotics/courtesy_greeter/controller.py",
+      "bytes": 4334,
+      "sha256": "b87e8183d4d822f3924b915c646eec4e97e1facefaf9fb475319eebd3d124143",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "robotics/courtesy_greeter/evidence_unit_tests.txt",
+      "bytes": 3089,
+      "sha256": "0bea288367099552f084d8743d6f06cff48085e978542ce97d31ed0667f46291",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "robotics/courtesy_greeter/hardware_results.csv",
+      "bytes": 904,
+      "sha256": "2878f2ac2dee7ee1141f6697eef4efb5086df9fbd69d9d3fb19f1f3d275c6a6d",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "robotics/courtesy_greeter/run_greeter.py",
+      "bytes": 11795,
+      "sha256": "8491d8bc6e5decc08e81f2f3481d09e26a7181c43f319252a7b24553312eb0d0",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "robotics/courtesy_greeter/simulation_console.txt",
+      "bytes": 556,
+      "sha256": "a315143e51ab9724f93f32d1aec63020c2da8b9e4226227e90be5b1db0fabe7d",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "robotics/courtesy_greeter/simulation_trace.jsonl",
+      "bytes": 70272,
+      "sha256": "39e411624a4fb328534a85f76365c4ec839561971a3a28650180b2e361003e2e",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "robotics/courtesy_greeter/test_greeter.py",
+      "bytes": 8561,
+      "sha256": "7de00ce08996bf832deec72b82419b2b30eb4718e18df296292919415245b38e",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "robotics/courtesy_greeter/vision.py",
+      "bytes": 3099,
+      "sha256": "807e89c6f45e66bdd865aaf65ff0f78781c8f92e762caf552567614e5035fcd2",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "supplementary/FraudGuard/FraudGuard_Final.ipynb",
+      "bytes": 186164,
+      "sha256": "8161449f728b91e981e4e8cb0f692af3c7c6cb8558126551a6f4cea46233cb88",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "supplementary/FraudGuard/README.md",
+      "bytes": 2753,
+      "sha256": "aaeb722156e1c243f946d376172ff6c8131131fab731daaaceff308aa43656a9",
+      "origin": "portfolio documentation or validation"
+    },
+    {
+      "path": "supplementary/FraudGuard/evidence/amount_distribution.png",
+      "bytes": 33208,
+      "sha256": "30e1278a19f957dca27c36ca93466b8c8658e989b985b44a3383399a52937e00",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "supplementary/FraudGuard/evidence/feature_importance.png",
+      "bytes": 27401,
+      "sha256": "c12bba62f51961b7f70f97308a8657d6cb51d8442b1770b9379ffa95977fd996",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "supplementary/FraudGuard/evidence/processed_sample.csv",
+      "bytes": 7837,
+      "sha256": "99baec226f071a1ef21647a7236da4914fb6595c4c8fd7be95976ffb71138a39",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "supplementary/FraudGuard/evidence/run_results.json",
+      "bytes": 20713,
+      "sha256": "41844e2ce35092aab452ba50f82daa80b4e7b8b839e9b061fedf82975fd9c5bd",
+      "origin": "imported coursework"
+    },
+    {
+      "path": "supplementary/FraudGuard/execution_provenance.json",
+      "bytes": 1439,
+      "sha256": "b6848bc4c576a3a13053b69af9db23fc8a238a10bbb870f7c27e8b86008f98c9",
+      "origin": "portfolio documentation or validation"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 5396,
+      "sha256": "451a2b629d7e7c9f0cd279401caa6b88c8de8e679f7f51463f0bc0777a872fd5",
+      "origin": "portfolio documentation or validation"
+    },
+    {
+      "path": "verify_collection.py",
+      "bytes": 815,
+      "sha256": "4fc25501793909c03782c6a7f5b47634430cd2b99298b7b66befc6fb58363a84",
+      "origin": "portfolio documentation or validation"
+    }
+  ],
+  "date": "2026-12-06",
+  "repository_url": "https://github.com/HonestAbeLabs/applied-ai-coursework-2026",
+  "repository_status": "Repository created by main chat; upload and anonymous-access verification pending"
+}

@@ -1,0 +1,179 @@
+{
+  "notebooks": [
+    {
+      "path": "computer_vision/L03-SVM-Image-Classification/L03B_Ibrahim_Hasan_ITAI_1378.ipynb",
+      "code_cells": 10,
+      "executed_cells": 10,
+      "saved_error_outputs": 0,
+      "embedded_pngs": 7,
+      "fresh_training_during_assembly": false
+    },
+    {
+      "path": "computer_vision/L04-MLP-Chihuahua-Muffin/Lab_04_Hasan_Ibrahim_ITAI1378.ipynb",
+      "code_cells": 20,
+      "executed_cells": 20,
+      "saved_error_outputs": 0,
+      "embedded_pngs": 4,
+      "fresh_training_during_assembly": false
+    },
+    {
+      "path": "computer_vision/L05-CNN-Chihuahua-Muffin/Lab05_CNN_Chihuahua_Muffin.ipynb",
+      "code_cells": 11,
+      "executed_cells": 11,
+      "saved_error_outputs": 0,
+      "embedded_pngs": 3,
+      "fresh_training_during_assembly": false
+    },
+    {
+      "path": "computer_vision/L06-Detection-and-Segmentation/Lab_06_Hasan_Ibrahim_ITAI1378.ipynb",
+      "code_cells": 15,
+      "executed_cells": 15,
+      "saved_error_outputs": 0,
+      "embedded_pngs": 10,
+      "fresh_training_during_assembly": false
+    },
+    {
+      "path": "computer_vision/L08-VLM-Reliability-Audit/L08_hasan_ibrahim_ITAI1378.ipynb",
+      "code_cells": 11,
+      "executed_cells": 11,
+      "saved_error_outputs": 0,
+      "embedded_pngs": 5,
+      "fresh_training_during_assembly": false
+    },
+    {
+      "path": "computer_vision/L09-Visual-Monitoring-Agent/Lab_09_Hasan_Ibrahim_ITAI1378.ipynb",
+      "code_cells": 12,
+      "executed_cells": 12,
+      "saved_error_outputs": 0,
+      "embedded_pngs": 7,
+      "fresh_training_during_assembly": false
+    },
+    {
+      "path": "computer_vision/L10-Video-Tracking/Lab_10_Hasan_Ibrahim_ITAI1378.ipynb",
+      "code_cells": 13,
+      "executed_cells": 13,
+      "saved_error_outputs": 0,
+      "embedded_pngs": 8,
+      "fresh_training_during_assembly": false
+    },
+    {
+      "path": "computer_vision/L11-Optimization-and-API/Lab_11_Hasan_Ibrahim_ITAI1378.ipynb",
+      "code_cells": 14,
+      "executed_cells": 14,
+      "saved_error_outputs": 0,
+      "embedded_pngs": 2,
+      "fresh_training_during_assembly": false
+    },
+    {
+      "path": "deep_learning/module_09_diffusion/MD_Notebook_Ibrahim_Hasan_ITAI.ipynb",
+      "code_cells": 26,
+      "executed_cells": 26,
+      "saved_error_outputs": 0,
+      "embedded_pngs": 8,
+      "fresh_training_during_assembly": false
+    },
+    {
+      "path": "deep_learning/module_13_agents/FN_Notebook_IbrahimHasan_Individual_ITAI2376.ipynb",
+      "code_cells": 9,
+      "executed_cells": 9,
+      "saved_error_outputs": 0,
+      "embedded_pngs": 0,
+      "fresh_training_during_assembly": false
+    },
+    {
+      "path": "supplementary/FraudGuard/FraudGuard_Final.ipynb",
+      "code_cells": 11,
+      "executed_cells": 11,
+      "saved_error_outputs": 0,
+      "embedded_pngs": 2,
+      "fresh_training_during_assembly": false
+    }
+  ],
+  "json_errors": [],
+  "image_errors": [],
+  "code_errors": [],
+  "broken_local_links": [],
+  "sensitive_findings": [],
+  "course_reference_links": [
+    {
+      "path": "deep_learning/module_05_nlp/A05_Individual_IbrahimHasan_ITAI2376.pdf",
+      "kind": "private_course_url",
+      "count": 1
+    },
+    {
+      "path": "supplementary/FraudGuard/FraudGuard_Final.ipynb",
+      "kind": "private_course_url",
+      "count": 1
+    }
+  ],
+  "synthetic_test_addresses": [
+    {
+      "path": "capstone/facultyplan/scripts/verify-assistant-route.mjs",
+      "kind": "personal_email",
+      "count": 3
+    }
+  ],
+  "forbidden_files": [],
+  "pdfs": [
+    {
+      "path": "computer_vision/L04-MLP-Chihuahua-Muffin/L04_IbrahimHasan_ITAI_1378.pdf",
+      "pages": 2
+    },
+    {
+      "path": "computer_vision/L05-CNN-Chihuahua-Muffin/L05_Ibrahim_Hasan_ITAI_1378.pdf",
+      "pages": 2
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/deliverables/FP_Hasan_Ibrahim_ITAI1378.pdf",
+      "pages": 12
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/deliverables/MD_Hasan_Ibrahim_ITAI1378.pdf",
+      "pages": 8
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/docs/presentation.pdf",
+      "pages": 12
+    },
+    {
+      "path": "computer_vision/final_waste_classifier/docs/proposal.pdf",
+      "pages": 8
+    },
+    {
+      "path": "deep_learning/module_02_frameworks/A02b_Individual_IbrahimHasan_ITA2376.pdf",
+      "pages": 2
+    },
+    {
+      "path": "deep_learning/module_03_network_zoo/A03_Individual_IbrahimHasan_ITAI2376.pdf",
+      "pages": 12
+    },
+    {
+      "path": "deep_learning/module_05_nlp/A05_Individual_IbrahimHasan_ITAI2376.pdf",
+      "pages": 5
+    },
+    {
+      "path": "deep_learning/module_09_diffusion/MD_Report_Ibrahim_Hasan_ITAI.pdf",
+      "pages": 6
+    },
+    {
+      "path": "deep_learning/module_13_agents/FN_Proposal_IbrahimHasan_Individual_ITAI2376.pdf",
+      "pages": 5
+    },
+    {
+      "path": "deep_learning/module_13_agents/FN_Report_IbrahimHasan_Individual_ITAI2376.pdf",
+      "pages": 8
+    },
+    {
+      "path": "robotics/courtesy_greeter/FINAL_project_summary.pdf",
+      "pages": 2
+    },
+    {
+      "path": "robotics/courtesy_greeter/HARDWARE_RUN_CHECKLIST.pdf",
+      "pages": 1
+    }
+  ],
+  "file_count": 357,
+  "bytes": 84116556,
+  "date": "2026-12-06",
+  "scope": "Saved-artifact inspection, notebook syntax, image decode, paths and basic secret patterns. Not fresh training or exhaustive security audit."
+}

@@ -1,0 +1,2375 @@
+[
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "30efe7dae3e70117e81ff98569199ba599a9c3bf126b37cefeb72d5e2c8292e2",
+    "path": "computer_vision/README.md",
+    "sha256": "887465bc54bcfef279231df7bff1f7ade7287e2f2e146134ae2202bb05ecb918",
+    "transformation": "Public-copy metadata/path cleanup, portable documentation and/or provenance note. Numeric/image outputs and source code retained unless separately documented."
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "a5034b27fe7632a5e39a46c1cd2add9d408eb08e49a0f872e7b68fe0b356da4b",
+    "path": "computer_vision/L10-Video-Tracking/changed_bytetrack.yaml",
+    "sha256": "a5034b27fe7632a5e39a46c1cd2add9d408eb08e49a0f872e7b68fe0b356da4b",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "e7edaaaeb0cd6da6a3dd97c54f3e8443ef027be685253fab64bf6eed2419ee7e",
+    "path": "computer_vision/L10-Video-Tracking/VIDEO_LICENSE.txt",
+    "sha256": "e7edaaaeb0cd6da6a3dd97c54f3e8443ef027be685253fab64bf6eed2419ee7e",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "591e4c5508e36363f89ad8f058d1f700527b7f1c078b49e9f1efa27cd45351f5",
+    "path": "computer_vision/L10-Video-Tracking/README.md",
+    "sha256": "591e4c5508e36363f89ad8f058d1f700527b7f1c078b49e9f1efa27cd45351f5",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "750ac5895f53bea814a5dc3a215ba3d754f026e8bb78890bdcf8563b1193477d",
+    "path": "computer_vision/L10-Video-Tracking/baseline_bytetrack.yaml",
+    "sha256": "750ac5895f53bea814a5dc3a215ba3d754f026e8bb78890bdcf8563b1193477d",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "ab10cb20a321117c8927a35dba45bd987b8f9db355a0153a71c99c7b1bdde76b",
+    "path": "computer_vision/L10-Video-Tracking/Lab_10_Hasan_Ibrahim_ITAI1378.ipynb",
+    "sha256": "b48a14b88ada3c785cc0015c98352def0e27347488a2e5fe7d109ff1b74f4c27",
+    "transformation": "Public-copy metadata/path cleanup, portable documentation and/or provenance note. Numeric/image outputs and source code retained unless separately documented."
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "4b8c580b6ce17fcd034fda049f9f7cc9553e694c69d1b312d8c6557321221795",
+    "path": "computer_vision/L10-Video-Tracking/lab10_config_record.json",
+    "sha256": "4b8c580b6ce17fcd034fda049f9f7cc9553e694c69d1b312d8c6557321221795",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "d1a2dca554e499aff401580565827fb82b7f3ff99e2dd708ac86a4484560e9ff",
+    "path": "computer_vision/L03-SVM-Image-Classification/README.md",
+    "sha256": "d1a2dca554e499aff401580565827fb82b7f3ff99e2dd708ac86a4484560e9ff",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "35124fbdea0c8393a76140235446d32d86273ff404b0ba71d22157c86ea4f647",
+    "path": "computer_vision/L03-SVM-Image-Classification/L03B_Ibrahim_Hasan_ITAI_1378.ipynb",
+    "sha256": "0acb8e9d4529c05296a5b6e2d0068d5314ce4d4eabc812dfa2fc944d6c2e3c17",
+    "transformation": "Public-copy metadata/path cleanup, portable documentation and/or provenance note. Numeric/image outputs and source code retained unless separately documented."
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "0e104fcf4c6dfb26bb45a5430bd3e3f28849f520b7e1ea938880699493ad297f",
+    "path": "computer_vision/L05-CNN-Chihuahua-Muffin/Lab05_CNN_Chihuahua_Muffin.ipynb",
+    "sha256": "c0646393094178de42022a828aee5e4130c14f7d8fcf3ef6994435bb24bf5000",
+    "transformation": "Public-copy metadata/path cleanup, portable documentation and/or provenance note. Numeric/image outputs and source code retained unless separately documented."
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "842f56e98188398b39f3780241ef87d1bf720bbf1ca96f4148799b131b03a52b",
+    "path": "computer_vision/L05-CNN-Chihuahua-Muffin/L05_Ibrahim_Hasan_ITAI_1378.pdf",
+    "sha256": "842f56e98188398b39f3780241ef87d1bf720bbf1ca96f4148799b131b03a52b",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "8ac22678ef310953c8cdf37c644bf6a77667c3aa1b6ce137008b63c535e54b46",
+    "path": "computer_vision/L05-CNN-Chihuahua-Muffin/README.md",
+    "sha256": "8ac22678ef310953c8cdf37c644bf6a77667c3aa1b6ce137008b63c535e54b46",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "40b1fb1835a9982e93a4a4d162f8523a315dfeabf211c54e57054cf012e35980",
+    "path": "computer_vision/L06-Detection-and-Segmentation/README.md",
+    "sha256": "40b1fb1835a9982e93a4a4d162f8523a315dfeabf211c54e57054cf012e35980",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "0ba0400f0adf96d1a325bf314f638a47809912bf4109394629df7dbd4db0a92f",
+    "path": "computer_vision/L06-Detection-and-Segmentation/Lab_06_Hasan_Ibrahim_ITAI1378.ipynb",
+    "sha256": "50bc23e3c9246827eabe198d9a296747fdaf7f975f0c175bf2569a0e3ab17f4c",
+    "transformation": "Public-copy metadata/path cleanup, portable documentation and/or provenance note. Numeric/image outputs and source code retained unless separately documented."
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "270f8cea112d9fb0c6ad4ef5f3ffeb10cb35759fc2604115ecb172828108ed49",
+    "path": "computer_vision/L11-Optimization-and-API/requirements.txt",
+    "sha256": "270f8cea112d9fb0c6ad4ef5f3ffeb10cb35759fc2604115ecb172828108ed49",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "d57fa0fd1c4d65a0852819f4570ab00289b3dde85923ff1cb4ac31748c9a9110",
+    "path": "computer_vision/L11-Optimization-and-API/Lab_11_Hasan_Ibrahim_ITAI1378.ipynb",
+    "sha256": "39b70011224d765e0d21cc56fde1ba14652ffad269a59a59f540b7e65ff5a8d6",
+    "transformation": "Public-copy metadata/path cleanup, portable documentation and/or provenance note. Numeric/image outputs and source code retained unless separately documented."
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "b21cfb4248a75694bc486ec16b4b93f25636b13c28695cea4c1a4cde16476cdb",
+    "path": "computer_vision/L11-Optimization-and-API/detection_api.py",
+    "sha256": "b21cfb4248a75694bc486ec16b4b93f25636b13c28695cea4c1a4cde16476cdb",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "af695ec0a4454ff39e54de2ccc8d46ea8a4dc640d55051affb697391ff27f775",
+    "path": "computer_vision/L11-Optimization-and-API/README.md",
+    "sha256": "af695ec0a4454ff39e54de2ccc8d46ea8a4dc640d55051affb697391ff27f775",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "ed9ee7e67dfa7c79e09f20a97121dc2cb1235021d04f0422d77f04173d2fae7e",
+    "path": "computer_vision/L11-Optimization-and-API/active_config.json",
+    "sha256": "ed9ee7e67dfa7c79e09f20a97121dc2cb1235021d04f0422d77f04173d2fae7e",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "8cacbb574895de586a5c64bf9b762b21763b144e2cbbbe095b866baa46f82586",
+    "path": "computer_vision/L08-VLM-Reliability-Audit/L08_hasan_ibrahim_ITAI1378.ipynb",
+    "sha256": "0c3c7634e5f8b42fe04ff26b01b250596858d735616e318e787aebf129239161",
+    "transformation": "Public-copy metadata/path cleanup, portable documentation and/or provenance note. Numeric/image outputs and source code retained unless separately documented."
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "53b9151c09a1e967defc61d725cb31d9300c7c02a27bafa86b10e14b3058529e",
+    "path": "computer_vision/L08-VLM-Reliability-Audit/README.md",
+    "sha256": "53b9151c09a1e967defc61d725cb31d9300c7c02a27bafa86b10e14b3058529e",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "fb426765e3bb4f1cd51ad8eeb6a8a60cd1a99f3bdf6de4a5b10de94d5adec496",
+    "path": "computer_vision/L09-Visual-Monitoring-Agent/Lab_09_Hasan_Ibrahim_ITAI1378.ipynb",
+    "sha256": "246e28715f19e2dd47bbc1da71a40463ac2fa72d623b09c0bb1f89f8f8e1efce",
+    "transformation": "Public-copy metadata/path cleanup, portable documentation and/or provenance note. Numeric/image outputs and source code retained unless separately documented."
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "e7edaaaeb0cd6da6a3dd97c54f3e8443ef027be685253fab64bf6eed2419ee7e",
+    "path": "computer_vision/L09-Visual-Monitoring-Agent/VIDEO_LICENSE.txt",
+    "sha256": "e7edaaaeb0cd6da6a3dd97c54f3e8443ef027be685253fab64bf6eed2419ee7e",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "94c8741f54e9cb82eebf2ca4594e4dd267cff1ef951432bdc4d3cf874526e763",
+    "path": "computer_vision/L09-Visual-Monitoring-Agent/README.md",
+    "sha256": "94c8741f54e9cb82eebf2ca4594e4dd267cff1ef951432bdc4d3cf874526e763",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "96d0d3aea3796916ef5ab0a3beab0dfe579b7fb8e56946fe91e5f435f4339052",
+    "path": "computer_vision/L04-MLP-Chihuahua-Muffin/Lab_04_Hasan_Ibrahim_ITAI1378.ipynb",
+    "sha256": "5089fe5d942eeba0dab06558d337b522d2b469f78f0105cf921c72fc49564b00",
+    "transformation": "Public-copy metadata/path cleanup, portable documentation and/or provenance note. Numeric/image outputs and source code retained unless separately documented."
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "1a271aea47161ea48595f81a9da17fab3d5311b41c8751732c0629d7cfc034ea",
+    "path": "computer_vision/L04-MLP-Chihuahua-Muffin/README.md",
+    "sha256": "1a271aea47161ea48595f81a9da17fab3d5311b41c8751732c0629d7cfc034ea",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "e43c826ea9d369551137c5dacfd0c05c9097db191c8cd42fe2a4d65f2fa9f5f2",
+    "path": "computer_vision/L04-MLP-Chihuahua-Muffin/L04_IbrahimHasan_ITAI_1378.pdf",
+    "sha256": "e43c826ea9d369551137c5dacfd0c05c9097db191c8cd42fe2a4d65f2fa9f5f2",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "c9b7001172a2c604d87d08a90f932d3576ecfb0a7f1731399bbe6336dacd431f",
+    "path": "computer_vision/L10-Video-Tracking/results/metrics.json",
+    "sha256": "c9b7001172a2c604d87d08a90f932d3576ecfb0a7f1731399bbe6336dacd431f",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "82790596fa13c649ee5fb7b35263a939f502a138915753ef100bc48e83263aad",
+    "path": "computer_vision/L10-Video-Tracking/results/DATA_ORIGIN.txt",
+    "sha256": "82790596fa13c649ee5fb7b35263a939f502a138915753ef100bc48e83263aad",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "28b21ed848315e97f1806fc93db5c55db00ecd63eca9f2310f73db416784a295",
+    "path": "computer_vision/L10-Video-Tracking/results/baseline_summary_from_display.csv",
+    "sha256": "28b21ed848315e97f1806fc93db5c55db00ecd63eca9f2310f73db416784a295",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "47719ab367bf12ea1742cf074bf36354cc2d589c779fea87d1edfbd0765b9c03",
+    "path": "computer_vision/L10-Video-Tracking/results/cell_19_output_01.png",
+    "sha256": "47719ab367bf12ea1742cf074bf36354cc2d589c779fea87d1edfbd0765b9c03",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "82fe53b1ec7a3d310c80996cd0c9cac39bbf00dcecf8cee99a2914c676d4c500",
+    "path": "computer_vision/L10-Video-Tracking/results/cell_19_output_03.png",
+    "sha256": "82fe53b1ec7a3d310c80996cd0c9cac39bbf00dcecf8cee99a2914c676d4c500",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "2fe5f396154366575755fcbcc752c2a753c8aeb919dd727d66e2952b7b83e0bb",
+    "path": "computer_vision/L10-Video-Tracking/results/cell_19_output_02.png",
+    "sha256": "2fe5f396154366575755fcbcc752c2a753c8aeb919dd727d66e2952b7b83e0bb",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "56ffd759c44da83e963b4c0cbb4c8bbb652b614541a7c15c3a3e26266ca4d913",
+    "path": "computer_vision/L10-Video-Tracking/results/cell_17_output_01.png",
+    "sha256": "56ffd759c44da83e963b4c0cbb4c8bbb652b614541a7c15c3a3e26266ca4d913",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "5c41716fd66f2ab2cc9739c042676f52993421842fe7ac1cedbf7fcba121a1a9",
+    "path": "computer_vision/L10-Video-Tracking/results/changed_dwell_from_display_rounded.csv",
+    "sha256": "5c41716fd66f2ab2cc9739c042676f52993421842fe7ac1cedbf7fcba121a1a9",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "34673d154ef97e1dfd456f6ccebc98517b6b94ad1d3fbf5c6cc29c593ca1b8d5",
+    "path": "computer_vision/L10-Video-Tracking/results/cell_10_output_00.png",
+    "sha256": "34673d154ef97e1dfd456f6ccebc98517b6b94ad1d3fbf5c6cc29c593ca1b8d5",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "f6a3d45f6360a1189649c145bd8a587c14de2ebf4fd81969325424be0aae0e43",
+    "path": "computer_vision/L10-Video-Tracking/results/saved_outputs.txt",
+    "sha256": "f6a3d45f6360a1189649c145bd8a587c14de2ebf4fd81969325424be0aae0e43",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "b3295a0f6272af98dee7cbb2a6b3c6de5452cebba1d839834999c27ff1e5ebd2",
+    "path": "computer_vision/L10-Video-Tracking/results/cell_15_output_00.png",
+    "sha256": "b3295a0f6272af98dee7cbb2a6b3c6de5452cebba1d839834999c27ff1e5ebd2",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "a2ca6a68009528303430c789d1133bd6aa6ae263766a433d4f55b5dfa490ccfa",
+    "path": "computer_vision/L10-Video-Tracking/results/cell_06_output_01.png",
+    "sha256": "a2ca6a68009528303430c789d1133bd6aa6ae263766a433d4f55b5dfa490ccfa",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "39406b58cd9d584083fedb2c0603a670292031ec26f7e6843058c5923d092b03",
+    "path": "computer_vision/L10-Video-Tracking/results/baseline_dwell_from_display_rounded.csv",
+    "sha256": "39406b58cd9d584083fedb2c0603a670292031ec26f7e6843058c5923d092b03",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "875be04b86148e9275270986fba0b1d1d269096dee7b923ff6203cad98164d37",
+    "path": "computer_vision/L10-Video-Tracking/results/image_manifest.json",
+    "sha256": "875be04b86148e9275270986fba0b1d1d269096dee7b923ff6203cad98164d37",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "abfc2d8c52c36006bea91b04dac964b2e808105d0ddf65ea9841d774e87eeed1",
+    "path": "computer_vision/L10-Video-Tracking/results/environment-recorded.txt",
+    "sha256": "abfc2d8c52c36006bea91b04dac964b2e808105d0ddf65ea9841d774e87eeed1",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "b85754caa7efb6b91f091f6c4b00f408a13d73ced28f5a99118033d483a0ed75",
+    "path": "computer_vision/L10-Video-Tracking/results/cloud_evidence.json",
+    "sha256": "b85754caa7efb6b91f091f6c4b00f408a13d73ced28f5a99118033d483a0ed75",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "49c543e3da2984e04d214c3a364c7a76bb2696314976ef25431ced2b2deaf080",
+    "path": "computer_vision/L10-Video-Tracking/results/cell_22_output_00.png",
+    "sha256": "49c543e3da2984e04d214c3a364c7a76bb2696314976ef25431ced2b2deaf080",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "cd1563e5096e073df5a97f349fa7188a01e57932eca0c77970b0e69f17f87e20",
+    "path": "computer_vision/L03-SVM-Image-Classification/results/confusion_matrix.png",
+    "sha256": "cd1563e5096e073df5a97f349fa7188a01e57932eca0c77970b0e69f17f87e20",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "dae2eb7916ae8bfcb032fc8d9d16205d86d5bde15e16dbe9a3d994740470d40d",
+    "path": "computer_vision/L03-SVM-Image-Classification/results/metrics.json",
+    "sha256": "dae2eb7916ae8bfcb032fc8d9d16205d86d5bde15e16dbe9a3d994740470d40d",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "340cd2c4dbaf38324cefd762cfa8a05375df7a167a63f9ba61baddf2989751e4",
+    "path": "computer_vision/L03-SVM-Image-Classification/results/sample_images.png",
+    "sha256": "340cd2c4dbaf38324cefd762cfa8a05375df7a167a63f9ba61baddf2989751e4",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "eefddfcd7d54ff667d1716ddc692ac1cf0ac8d1581c00fc84ffceb1aac46e20e",
+    "path": "computer_vision/L03-SVM-Image-Classification/results/original_images.png",
+    "sha256": "eefddfcd7d54ff667d1716ddc692ac1cf0ac8d1581c00fc84ffceb1aac46e20e",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "a49f822b92dce1d21c01cc7b0ceb7eb3c599ea2d2262a663546ed43a854da1f2",
+    "path": "computer_vision/L03-SVM-Image-Classification/results/validation_comparison.png",
+    "sha256": "a49f822b92dce1d21c01cc7b0ceb7eb3c599ea2d2262a663546ed43a854da1f2",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "f971cb97ee841145ed64b4b6923fe2296f27345299d0d925f1f816889d335b88",
+    "path": "computer_vision/L03-SVM-Image-Classification/results/normalized_images.png",
+    "sha256": "f971cb97ee841145ed64b4b6923fe2296f27345299d0d925f1f816889d335b88",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "e63a32528cc5fe3d32905244ed2422a3d6da698d82f7d7460cb7cf1d419ae32b",
+    "path": "computer_vision/L03-SVM-Image-Classification/results/sample_predictions.png",
+    "sha256": "e63a32528cc5fe3d32905244ed2422a3d6da698d82f7d7460cb7cf1d419ae32b",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "cdfb8362db3dd74f27ddf5244bed78de7c4c1942cb8c8b35c111aca1bf35be36",
+    "path": "computer_vision/L03-SVM-Image-Classification/results/grayscale_images.png",
+    "sha256": "cdfb8362db3dd74f27ddf5244bed78de7c4c1942cb8c8b35c111aca1bf35be36",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "19df2b0764e58168b4556234eebcae2260b35336ef185d7eda7b770e9e6c6b4e",
+    "path": "computer_vision/L03-SVM-Image-Classification/results/saved_outputs.txt",
+    "sha256": "19df2b0764e58168b4556234eebcae2260b35336ef185d7eda7b770e9e6c6b4e",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "92a5dd1767a47789b9047384ab237c722f809c1b8f355816f0e210ba7c86c9c5",
+    "path": "computer_vision/L03-SVM-Image-Classification/results/image_manifest.json",
+    "sha256": "92a5dd1767a47789b9047384ab237c722f809c1b8f355816f0e210ba7c86c9c5",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "63ed0d6f17659df54424d13d8dbffbedb19b5a51d038b780361496ea706ad9a9",
+    "path": "computer_vision/L03-SVM-Image-Classification/results/validation_metrics.csv",
+    "sha256": "63ed0d6f17659df54424d13d8dbffbedb19b5a51d038b780361496ea706ad9a9",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "3a7a47ba8cfcb127a87967828e9c005f830692f358109d143f5394ec4449fac2",
+    "path": "computer_vision/L05-CNN-Chihuahua-Muffin/evidence/dataset_manifest.json",
+    "sha256": "3a7a47ba8cfcb127a87967828e9c005f830692f358109d143f5394ec4449fac2",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "587ba6b59a62af4c673613aa109242588aebaf7a8fbcdbf15ad03a52d67bad29",
+    "path": "computer_vision/L05-CNN-Chihuahua-Muffin/results/summary.csv",
+    "sha256": "587ba6b59a62af4c673613aa109242588aebaf7a8fbcdbf15ad03a52d67bad29",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "4e125d021b1b17229d68fef712bc8e441d134cc02152f1df4fafc1ffb58d1886",
+    "path": "computer_vision/L05-CNN-Chihuahua-Muffin/results/learning_curves.png",
+    "sha256": "4e125d021b1b17229d68fef712bc8e441d134cc02152f1df4fafc1ffb58d1886",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "f151ec496e63e39ad71c8f8c9c01651bf8e05b50843d205d0269387ae9863190",
+    "path": "computer_vision/L05-CNN-Chihuahua-Muffin/results/prediction_grid.png",
+    "sha256": "f151ec496e63e39ad71c8f8c9c01651bf8e05b50843d205d0269387ae9863190",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "f5b3d32eb61f06155a8553093869607347c6bb63cf63fb7c7e698b632e0ab9aa",
+    "path": "computer_vision/L05-CNN-Chihuahua-Muffin/results/experiments.json",
+    "sha256": "f5b3d32eb61f06155a8553093869607347c6bb63cf63fb7c7e698b632e0ab9aa",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "082f38ae916e3cc903417af67a2043a90c5b87a34ff90c98bcb41f2fe1fe9915",
+    "path": "computer_vision/L05-CNN-Chihuahua-Muffin/results/saved_outputs.txt",
+    "sha256": "082f38ae916e3cc903417af67a2043a90c5b87a34ff90c98bcb41f2fe1fe9915",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "85dc4dfb69ecf8a06e7b65e8e026b8af4367cc682796f4310fd64ca9f23b00a1",
+    "path": "computer_vision/L05-CNN-Chihuahua-Muffin/results/image_manifest.json",
+    "sha256": "85dc4dfb69ecf8a06e7b65e8e026b8af4367cc682796f4310fd64ca9f23b00a1",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "55150e14a6c0e388b82072e5f52b76c93458e8372fc9429707310d28f152311b",
+    "path": "computer_vision/L05-CNN-Chihuahua-Muffin/results/baseline_errors.png",
+    "sha256": "55150e14a6c0e388b82072e5f52b76c93458e8372fc9429707310d28f152311b",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "45c985f09bf57d07c237916258707a167e96c5a8f1497bad36e7ede0a744a8ca",
+    "path": "computer_vision/L05-CNN-Chihuahua-Muffin/results/environment-recorded.txt",
+    "sha256": "45c985f09bf57d07c237916258707a167e96c5a8f1497bad36e7ede0a744a8ca",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "8b0169032615a660a121f7d7eab9e75aeb34cab2b7e9deb77c17bc8e9e0cf271",
+    "path": "computer_vision/L05-CNN-Chihuahua-Muffin/results/predictions.json",
+    "sha256": "8b0169032615a660a121f7d7eab9e75aeb34cab2b7e9deb77c17bc8e9e0cf271",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "dde7db0a873ebc62c2c73af7731bc0c253fd041486927222391c0382fd45652e",
+    "path": "computer_vision/L06-Detection-and-Segmentation/results/sample_segmentation.png",
+    "sha256": "dde7db0a873ebc62c2c73af7731bc0c253fd041486927222391c0382fd45652e",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "75927526a394a8002c5bd457e7b941b610fdfd1a7b1a690b73e574b888cdd02a",
+    "path": "computer_vision/L06-Detection-and-Segmentation/results/threshold_comparison.png",
+    "sha256": "75927526a394a8002c5bd457e7b941b610fdfd1a7b1a690b73e574b888cdd02a",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "4cc454da0c0263f8d0fa636b66a907c02a6b2df0103cb7817187c5a4c117a1b4",
+    "path": "computer_vision/L06-Detection-and-Segmentation/results/sam_masks.png",
+    "sha256": "4cc454da0c0263f8d0fa636b66a907c02a6b2df0103cb7817187c5a4c117a1b4",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "f2726be098cc4e9834f07b3021e189a89ad0a675ebe3854e9cfd9f54f1ce2d2a",
+    "path": "computer_vision/L06-Detection-and-Segmentation/results/iou_visualization.png",
+    "sha256": "f2726be098cc4e9834f07b3021e189a89ad0a675ebe3854e9cfd9f54f1ce2d2a",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "e8d9b40d1e452bf3e0cc1a60d35f9eb870968755e725bead10d67dbbf24e8d93",
+    "path": "computer_vision/L06-Detection-and-Segmentation/results/saved_outputs.txt",
+    "sha256": "10c9f3573e63dfba60bc551c5ced9401996a0e2c48667c28b54ef1b0c9505665",
+    "transformation": "Public-copy metadata/path cleanup, portable documentation and/or provenance note. Numeric/image outputs and source code retained unless separately documented."
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "fa0e93cf7d7dc1177f60dde0657711302bc765b20ed8e0d5deb88e2451168b8b",
+    "path": "computer_vision/L06-Detection-and-Segmentation/results/image_manifest.json",
+    "sha256": "fa0e93cf7d7dc1177f60dde0657711302bc765b20ed8e0d5deb88e2451168b8b",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "15c12ec41a18a22f8a2694309368b17a29dc17f92eb9cf3944e49255ad31b39d",
+    "path": "computer_vision/L06-Detection-and-Segmentation/results/sample_detection.png",
+    "sha256": "15c12ec41a18a22f8a2694309368b17a29dc17f92eb9cf3944e49255ad31b39d",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "caa80ff250131923d9bf3c24f37fb38319a23308dfff41f53bf7e2cc6acbf037",
+    "path": "computer_vision/L06-Detection-and-Segmentation/results/environment-recorded.txt",
+    "sha256": "caa80ff250131923d9bf3c24f37fb38319a23308dfff41f53bf7e2cc6acbf037",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "5acba9ae0215cf8e08906119892cc55f577074530a818933ed4427435c5946c2",
+    "path": "computer_vision/L06-Detection-and-Segmentation/results/single_mask.png",
+    "sha256": "5acba9ae0215cf8e08906119892cc55f577074530a818933ed4427435c5946c2",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "2703533855d0280d8153e187d2eab4a25247c8cadee3ecea76fec170b3c2be6b",
+    "path": "computer_vision/L06-Detection-and-Segmentation/results/custom_detection.png",
+    "sha256": "2703533855d0280d8153e187d2eab4a25247c8cadee3ecea76fec170b3c2be6b",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "05d33e8add078966e5cc7f5ebdfc9b7699b02590a8bc96995c6eea72e7714688",
+    "path": "computer_vision/L06-Detection-and-Segmentation/results/boxes_and_masks.png",
+    "sha256": "05d33e8add078966e5cc7f5ebdfc9b7699b02590a8bc96995c6eea72e7714688",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "ef12e582a4397bcb7da38b779e156599afac0c82a57ca6b72bb5f00c1844e960",
+    "path": "computer_vision/L06-Detection-and-Segmentation/results/sample_image.png",
+    "sha256": "ef12e582a4397bcb7da38b779e156599afac0c82a57ca6b72bb5f00c1844e960",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "c11edc6673650a4c469c1f38291ea4e6d14d0114056b0aa76486a1d7d7b9c50f",
+    "path": "computer_vision/L06-Detection-and-Segmentation/results/custom_segmentation.png",
+    "sha256": "c11edc6673650a4c469c1f38291ea4e6d14d0114056b0aa76486a1d7d7b9c50f",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "8ae44ecc2560e1e628f8487256220de759e9f6acbb827d1875008eee5c3e08bd",
+    "path": "computer_vision/L06-Detection-and-Segmentation/outputs/run_summary.json",
+    "sha256": "8ae44ecc2560e1e628f8487256220de759e9f6acbb827d1875008eee5c3e08bd",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "c3492fbee207c51987a05397119b5b75e617ed91e0da6eb6a1c1d7b800d52f9c",
+    "path": "computer_vision/L06-Detection-and-Segmentation/outputs/sam2_masks.jpg",
+    "sha256": "c3492fbee207c51987a05397119b5b75e617ed91e0da6eb6a1c1d7b800d52f9c",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "0b74670d0ca2e83f2a9e9125093a13fcc363c7304ce3df271ba474eba44c05d0",
+    "path": "computer_vision/L06-Detection-and-Segmentation/outputs/sample_segmentation.jpg",
+    "sha256": "0b74670d0ca2e83f2a9e9125093a13fcc363c7304ce3df271ba474eba44c05d0",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "74c576a9fe031980bd0650e80d9cfef86c307df0503410e2b225f9386dbb602f",
+    "path": "computer_vision/L06-Detection-and-Segmentation/outputs/threshold_comparison.png",
+    "sha256": "74c576a9fe031980bd0650e80d9cfef86c307df0503410e2b225f9386dbb602f",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "862f0a384cc5e8d6c059370cb9868365ec2acd65f6c1dad9270666a4c1590636",
+    "path": "computer_vision/L06-Detection-and-Segmentation/outputs/iou_visualization.png",
+    "sha256": "862f0a384cc5e8d6c059370cb9868365ec2acd65f6c1dad9270666a4c1590636",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "7a7ff27ba1d57fd870356575bd5dfe0b2ae96885cf2641a70da3110594bc587b",
+    "path": "computer_vision/L06-Detection-and-Segmentation/outputs/execution_validation.json",
+    "sha256": "7a7ff27ba1d57fd870356575bd5dfe0b2ae96885cf2641a70da3110594bc587b",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "8c7af6a0c451ce4d57b582007e255ca330cd6609ab429e60e3bb2c95cbc33eaf",
+    "path": "computer_vision/L06-Detection-and-Segmentation/outputs/sample_detection.jpg",
+    "sha256": "8c7af6a0c451ce4d57b582007e255ca330cd6609ab429e60e3bb2c95cbc33eaf",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "9b634c4a644017b7b476dbbef906a00b7927d5c5001c7a50ca1eec68146c073b",
+    "path": "computer_vision/L06-Detection-and-Segmentation/outputs/single_mask.png",
+    "sha256": "9b634c4a644017b7b476dbbef906a00b7927d5c5001c7a50ca1eec68146c073b",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "e6fc412e8cb7512f3b6cdb4a6fcee503cffda24b942f5b394f2bbda363fab886",
+    "path": "computer_vision/L06-Detection-and-Segmentation/outputs/custom_detection.jpg",
+    "sha256": "e6fc412e8cb7512f3b6cdb4a6fcee503cffda24b942f5b394f2bbda363fab886",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "7507030535295c359b99d408fce1fbc6b739fcc0f362704e17f1f2e4de4fe63c",
+    "path": "computer_vision/L06-Detection-and-Segmentation/outputs/custom_segmentation.jpg",
+    "sha256": "7507030535295c359b99d408fce1fbc6b739fcc0f362704e17f1f2e4de4fe63c",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "06a4cf4b0723301d40d4aecd39760110814717c96d032d2fa703d3037af4a46e",
+    "path": "computer_vision/L11-Optimization-and-API/results/benchmark_raw.json",
+    "sha256": "06a4cf4b0723301d40d4aecd39760110814717c96d032d2fa703d3037af4a46e",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "b4340d2d0dfca59a2f5a95aec499bad2c38702fcaa7b09f0aaeba0a48edf9797",
+    "path": "computer_vision/L11-Optimization-and-API/results/detection_comparison.png",
+    "sha256": "b4340d2d0dfca59a2f5a95aec499bad2c38702fcaa7b09f0aaeba0a48edf9797",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "7818aff789f1e1b5455770944bf7327e439e43b20955eb85568f97b117ec4941",
+    "path": "computer_vision/L11-Optimization-and-API/results/saved_outputs.txt",
+    "sha256": "7818aff789f1e1b5455770944bf7327e439e43b20955eb85568f97b117ec4941",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "32adc213f42a6ef0602484838baa6318f71a774db2ddb3d41231fd9d5698bac3",
+    "path": "computer_vision/L11-Optimization-and-API/results/image_manifest.json",
+    "sha256": "32adc213f42a6ef0602484838baa6318f71a774db2ddb3d41231fd9d5698bac3",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "fd90c3e04e171a73de65dbf9da97a0ff9b52875c975f42b7e8d482b71f1361d3",
+    "path": "computer_vision/L11-Optimization-and-API/results/environment-recorded.txt",
+    "sha256": "fd90c3e04e171a73de65dbf9da97a0ff9b52875c975f42b7e8d482b71f1361d3",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "3e35835311ea89226cd847e91f9c588849cfbbc768b23d8bdb65edf2b7998d1e",
+    "path": "computer_vision/L11-Optimization-and-API/results/cloud_evidence.json",
+    "sha256": "3e35835311ea89226cd847e91f9c588849cfbbc768b23d8bdb65edf2b7998d1e",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "78f11b36dee04bb8fd076ae9f65e0f1b1587654e5963d468ec40c0c07c096480",
+    "path": "computer_vision/L11-Optimization-and-API/results/timing_comparison.png",
+    "sha256": "78f11b36dee04bb8fd076ae9f65e0f1b1587654e5963d468ec40c0c07c096480",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "4c88ad2553f8ff04f9a74a7d19f657336945db77db1aff6d3cc8ea34ba957afe",
+    "path": "computer_vision/L11-Optimization-and-API/results/lab_record_derived.csv",
+    "sha256": "4c88ad2553f8ff04f9a74a7d19f657336945db77db1aff6d3cc8ea34ba957afe",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "24c9b851f152111813c35c6257b0f356b153f9c42d1599e780f6d23d57ab2f4d",
+    "path": "computer_vision/L11-Optimization-and-API/results/quality_per_image_derived.csv",
+    "sha256": "24c9b851f152111813c35c6257b0f356b153f9c42d1599e780f6d23d57ab2f4d",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "1bd6fe6abac4d9d40a799e7038de58376ba699daea5e5dccadc5187c4e4c6fb5",
+    "path": "computer_vision/L08-VLM-Reliability-Audit/results/metrics.json",
+    "sha256": "1bd6fe6abac4d9d40a799e7038de58376ba699daea5e5dccadc5187c4e4c6fb5",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "50059b82e2e8076e4d192e2e2ed7a8b12e86b169800e33f6346318fa80ce854a",
+    "path": "computer_vision/L08-VLM-Reliability-Audit/results/audit_chart_c.png",
+    "sha256": "50059b82e2e8076e4d192e2e2ed7a8b12e86b169800e33f6346318fa80ce854a",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "2e657680b73c373d5bd203793b168ffa1772061fcf89e322912fe2b1c2e8fe19",
+    "path": "computer_vision/L08-VLM-Reliability-Audit/results/audit_chart_b.png",
+    "sha256": "2e657680b73c373d5bd203793b168ffa1772061fcf89e322912fe2b1c2e8fe19",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "095003b7709045bb554f4589a30ec451fc9792c0999b837040a7953a875badc1",
+    "path": "computer_vision/L08-VLM-Reliability-Audit/results/audit_chart_a.png",
+    "sha256": "095003b7709045bb554f4589a30ec451fc9792c0999b837040a7953a875badc1",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "d42bb04799939d24b7d0e5ac15c144773f650143f31f055a589a83b24bee355b",
+    "path": "computer_vision/L08-VLM-Reliability-Audit/results/cat_patch_grid.png",
+    "sha256": "d42bb04799939d24b7d0e5ac15c144773f650143f31f055a589a83b24bee355b",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "b3b18cdb5a732e598c8b6ac8c0e443930f4ddc368fde76163d3c9674e69a8e53",
+    "path": "computer_vision/L08-VLM-Reliability-Audit/results/saved_outputs.txt",
+    "sha256": "b3b18cdb5a732e598c8b6ac8c0e443930f4ddc368fde76163d3c9674e69a8e53",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "549014a563f8cb2fe9f7ebf70cadb7efda6fb8da1c1cc06a9d5aba95ccd848d7",
+    "path": "computer_vision/L08-VLM-Reliability-Audit/results/image_manifest.json",
+    "sha256": "549014a563f8cb2fe9f7ebf70cadb7efda6fb8da1c1cc06a9d5aba95ccd848d7",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "24034f4853649113b9e15394fbffb888c4780a016cbe2fd663036062d2b35c36",
+    "path": "computer_vision/L08-VLM-Reliability-Audit/results/sales_chart.png",
+    "sha256": "24034f4853649113b9e15394fbffb888c4780a016cbe2fd663036062d2b35c36",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "154cd0d5242be39e3155adf315eb15339511d0b7f2221f04e2067f245f16f384",
+    "path": "computer_vision/L09-Visual-Monitoring-Agent/results/summary.json",
+    "sha256": "154cd0d5242be39e3155adf315eb15339511d0b7f2221f04e2067f245f16f384",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "1319ada991c307b042200df2ea94ff1540cdaa786ab01f8777906ed787b4ecc8",
+    "path": "computer_vision/L09-Visual-Monitoring-Agent/results/cell_20_output_04.png",
+    "sha256": "1319ada991c307b042200df2ea94ff1540cdaa786ab01f8777906ed787b4ecc8",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "d6b5a1c23071c17776ad2a5e13d8f60b6d476669cc0346852166b5c647e0488a",
+    "path": "computer_vision/L09-Visual-Monitoring-Agent/results/cell_20_output_00.png",
+    "sha256": "d6b5a1c23071c17776ad2a5e13d8f60b6d476669cc0346852166b5c647e0488a",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "c81f24e585cc40c6cda0e4cb00ffc5d2b8b7bd0ee974c65c05cc345d1fe6436c",
+    "path": "computer_vision/L09-Visual-Monitoring-Agent/results/source_manifest.json",
+    "sha256": "c81f24e585cc40c6cda0e4cb00ffc5d2b8b7bd0ee974c65c05cc345d1fe6436c",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "d83b5c44398e4de0d455027c56c8c51aa55ee5af2ffc1f2543689331a9f04c35",
+    "path": "computer_vision/L09-Visual-Monitoring-Agent/results/memory_log.json",
+    "sha256": "d83b5c44398e4de0d455027c56c8c51aa55ee5af2ffc1f2543689331a9f04c35",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "adb6ac4afd4c1f74ce9e3b04ad455e8ad04684ddc95779aa8d65792606cf903c",
+    "path": "computer_vision/L09-Visual-Monitoring-Agent/results/cell_20_output_02.png",
+    "sha256": "adb6ac4afd4c1f74ce9e3b04ad455e8ad04684ddc95779aa8d65792606cf903c",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "17b12d6161cd66a7ef4d39594a90223291797370507a9aab52f30b224ef19465",
+    "path": "computer_vision/L09-Visual-Monitoring-Agent/results/react_trace.json",
+    "sha256": "17b12d6161cd66a7ef4d39594a90223291797370507a9aab52f30b224ef19465",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "e319be0d0fdeb36a9076c7c117b0ece690ee2a511529e54056277414875b0f8c",
+    "path": "computer_vision/L09-Visual-Monitoring-Agent/results/zone_log.json",
+    "sha256": "e319be0d0fdeb36a9076c7c117b0ece690ee2a511529e54056277414875b0f8c",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "aea0e4d3b86e1b7ecb7804b9519eb33c43016091b44887427f328b94f2ecaa7c",
+    "path": "computer_vision/L09-Visual-Monitoring-Agent/results/cell_14_output_05.png",
+    "sha256": "aea0e4d3b86e1b7ecb7804b9519eb33c43016091b44887427f328b94f2ecaa7c",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "73e012b03eedde0e2258d67a4153ae0af541f5c58c0038f021190bb49b41dcde",
+    "path": "computer_vision/L09-Visual-Monitoring-Agent/results/cell_14_output_01.png",
+    "sha256": "73e012b03eedde0e2258d67a4153ae0af541f5c58c0038f021190bb49b41dcde",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "68e5f640d61174c1b587b9849de23981db3c74a45eb554969d0714ece1d027bc",
+    "path": "computer_vision/L09-Visual-Monitoring-Agent/results/cell_14_output_03.png",
+    "sha256": "68e5f640d61174c1b587b9849de23981db3c74a45eb554969d0714ece1d027bc",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "dbf31dd88bcd247c4e3d37a79f126b90874694ff06297e813c58bfe094e986b6",
+    "path": "computer_vision/L09-Visual-Monitoring-Agent/results/saved_outputs.txt",
+    "sha256": "dbf31dd88bcd247c4e3d37a79f126b90874694ff06297e813c58bfe094e986b6",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "e2de1cb00df4b82157c367465b93a72f4215836feca2606943709acbf5cc9636",
+    "path": "computer_vision/L09-Visual-Monitoring-Agent/results/cell_06_output_01.png",
+    "sha256": "e2de1cb00df4b82157c367465b93a72f4215836feca2606943709acbf5cc9636",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "f7e7d1f849d3947afe4fa2c5bed9942bec6003d854381acb27885b15eeaf3bde",
+    "path": "computer_vision/L09-Visual-Monitoring-Agent/results/image_manifest.json",
+    "sha256": "f7e7d1f849d3947afe4fa2c5bed9942bec6003d854381acb27885b15eeaf3bde",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "7b1497eca3198792e471ff259ebba5c69fcddc34264461e8fc927d1ee79cdd0c",
+    "path": "computer_vision/L09-Visual-Monitoring-Agent/results/environment-recorded.txt",
+    "sha256": "7b1497eca3198792e471ff259ebba5c69fcddc34264461e8fc927d1ee79cdd0c",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "d5f9012cbfd8e8e2a93f47005624c755ea778e988d01fb45f87ac82c15f9dd0e",
+    "path": "computer_vision/L09-Visual-Monitoring-Agent/results/basic_log.json",
+    "sha256": "d5f9012cbfd8e8e2a93f47005624c755ea778e988d01fb45f87ac82c15f9dd0e",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "1e843bca628dc45552840237979b96828ab6ffb38ebad254daf1f3d522d702b6",
+    "path": "computer_vision/L09-Visual-Monitoring-Agent/results/cloud_evidence.json",
+    "sha256": "1e843bca628dc45552840237979b96828ab6ffb38ebad254daf1f3d522d702b6",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "path": "computer_vision/L09-Visual-Monitoring-Agent/results/cup_log.json",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "8fb3cde7e705b833b0ca9fc02a4c71661717339111c5691b5d80c700b977d627",
+    "path": "computer_vision/L04-MLP-Chihuahua-Muffin/results/sample_images.png",
+    "sha256": "8fb3cde7e705b833b0ca9fc02a4c71661717339111c5691b5d80c700b977d627",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "192b7367b4fe48dfc0680299764134b7abd5ce314e56f9e88696d05ed26396a0",
+    "path": "computer_vision/L04-MLP-Chihuahua-Muffin/results/learning_curves.png",
+    "sha256": "192b7367b4fe48dfc0680299764134b7abd5ce314e56f9e88696d05ed26396a0",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "1f44c081f68226a475a94a12d4065b3eb5667f661bafd3f760e66ced7a385cda",
+    "path": "computer_vision/L04-MLP-Chihuahua-Muffin/results/run_metadata.json",
+    "sha256": "1f44c081f68226a475a94a12d4065b3eb5667f661bafd3f760e66ced7a385cda",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "677d5dab037db92cf63aa41c5035a7cd66a73aca99ae700ad05aa0e3c7943f99",
+    "path": "computer_vision/L04-MLP-Chihuahua-Muffin/results/selected_predictions.png",
+    "sha256": "677d5dab037db92cf63aa41c5035a7cd66a73aca99ae700ad05aa0e3c7943f99",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "fb6d7756eef519961f420bfef58a326f7bf14a784dc4a545e5eefbc0c50db327",
+    "path": "computer_vision/L04-MLP-Chihuahua-Muffin/results/experiments.json",
+    "sha256": "fb6d7756eef519961f420bfef58a326f7bf14a784dc4a545e5eefbc0c50db327",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "f8197d4f5a69bbcf6fc3a84bb3bf7e7e719bcb6b5d292485a57ce779b7d5992d",
+    "path": "computer_vision/L04-MLP-Chihuahua-Muffin/results/saved_outputs.txt",
+    "sha256": "d84ce7fb023c29a16b624f86a1adbfaf6e9727a6179dfdca9abc367f77c69043",
+    "transformation": "Public-copy metadata/path cleanup, portable documentation and/or provenance note. Numeric/image outputs and source code retained unless separately documented."
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "1751c54b16a1f304543d632d26025a18c3de481c573bbfc046aad9145c19faf9",
+    "path": "computer_vision/L04-MLP-Chihuahua-Muffin/results/image_manifest.json",
+    "sha256": "1751c54b16a1f304543d632d26025a18c3de481c573bbfc046aad9145c19faf9",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "389bc716231eb5800ac044021b4cf0caa72ee102af07f31eb4f0d8c3848e774a",
+    "path": "computer_vision/L04-MLP-Chihuahua-Muffin/results/environment-recorded.txt",
+    "sha256": "389bc716231eb5800ac044021b4cf0caa72ee102af07f31eb4f0d8c3848e774a",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "b0156e7dfec79024e54a8fad4b0fcb8eb9117cec0a260d790063eab9757c35c0",
+    "path": "computer_vision/L04-MLP-Chihuahua-Muffin/results/original_protocol_predictions.png",
+    "sha256": "b0156e7dfec79024e54a8fad4b0fcb8eb9117cec0a260d790063eab9757c35c0",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "51fc1364dc3f2a28ec25c580b73cfeecbcbd2b3f2a17097f31fc526cc282329c",
+    "path": "computer_vision/L04-MLP-Chihuahua-Muffin/results/comparison.csv",
+    "sha256": "51fc1364dc3f2a28ec25c580b73cfeecbcbd2b3f2a17097f31fc526cc282329c",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "42008444427d31f575937b2172087b724e8909fff8c49437551615be71a237f6",
+    "path": "computer_vision/L04-MLP-Chihuahua-Muffin/results/selected_validation_predictions.csv",
+    "sha256": "42008444427d31f575937b2172087b724e8909fff8c49437551615be71a237f6",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "84d3084729e6df964c1b8c6cf5776c8aee853764ce7498789c9daea187c788c4",
+    "path": "computer_vision/L04-MLP-Chihuahua-Muffin/results/learning_curves.csv",
+    "sha256": "84d3084729e6df964c1b8c6cf5776c8aee853764ce7498789c9daea187c788c4",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Computer Vision reviewed Colab refresh, 2026-11-15",
+    "source_sha256": "10cef79a22dc5d34795a9348d84baf419f6da2022bdaf9f289e5c33602f44a49",
+    "path": "computer_vision/L04-MLP-Chihuahua-Muffin/results/dataset_manifest.json",
+    "sha256": "10cef79a22dc5d34795a9348d84baf419f6da2022bdaf9f289e5c33602f44a49",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Deep Learning existing reviewed coursework, 2026-11-17",
+    "source_sha256": "9c03312cd16f97f09a6c241cad8c5b38a1555bea34cad0d2d9b042d624c2818c",
+    "path": "deep_learning/module_02_frameworks/A02a_Individual_IbrahimHasan_ITA2376.pptx",
+    "sha256": "9c03312cd16f97f09a6c241cad8c5b38a1555bea34cad0d2d9b042d624c2818c",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Deep Learning existing reviewed coursework, 2026-11-17",
+    "source_sha256": "455df6038474bf7c934d7eb2b283fe4c5a36f20d6e91404b1fe12239a1be1aae",
+    "path": "deep_learning/module_02_frameworks/A02b_Individual_IbrahimHasan_ITA2376.pdf",
+    "sha256": "455df6038474bf7c934d7eb2b283fe4c5a36f20d6e91404b1fe12239a1be1aae",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Deep Learning existing reviewed coursework, 2026-11-17",
+    "source_sha256": "74d4f3c76a44ad4e71973aaa72f8911678f9d266f91da48bd93dac183b6a71f1",
+    "path": "deep_learning/module_02_frameworks/README.md",
+    "sha256": "1818337aad813385efec121ff9fe16f9a6d95968621890bc380a5ab358d364d9",
+    "transformation": "Public-copy metadata/path cleanup, portable documentation and/or provenance note. Numeric/image outputs and source code retained unless separately documented."
+  },
+  {
+    "source_label": "Deep Learning existing reviewed coursework, 2026-11-17",
+    "source_sha256": "26ed697e5c4b86b4821de53d1c1f4d3e4c304924e4337d0e7dff9b94a8eb7ed0",
+    "path": "deep_learning/module_03_network_zoo/A03_Individual_IbrahimHasan_ITAI2376.pdf",
+    "sha256": "26ed697e5c4b86b4821de53d1c1f4d3e4c304924e4337d0e7dff9b94a8eb7ed0",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Deep Learning existing reviewed coursework, 2026-11-17",
+    "source_sha256": "75769c280b5755eefce15cdc7673db764e808714e4f2f8c01d16388513d40727",
+    "path": "deep_learning/module_03_network_zoo/sources.txt",
+    "sha256": "75769c280b5755eefce15cdc7673db764e808714e4f2f8c01d16388513d40727",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Deep Learning existing reviewed coursework, 2026-11-17",
+    "source_sha256": "8fff6787b11d8c5c01a7848d63c8386903c72ccfda00979ac517f96914582ed3",
+    "path": "deep_learning/module_03_network_zoo/README.md",
+    "sha256": "9d34e2371a3821c9186ef205258ef04b76e5c0e473d3941b604c859860fc8762",
+    "transformation": "Public-copy metadata/path cleanup, portable documentation and/or provenance note. Numeric/image outputs and source code retained unless separately documented."
+  },
+  {
+    "source_label": "Deep Learning existing reviewed coursework, 2026-11-17",
+    "source_sha256": "ef380ad6e0dfb9e7319c7c805204fa58785d52068c705ac1ba3f5cb6ca8b33f9",
+    "path": "deep_learning/module_03_network_zoo/zoo_illustration.png",
+    "sha256": "ef380ad6e0dfb9e7319c7c805204fa58785d52068c705ac1ba3f5cb6ca8b33f9",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Deep Learning existing reviewed coursework, 2026-11-17",
+    "source_sha256": "f0018e6d44ddbc0ecbed18f2a54b46086d73161137dadb22e9abb4a9b51acf1d",
+    "path": "deep_learning/module_03_network_zoo/A03_Individual_IbrahimHasan_ITAI2376.pptx",
+    "sha256": "f0018e6d44ddbc0ecbed18f2a54b46086d73161137dadb22e9abb4a9b51acf1d",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Deep Learning existing reviewed coursework, 2026-11-17",
+    "source_sha256": "03ca2f834b2e749863dc113ab4dff1bc13b31a0384cd068d52955c847d1e912c",
+    "path": "deep_learning/module_04_optimization/a04_chart.csv",
+    "sha256": "03ca2f834b2e749863dc113ab4dff1bc13b31a0384cd068d52955c847d1e912c",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Deep Learning existing reviewed coursework, 2026-11-17",
+    "source_sha256": "e2877f63e8dc8aa0be1c2a649b104c8276c8b4239d221c4fe9ceb38afef39fdc",
+    "path": "deep_learning/module_04_optimization/README.md",
+    "sha256": "d0f4dea1236e204f43f132f49529fd2a70b837400d7cd13f5b46e96969b79df7",
+    "transformation": "Public-copy metadata/path cleanup, portable documentation and/or provenance note. Numeric/image outputs and source code retained unless separately documented."
+  },
+  {
+    "source_label": "Deep Learning existing reviewed coursework, 2026-11-17",
+    "source_sha256": "dc564d0c76908449e618865fd5b28e79aaae1870aa223c8053eb47dad013d65c",
+    "path": "deep_learning/module_04_optimization/gradient_demo.csv",
+    "sha256": "dc564d0c76908449e618865fd5b28e79aaae1870aa223c8053eb47dad013d65c",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Deep Learning existing reviewed coursework, 2026-11-17",
+    "source_sha256": "9cf59a352c08d66a2d6b6a33fbeebf64b749c82beeb54878ceea68733106eaae",
+    "path": "deep_learning/module_04_optimization/gradient_demo.py",
+    "sha256": "9cf59a352c08d66a2d6b6a33fbeebf64b749c82beeb54878ceea68733106eaae",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Deep Learning existing reviewed coursework, 2026-11-17",
+    "source_sha256": "2bb3c4fea485b58e30c516ee87bee8ecaccc4581b705fb3c9fb658cd7f58213c",
+    "path": "deep_learning/module_04_optimization/A04_Individual_IbrahimHasan_ITAI2376.pptx",
+    "sha256": "2bb3c4fea485b58e30c516ee87bee8ecaccc4581b705fb3c9fb658cd7f58213c",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Deep Learning existing reviewed coursework, 2026-11-17",
+    "source_sha256": "b22fc638d6a8845b30c8ab4083ca2a21643def1192a8240f21c1b4c85e605d89",
+    "path": "deep_learning/module_05_nlp/A05_Individual_IbrahimHasan_ITAI2376.pdf",
+    "sha256": "b22fc638d6a8845b30c8ab4083ca2a21643def1192a8240f21c1b4c85e605d89",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Deep Learning existing reviewed coursework, 2026-11-17",
+    "source_sha256": "da1d27c7961e785917c84bbb10690c747b197cac01619a957318a7864a84fe5f",
+    "path": "deep_learning/module_05_nlp/README.md",
+    "sha256": "5aa36542c06cc33551f6f13e850266cf7b049ba80892bea5f12c569392b69d85",
+    "transformation": "Public-copy metadata/path cleanup, portable documentation and/or provenance note. Numeric/image outputs and source code retained unless separately documented."
+  },
+  {
+    "source_label": "Deep Learning existing reviewed coursework, 2026-11-17",
+    "source_sha256": "df3cbe95c305135b745267fa35888ace4f2fc004d4accc74b24b236e2be60f74",
+    "path": "deep_learning/module_05_nlp/A05_Individual_IbrahimHasan_ITAI2376.pptx",
+    "sha256": "df3cbe95c305135b745267fa35888ace4f2fc004d4accc74b24b236e2be60f74",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Diffusion recovered-template run, 2026-11-27",
+    "source_sha256": "fc568810726a8faa6e2435e931ba4d390a088843f3ab49d3abe345869b866292",
+    "path": "deep_learning/module_09_diffusion/starter_results/clip_metrics.json",
+    "sha256": "fc568810726a8faa6e2435e931ba4d390a088843f3ab49d3abe345869b866292",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Diffusion recovered-template run, 2026-11-27",
+    "source_sha256": "c57908248361d5e7900e430c4adf08f08a410d4ddd33001bd3ba44a1f969d326",
+    "path": "deep_learning/module_09_diffusion/starter_results/digit_3_variations.png",
+    "sha256": "c57908248361d5e7900e430c4adf08f08a410d4ddd33001bd3ba44a1f969d326",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Diffusion recovered-template run, 2026-11-27",
+    "source_sha256": "b30104b7df254d0627c37c5ec9a30a9eebdde5c18a75f51787265c89078ae119",
+    "path": "deep_learning/module_09_diffusion/starter_results/samples_epoch_04.png",
+    "sha256": "b30104b7df254d0627c37c5ec9a30a9eebdde5c18a75f51787265c89078ae119",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Diffusion recovered-template run, 2026-11-27",
+    "source_sha256": "aca788bcc02bf118c52140eb87b540f3093dd9858514de62b1bece8b6b45d160",
+    "path": "deep_learning/module_09_diffusion/starter_results/numerical_checks.json",
+    "sha256": "aca788bcc02bf118c52140eb87b540f3093dd9858514de62b1bece8b6b45d160",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Diffusion recovered-template run, 2026-11-27",
+    "source_sha256": "cf2ab2e8d1c5f44350681b427a8629eb82d0822aeadd3420532e15cf64f53551",
+    "path": "deep_learning/module_09_diffusion/starter_results/config.json",
+    "sha256": "cf2ab2e8d1c5f44350681b427a8629eb82d0822aeadd3420532e15cf64f53551",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Diffusion recovered-template run, 2026-11-27",
+    "source_sha256": "9c69630f9bfe04e1913b782518bc37cc9abcb7d3c66d13a064f26aa5eb290b8b",
+    "path": "deep_learning/module_09_diffusion/starter_results/visual_observations.json",
+    "sha256": "9c69630f9bfe04e1913b782518bc37cc9abcb7d3c66d13a064f26aa5eb290b8b",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Diffusion recovered-template run, 2026-11-27",
+    "source_sha256": "bcdf53f3537734db8efb06e8872cd9dc68a04a0539d9c1d0c4e1e1e62f191b90",
+    "path": "deep_learning/module_09_diffusion/starter_results/samples_epoch_12.png",
+    "sha256": "bcdf53f3537734db8efb06e8872cd9dc68a04a0539d9c1d0c4e1e1e62f191b90",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Diffusion recovered-template run, 2026-11-27",
+    "source_sha256": "cc5560532dacc1aeb0f434f716fb3bae888b0b149e269ddc00342f968c93da4d",
+    "path": "deep_learning/module_09_diffusion/starter_results/history.json",
+    "sha256": "cc5560532dacc1aeb0f434f716fb3bae888b0b149e269ddc00342f968c93da4d",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Diffusion recovered-template run, 2026-11-27",
+    "source_sha256": "d7cdc38707f71f01e90125feea3302ff6245939af042a3ac0c5e6156dc704dc6",
+    "path": "deep_learning/module_09_diffusion/starter_results/samples_epoch_01.png",
+    "sha256": "d7cdc38707f71f01e90125feea3302ff6245939af042a3ac0c5e6156dc704dc6",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Diffusion recovered-template run, 2026-11-27",
+    "source_sha256": "ae5e77206efd29b9cc4e5dd41076c04bb45181cfed5ab87b25ce2111cfa4bb5a",
+    "path": "deep_learning/module_09_diffusion/starter_results/samples_epoch_00.png",
+    "sha256": "ae5e77206efd29b9cc4e5dd41076c04bb45181cfed5ab87b25ce2111cfa4bb5a",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Diffusion recovered-template run, 2026-11-27",
+    "source_sha256": "e4d692cd266aa64e6ba686604ce9713b31e319b997ff4cbbfc15124eb673c686",
+    "path": "deep_learning/module_09_diffusion/starter_results/loss_curve.png",
+    "sha256": "e4d692cd266aa64e6ba686604ce9713b31e319b997ff4cbbfc15124eb673c686",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Diffusion recovered-template run, 2026-11-27",
+    "source_sha256": "dedce68a04e40a44921972b16f06076c8d3300013f49969963640bf610e881a1",
+    "path": "deep_learning/module_09_diffusion/starter_results/forward_diffusion.png",
+    "sha256": "dedce68a04e40a44921972b16f06076c8d3300013f49969963640bf610e881a1",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Diffusion recovered-template run, 2026-11-27",
+    "source_sha256": "63367f144dc07a655d9700242425c7d4ef696279ad98518a7fb627e8b74fe61a",
+    "path": "deep_learning/module_09_diffusion/starter_results/assessment_answers.txt",
+    "sha256": "63367f144dc07a655d9700242425c7d4ef696279ad98518a7fb627e8b74fe61a",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Diffusion recovered-template run, 2026-11-27",
+    "source_sha256": "f11aa8c9786709b0d229b9cc00d1048d3f86fd97bad6002eaa69ba5ed340ea02",
+    "path": "deep_learning/module_09_diffusion/starter_results/reverse_trajectories.png",
+    "sha256": "f11aa8c9786709b0d229b9cc00d1048d3f86fd97bad6002eaa69ba5ed340ea02",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Diffusion recovered-template run, 2026-11-27",
+    "source_sha256": "aff6ced7d8aa660cfb0393d85010fbbc741f23d97850591b06133ba4e02e2361",
+    "path": "deep_learning/module_09_diffusion/starter_results/samples_epoch_08.png",
+    "sha256": "aff6ced7d8aa660cfb0393d85010fbbc741f23d97850591b06133ba4e02e2361",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Diffusion recovered-template run, 2026-11-27",
+    "source_sha256": "52f72a4f15690537b3bd829fc10ab45c9a83788f7d0720f3c256be404eb1bc92",
+    "path": "deep_learning/module_09_diffusion/starter_results/noise_metrics.json",
+    "sha256": "52f72a4f15690537b3bd829fc10ab45c9a83788f7d0720f3c256be404eb1bc92",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Diffusion recovered-template run, 2026-11-27",
+    "source_sha256": "af5ebfc5eca7ab0d26efdee145c7cb8c403008dd1dd4bcb221549042930cf083",
+    "path": "deep_learning/module_09_diffusion/starter_results/trajectory_report.png",
+    "sha256": "af5ebfc5eca7ab0d26efdee145c7cb8c403008dd1dd4bcb221549042930cf083",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Diffusion recovered-template run, 2026-11-27",
+    "source_sha256": "04ab29abb2c40b353310116bef9e67e4656634fc408701c06b85046aaf8d1596",
+    "path": "deep_learning/module_09_diffusion/starter_results/clip_extremes.png",
+    "sha256": "04ab29abb2c40b353310116bef9e67e4656634fc408701c06b85046aaf8d1596",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Diffusion recovered-template run, 2026-11-27",
+    "source_sha256": "98bc4dadf007e2232ebf5eb80a7fbfe8b83f658cb645e81db4b951c13d3f2911",
+    "path": "deep_learning/module_09_diffusion/starter_results/samples_best.png",
+    "sha256": "98bc4dadf007e2232ebf5eb80a7fbfe8b83f658cb645e81db4b951c13d3f2911",
+    "transformation": "none"
+  },
+  {
+    "source_label": "Completed recovered diffusion template, 2026-11-27",
+    "source_sha256": "0ee4073692170d72bc5d90b6d27156888cfc35a19e6fd79783c9c1993f56f27a",
+    "path": "deep_learning/module_09_diffusion/MD_Notebook_Ibrahim_Hasan_ITAI.ipynb",
+    "sha256": "c2cac5aa4b0831b60d41aa369b1d9c1b10fc79f76e7df2a66d79b36d36b9af04",
+    "transformation": "Public-copy metadata/path cleanup, portable documentation and/or provenance note. Numeric/image outputs and source code retained unless separately documented."
+  },
+  {
+    "source_label": "Six-page diffusion report, 2026-11-27",
+    "source_sha256": "f5b2e68ebe1b96571eab70df15903960fa8a6526a63433bb8f36a81768cf7ec9",
+    "path": "deep_learning/module_09_diffusion/MD_Report_Ibrahim_Hasan_ITAI.pdf",
+    "sha256": "f5b2e68ebe1b96571eab70df15903960fa8a6526a63433bb8f36a81768cf7ec9",
+    "transformation": "none"
+  },
+  {
+    "path": "supplementary/FraudGuard/FraudGuard_Final.ipynb",
+    "source_label": "FraudGuard hosted Colab CPU run, 2026-12-06",
+    "source_sha256": "adc20ff02a91bb359d87c295648d6f42f30043d5fc07bac321af1f5b4cff303e",
+    "sha256": "8161449f728b91e981e4e8cb0f692af3c7c6cb8558126551a6f4cea46233cb88",
+    "transformation": "Notebook metadata and cell identifiers sanitized; all source text, execution counts and outputs retained exactly."
+  },
+  {
+    "path": "supplementary/FraudGuard/evidence/processed_sample.csv",
+    "source_label": "FraudGuard hosted Colab CPU run, 2026-12-06",
+    "source_sha256": "99baec226f071a1ef21647a7236da4914fb6595c4c8fd7be95976ffb71138a39",
+    "sha256": "99baec226f071a1ef21647a7236da4914fb6595c4c8fd7be95976ffb71138a39",
+    "transformation": "none"
+  },
+  {
+    "path": "supplementary/FraudGuard/evidence/amount_distribution.png",
+    "source_label": "FraudGuard hosted Colab CPU run, 2026-12-06",
+    "source_sha256": "30e1278a19f957dca27c36ca93466b8c8658e989b985b44a3383399a52937e00",
+    "sha256": "30e1278a19f957dca27c36ca93466b8c8658e989b985b44a3383399a52937e00",
+    "transformation": "none"
+  },
+  {
+    "path": "supplementary/FraudGuard/evidence/run_results.json",
+    "source_label": "FraudGuard hosted Colab CPU run, 2026-12-06",
+    "source_sha256": "41844e2ce35092aab452ba50f82daa80b4e7b8b839e9b061fedf82975fd9c5bd",
+    "sha256": "41844e2ce35092aab452ba50f82daa80b4e7b8b839e9b061fedf82975fd9c5bd",
+    "transformation": "none"
+  },
+  {
+    "path": "supplementary/FraudGuard/evidence/feature_importance.png",
+    "source_label": "FraudGuard hosted Colab CPU run, 2026-12-06",
+    "source_sha256": "c12bba62f51961b7f70f97308a8657d6cb51d8442b1770b9379ffa95977fd996",
+    "sha256": "c12bba62f51961b7f70f97308a8657d6cb51d8442b1770b9379ffa95977fd996",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/src/benchmark.py",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "473185da5b9364009fe55608e5f00eaef6ca5f959e58965f0187cff0c7baf891",
+    "sha256": "473185da5b9364009fe55608e5f00eaef6ca5f959e58965f0187cff0c7baf891",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/src/train.py",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "450a6cf7f79b69c74d36c5da7ffbd1adcc75a43c8c621d821b00ec14a74d358c",
+    "sha256": "450a6cf7f79b69c74d36c5da7ffbd1adcc75a43c8c621d821b00ec14a74d358c",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/src/app.py",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "62c1d508a88fdc1ab0acc091e800bee6df0e695fd714d2e2319bc83775690642",
+    "sha256": "62c1d508a88fdc1ab0acc091e800bee6df0e695fd714d2e2319bc83775690642",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/src/infer.py",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "d77e3d08a40ff583ec753140657b1842c18caeb5dca64209212fd169e58af8f7",
+    "sha256": "d77e3d08a40ff583ec753140657b1842c18caeb5dca64209212fd169e58af8f7",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/tests/verify_pipeline.py",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "b33711bace10b8ee9cf323eba170e679eaa29748ce427d69f5f69811b83af7e3",
+    "sha256": "b33711bace10b8ee9cf323eba170e679eaa29748ce427d69f5f69811b83af7e3",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/docs/PRESENTATION_NOTES.md",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "d9b81bd8d80f97399e68104d62b34e3ec4b8d42f1db037d099a089846a93cd30",
+    "sha256": "d9b81bd8d80f97399e68104d62b34e3ec4b8d42f1db037d099a089846a93cd30",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/docs/presentation.pdf",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "2204ef54877b2f1ec1a9c51fb8547ed99274f5e7279d89503e285dab781892b1",
+    "sha256": "2204ef54877b2f1ec1a9c51fb8547ed99274f5e7279d89503e285dab781892b1",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/docs/PROVENANCE.md",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "756a6db896812d35c0a251ad4a8cfa61d210b86f8ee1f1a3f7b9437df8d9752f",
+    "sha256": "d00fdca7993d0bedcbcc90f9873dd998a3e0b8cb015fde3fcd79c4954f622320",
+    "transformation": "Public-copy metadata/path cleanup, portable documentation and/or provenance note. Numeric/image outputs and source code retained unless separately documented."
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/docs/proposal.pdf",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "698fbd952b00d07a03aa69be54e8c15e1e8172e941bf99e98139a8ff040f4dd2",
+    "sha256": "698fbd952b00d07a03aa69be54e8c15e1e8172e941bf99e98139a8ff040f4dd2",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/docs/DEMO_RECORDING_PLAN.md",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "6a87cdc6f0ddf03601413787d9a2cb4a8c480d946fb86672dd7b9f3698152fc1",
+    "sha256": "6a87cdc6f0ddf03601413787d9a2cb4a8c480d946fb86672dd7b9f3698152fc1",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/docs/AI_usage_log.md",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "892bbc1de1c5f42d97a9672042018ae63fe8bb43ba736ba5846e0bf2fc069489",
+    "sha256": "892bbc1de1c5f42d97a9672042018ae63fe8bb43ba736ba5846e0bf2fc069489",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/docs/licenses/TrashNet-MIT.txt",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "e33347ae1589c1c7d7de5cf2e433e6c8060256273c7287a29d7c6e1e45c466f1",
+    "sha256": "e33347ae1589c1c7d7de5cf2e433e6c8060256273c7287a29d7c6e1e45c466f1",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/results/confusion_matrix.png",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "82c89cd0c098ae7dc9bb02d90e16b53a96494d168d7d4621e1299d58b96c66ae",
+    "sha256": "82c89cd0c098ae7dc9bb02d90e16b53a96494d168d7d4621e1299d58b96c66ae",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/results/metrics.json",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "a79a447dfa51971ce7fa97b1d06db8ebbd88692678642640c681df4f9ddd72f9",
+    "sha256": "a79a447dfa51971ce7fa97b1d06db8ebbd88692678642640c681df4f9ddd72f9",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/results/app_success.png",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "1becf6b7e76f2311cc2b2327a07ecde146131e8498937998d2702d39559c476a",
+    "sha256": "1becf6b7e76f2311cc2b2327a07ecde146131e8498937998d2702d39559c476a",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/results/split_manifest.csv",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "c973cb4b152d33a78fc01c27e93b6f38317e662c7f2ad47762711aefa0b0ca68",
+    "sha256": "c973cb4b152d33a78fc01c27e93b6f38317e662c7f2ad47762711aefa0b0ca68",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/results/learning_curves.png",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "1815fbcb984fa67260c0f166fbf8a0b035ca11ce4bbacae206761e0414dc9986",
+    "sha256": "1815fbcb984fa67260c0f166fbf8a0b035ca11ce4bbacae206761e0414dc9986",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/results/data_audit.json",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "3ef3174826b92c4e232b69996f4af490dc8f4d6eaf5a7463d56d9872925aea68",
+    "sha256": "3ef3174826b92c4e232b69996f4af490dc8f4d6eaf5a7463d56d9872925aea68",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/results/demo_examples.json",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "362c604615a1c28f0f6c3f46cd07124a4f4f7c6c261fef380e5249859e5080c2",
+    "sha256": "362c604615a1c28f0f6c3f46cd07124a4f4f7c6c261fef380e5249859e5080c2",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/results/app_failure.png",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "6c6aaf7fdbcf11ae1400b9e8cbdecd64e0adad0b3e72f0762b19db7df927bb16",
+    "sha256": "6c6aaf7fdbcf11ae1400b9e8cbdecd64e0adad0b3e72f0762b19db7df927bb16",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/results/cli_example.json",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "cc7c73f7e397238fdc5385b8378b191a27d7b71d6cacfa7b2d90dbccd1d564b3",
+    "sha256": "cc7c73f7e397238fdc5385b8378b191a27d7b71d6cacfa7b2d90dbccd1d564b3",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/results/examples.png",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "5bfa724aa86c052565a9efb140726baa65b9a52b9886bfb7c85d27e27b5748b6",
+    "sha256": "5bfa724aa86c052565a9efb140726baa65b9a52b9886bfb7c85d27e27b5748b6",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/results/per_class_metrics.csv",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "93ad5f5141a8d627d40b931fc58832ad031fb473fbb4e55a6f418812dae5462c",
+    "sha256": "93ad5f5141a8d627d40b931fc58832ad031fb473fbb4e55a6f418812dae5462c",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/results/browser_verification.json",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "250556d7c6027f9ab0d597223ee4d6cb83c7889b7d0748092695bb4d452e5574",
+    "sha256": "250556d7c6027f9ab0d597223ee4d6cb83c7889b7d0748092695bb4d452e5574",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/results/verification.json",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "ee265b4ed511db6fa5b051bbe9708a9363e7bd2e79cf00a8bc84bd65363d0e41",
+    "sha256": "ee265b4ed511db6fa5b051bbe9708a9363e7bd2e79cf00a8bc84bd65363d0e41",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/results/deck_verification.json",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "6215919a28ff639fc2bf21991a49f43fcf67122843e1838a05bde310fdf3cf77",
+    "sha256": "6215919a28ff639fc2bf21991a49f43fcf67122843e1838a05bde310fdf3cf77",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/results/predictions.json",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "0a6e90db52ad1f6cd6c8a842a0167a56dd3100b44f83991f147557c668739c9e",
+    "sha256": "0a6e90db52ad1f6cd6c8a842a0167a56dd3100b44f83991f147557c668739c9e",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/results/environment.json",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "68a8582949105b2bc3201eb1a6b0b02379bc92eedb195e4d427b6dde38d33349",
+    "sha256": "68a8582949105b2bc3201eb1a6b0b02379bc92eedb195e4d427b6dde38d33349",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/results/app_latency.json",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "7dd8320c45cf77d31cf3a8060eb003def51bcb234b86ea55b00b125d189fbc02",
+    "sha256": "7dd8320c45cf77d31cf3a8060eb003def51bcb234b86ea55b00b125d189fbc02",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/results/demo_images/trash89_failure.jpg",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "1d416f486a470529d9877655665dd68ef27c7f464d5b5757e62eae79f83a5be3",
+    "sha256": "1d416f486a470529d9877655665dd68ef27c7f464d5b5757e62eae79f83a5be3",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/results/demo_images/paper409_failure.jpg",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "d1537715f2321342c5346657f36e404b78d82acd7eadf4e188d1cc2037249522",
+    "sha256": "d1537715f2321342c5346657f36e404b78d82acd7eadf4e188d1cc2037249522",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/results/demo_images/plastic459_failure.jpg",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "9dd81632241ccdb51b0c6cbf90a20577af604173ebc3a5454510aca49540ffc4",
+    "sha256": "9dd81632241ccdb51b0c6cbf90a20577af604173ebc3a5454510aca49540ffc4",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/results/demo_images/plastic10_success.jpg",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "506370e2423c2b1f319eab858cabb55417b813900286171480c871d619dbd25b",
+    "sha256": "506370e2423c2b1f319eab858cabb55417b813900286171480c871d619dbd25b",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/deliverables/MD_Hasan_Ibrahim_ITAI1378.pdf",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "698fbd952b00d07a03aa69be54e8c15e1e8172e941bf99e98139a8ff040f4dd2",
+    "sha256": "698fbd952b00d07a03aa69be54e8c15e1e8172e941bf99e98139a8ff040f4dd2",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/deliverables/FP_Hasan_Ibrahim_ITAI1378.pdf",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "2204ef54877b2f1ec1a9c51fb8547ed99274f5e7279d89503e285dab781892b1",
+    "sha256": "2204ef54877b2f1ec1a9c51fb8547ed99274f5e7279d89503e285dab781892b1",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/README.md",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "ce54c2225d948f6e9d57fef0913784ed841a55614907eec7b153595cd1e3d9df",
+    "sha256": "e8ea5db9721f882f1e2718ba573b0f3453b975af5450d5751af404f7260dfb35",
+    "transformation": "Public-copy metadata/path cleanup, portable documentation and/or provenance note. Numeric/image outputs and source code retained unless separately documented."
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/requirements.txt",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "02bd98c6f1c12ba13f4660e5b0f81a8b14a124879ed80bd262051fdd294894fa",
+    "sha256": "02bd98c6f1c12ba13f4660e5b0f81a8b14a124879ed80bd262051fdd294894fa",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/AI_usage_log.md",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "892bbc1de1c5f42d97a9672042018ae63fe8bb43ba736ba5846e0bf2fc069489",
+    "sha256": "892bbc1de1c5f42d97a9672042018ae63fe8bb43ba736ba5846e0bf2fc069489",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/.gitignore",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "4e1d7ca45ceacf768c5007a92cb5ac522132d40da8a3b5376120c4a53c0d4008",
+    "sha256": "4e1d7ca45ceacf768c5007a92cb5ac522132d40da8a3b5376120c4a53c0d4008",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/data/README.md",
+    "source_label": "computer_vision_final data retrieval instructions",
+    "source_sha256": "adc0d09d9515008810fd0844d8e92fc2b625f4069cb83432b4c1bcd7b5eda02b",
+    "sha256": "adc0d09d9515008810fd0844d8e92fc2b625f4069cb83432b4c1bcd7b5eda02b",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/models/waste_classifier.pt",
+    "source_label": "computer_vision_final trained final model checkpoint",
+    "source_sha256": "7de93f168c23623ee4d82e02af2aeaf51de6c8f974b74eaec4aed7ac95a42573",
+    "sha256": "7de93f168c23623ee4d82e02af2aeaf51de6c8f974b74eaec4aed7ac95a42573",
+    "transformation": "none"
+  },
+  {
+    "path": "robotics/courtesy_greeter/collect_environment.py",
+    "source_label": "robotics_submissions completed December 6 handoff",
+    "source_sha256": "bb4a2c2e3f1886547da7d3cb11b5296c7985ad16f9a29dff493555ff856fb4dc",
+    "sha256": "bb4a2c2e3f1886547da7d3cb11b5296c7985ad16f9a29dff493555ff856fb4dc",
+    "transformation": "none"
+  },
+  {
+    "path": "robotics/courtesy_greeter/controller.py",
+    "source_label": "robotics_submissions completed December 6 handoff",
+    "source_sha256": "b87e8183d4d822f3924b915c646eec4e97e1facefaf9fb475319eebd3d124143",
+    "sha256": "b87e8183d4d822f3924b915c646eec4e97e1facefaf9fb475319eebd3d124143",
+    "transformation": "none"
+  },
+  {
+    "path": "robotics/courtesy_greeter/vision.py",
+    "source_label": "robotics_submissions completed December 6 handoff",
+    "source_sha256": "807e89c6f45e66bdd865aaf65ff0f78781c8f92e762caf552567614e5035fcd2",
+    "sha256": "807e89c6f45e66bdd865aaf65ff0f78781c8f92e762caf552567614e5035fcd2",
+    "transformation": "none"
+  },
+  {
+    "path": "robotics/courtesy_greeter/HARDWARE_RUN_CHECKLIST.pdf",
+    "source_label": "robotics_submissions completed December 6 handoff",
+    "source_sha256": "cb07a0ea4e5fce393d5979f610d5f1651342b6fbf73f98a29e1000f433d4dd43",
+    "sha256": "cb07a0ea4e5fce393d5979f610d5f1651342b6fbf73f98a29e1000f433d4dd43",
+    "transformation": "none"
+  },
+  {
+    "path": "robotics/courtesy_greeter/HARDWARE_RUN_CHECKLIST.txt",
+    "source_label": "robotics_submissions completed December 6 handoff",
+    "source_sha256": "23c6e9380bf5233dabd88f631c761c62cea0e3c82a7f9822b2a16e1ac2b631ab",
+    "sha256": "23c6e9380bf5233dabd88f631c761c62cea0e3c82a7f9822b2a16e1ac2b631ab",
+    "transformation": "none"
+  },
+  {
+    "path": "robotics/courtesy_greeter/simulation_trace.jsonl",
+    "source_label": "robotics_submissions completed December 6 handoff",
+    "source_sha256": "39e411624a4fb328534a85f76365c4ec839561971a3a28650180b2e361003e2e",
+    "sha256": "39e411624a4fb328534a85f76365c4ec839561971a3a28650180b2e361003e2e",
+    "transformation": "none"
+  },
+  {
+    "path": "robotics/courtesy_greeter/SOURCES.txt",
+    "source_label": "robotics_submissions completed December 6 handoff",
+    "source_sha256": "1f7bdd10eb1305e70f8d1fdf66b8d819212c5eac964e2e0080a35fcd6d40a762",
+    "sha256": "1f7bdd10eb1305e70f8d1fdf66b8d819212c5eac964e2e0080a35fcd6d40a762",
+    "transformation": "none"
+  },
+  {
+    "path": "robotics/courtesy_greeter/simulation_console.txt",
+    "source_label": "robotics_submissions completed December 6 handoff",
+    "source_sha256": "a315143e51ab9724f93f32d1aec63020c2da8b9e4226227e90be5b1db0fabe7d",
+    "sha256": "a315143e51ab9724f93f32d1aec63020c2da8b9e4226227e90be5b1db0fabe7d",
+    "transformation": "none"
+  },
+  {
+    "path": "robotics/courtesy_greeter/README.md",
+    "source_label": "robotics_submissions completed December 6 handoff",
+    "source_sha256": "0fee93cbf585db537d3e7deec9df56a753bcba7c5ea10edc6e80c63c6e171924",
+    "sha256": "0fee93cbf585db537d3e7deec9df56a753bcba7c5ea10edc6e80c63c6e171924",
+    "transformation": "none"
+  },
+  {
+    "path": "robotics/courtesy_greeter/FINAL_project_summary.pdf",
+    "source_label": "robotics_submissions completed December 6 handoff",
+    "source_sha256": "3e70e5b5c12e28620cc67eeed2c490d56e94f4c68b9616f022d6ce57736852f9",
+    "sha256": "3e70e5b5c12e28620cc67eeed2c490d56e94f4c68b9616f022d6ce57736852f9",
+    "transformation": "none"
+  },
+  {
+    "path": "robotics/courtesy_greeter/hardware_results.csv",
+    "source_label": "robotics_submissions completed December 6 handoff",
+    "source_sha256": "2878f2ac2dee7ee1141f6697eef4efb5086df9fbd69d9d3fb19f1f3d275c6a6d",
+    "sha256": "2878f2ac2dee7ee1141f6697eef4efb5086df9fbd69d9d3fb19f1f3d275c6a6d",
+    "transformation": "none"
+  },
+  {
+    "path": "robotics/courtesy_greeter/test_greeter.py",
+    "source_label": "robotics_submissions completed December 6 handoff",
+    "source_sha256": "7de00ce08996bf832deec72b82419b2b30eb4718e18df296292919415245b38e",
+    "sha256": "7de00ce08996bf832deec72b82419b2b30eb4718e18df296292919415245b38e",
+    "transformation": "none"
+  },
+  {
+    "path": "robotics/courtesy_greeter/FINAL_project_summary.txt",
+    "source_label": "robotics_submissions completed December 6 handoff",
+    "source_sha256": "31860cde0890196c96fcc4931a408f21a6735ad31dba114b32f72f473a50d7b2",
+    "sha256": "31860cde0890196c96fcc4931a408f21a6735ad31dba114b32f72f473a50d7b2",
+    "transformation": "none"
+  },
+  {
+    "path": "robotics/courtesy_greeter/run_greeter.py",
+    "source_label": "robotics_submissions completed December 6 handoff",
+    "source_sha256": "8491d8bc6e5decc08e81f2f3481d09e26a7181c43f319252a7b24553312eb0d0",
+    "sha256": "8491d8bc6e5decc08e81f2f3481d09e26a7181c43f319252a7b24553312eb0d0",
+    "transformation": "none"
+  },
+  {
+    "path": "robotics/courtesy_greeter/evidence_unit_tests.txt",
+    "source_label": "Courtesy Greeter software test log",
+    "source_sha256": "0bea288367099552f084d8743d6f06cff48085e978542ce97d31ed0667f46291",
+    "sha256": "0bea288367099552f084d8743d6f06cff48085e978542ce97d31ed0667f46291",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/results/package_manifest.json",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "2077e6519768611cbea845296be97477a0807f5a6f5127908d4bf2548d537c40",
+    "sha256": "2077e6519768611cbea845296be97477a0807f5a6f5127908d4bf2548d537c40",
+    "transformation": "none"
+  },
+  {
+    "path": "computer_vision/final_waste_classifier/results/package_smoke_verification.json",
+    "source_label": "computer_vision_final completed December 6 handoff",
+    "source_sha256": "00c12b6e5fa9c1e2c9b6a411b3ff6a8d0d7bf56d56a3effe3b314dd5871ade06",
+    "sha256": "00c12b6e5fa9c1e2c9b6a411b3ff6a8d0d7bf56d56a3effe3b314dd5871ade06",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/PROVENANCE.json",
+    "source_label": "FacultyPlan completed December 6 handoff, reviewed final delta",
+    "source_sha256": "83deb170507229f383057fbc5e6e4edc589ae0ae2de26b010eac4053f84d2472",
+    "sha256": "83deb170507229f383057fbc5e6e4edc589ae0ae2de26b010eac4053f84d2472",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/README.md",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "43d9fdc8e350df953ce5b6ee3e5a0bfc0575ebbdc5c863f9df515b1362407e89",
+    "sha256": "437d2bf20c8c2739fa278e01185902a17bdacb9344cd080c814c371c4beb6886",
+    "transformation": "Public-copy metadata/path cleanup, portable documentation and/or provenance note. Numeric/image outputs and source code retained unless separately documented."
+  },
+  {
+    "path": "capstone/facultyplan/.gitignore",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "1fe2dca03a9dd1d85b61a9cbd318c546a3e38c8bf6c94875add2fb4aa5f8e018",
+    "sha256": "1fe2dca03a9dd1d85b61a9cbd318c546a3e38c8bf6c94875add2fb4aa5f8e018",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/package-lock.json",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "0435b5c7d917861836cb0386e4836fc5695a060bb3fa322844b45cd370f912db",
+    "sha256": "0435b5c7d917861836cb0386e4836fc5695a060bb3fa322844b45cd370f912db",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/package.json",
+    "source_label": "FacultyPlan completed December 6 handoff, reviewed final delta",
+    "source_sha256": "5c5c2c739506a3f79225fc0ba2a62f07bf68b4d474d2d424ed54422a510aec64",
+    "sha256": "5c5c2c739506a3f79225fc0ba2a62f07bf68b4d474d2d424ed54422a510aec64",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/web/model.json",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "9cceed5b3bdb3a73ad8b91b0b55271d1292e44fb109f852c8c22d3e0467ecdc5",
+    "sha256": "9cceed5b3bdb3a73ad8b91b0b55271d1292e44fb109f852c8c22d3e0467ecdc5",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/web/index.html",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "2bf0d3a25f618eb0277a8e5c60695f6bdeb3407ff5c2a11f9b20297a611fad89",
+    "sha256": "2bf0d3a25f618eb0277a8e5c60695f6bdeb3407ff5c2a11f9b20297a611fad89",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/web/style.css",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "b025f47f59dd35fdc3a9ed17d845c5d8a0a67de9a4ceb9b3d0194df3c82dfd1d",
+    "sha256": "b025f47f59dd35fdc3a9ed17d845c5d8a0a67de9a4ceb9b3d0194df3c82dfd1d",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/web/app.js",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "7a47f01f03291faf0d585255b9c333600a02466a9de9393acc5472aa5f831bdb",
+    "sha256": "7a47f01f03291faf0d585255b9c333600a02466a9de9393acc5472aa5f831bdb",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/models/review_risk.json",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "9cceed5b3bdb3a73ad8b91b0b55271d1292e44fb109f852c8c22d3e0467ecdc5",
+    "sha256": "9cceed5b3bdb3a73ad8b91b0b55271d1292e44fb109f852c8c22d3e0467ecdc5",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/models/MODEL_CARD.txt",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "b5d2b0f5832291f62307676ed07966ff5da93ac165eebfde61e0198ca67f84ea",
+    "sha256": "b5d2b0f5832291f62307676ed07966ff5da93ac165eebfde61e0198ca67f84ea",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/results/training-log.txt",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "919c4aa59c33941ac55464f6654eb0ff15864bdb4ccd1e80013e6e35130ad160",
+    "sha256": "919c4aa59c33941ac55464f6654eb0ff15864bdb4ccd1e80013e6e35130ad160",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/results/validation_predictions.csv",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "ffeef442d672b695165b63be5a73c1a8845a13e065c9804ff2aca7e2f98f0416",
+    "sha256": "ffeef442d672b695165b63be5a73c1a8845a13e065c9804ff2aca7e2f98f0416",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/results/reproducibility_checks.json",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "ef8a7c5d5ed6953c2c8d58c8412b0ba2c6d5c35bfdd05e704bdd4471292bc02e",
+    "sha256": "ef8a7c5d5ed6953c2c8d58c8412b0ba2c6d5c35bfdd05e704bdd4471292bc02e",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/results/train_predictions.csv",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "d59f61e76b7817b2a00acbe8a6781d7e0c430103cd6ba2065d0e7dfd861294ef",
+    "sha256": "d59f61e76b7817b2a00acbe8a6781d7e0c430103cd6ba2065d0e7dfd861294ef",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/results/cleaning_audit.json",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "f842d341126f93540121ca0232eaa3f45f0ca5b34684068ba77a6c858116e42f",
+    "sha256": "f842d341126f93540121ca0232eaa3f45f0ca5b34684068ba77a6c858116e42f",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/results/eda.json",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "60b0eeffc44960ac3b1c9d82fa6d0095aff29dc1350a397018385049dfadbf26",
+    "sha256": "60b0eeffc44960ac3b1c9d82fa6d0095aff29dc1350a397018385049dfadbf26",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/results/test_predictions.csv",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "5edf646e99e538b122f7de0afc2322f6512f0c290c32e3dfc06c21630d0b033d",
+    "sha256": "5edf646e99e538b122f7de0afc2322f6512f0c290c32e3dfc06c21630d0b033d",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/results/test-log.txt",
+    "source_label": "FacultyPlan completed December 6 handoff, reviewed final delta",
+    "source_sha256": "d359f5f2c66c1b82149c2b3b967981254dd48c588aea83406f605905566e7553",
+    "sha256": "d359f5f2c66c1b82149c2b3b967981254dd48c588aea83406f605905566e7553",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/results/evaluation.json",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "ff167b2305514198f67665d6c2fd106c51c75029bc7a137b8382a3afdb52a6d3",
+    "sha256": "ff167b2305514198f67665d6c2fd106c51c75029bc7a137b8382a3afdb52a6d3",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/components/planning-console.tsx",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "2cb98eb31ba2c4067990515b42d14ca164b9beb1d689780e559c808a1b86e1fe",
+    "sha256": "2cb98eb31ba2c4067990515b42d14ca164b9beb1d689780e559c808a1b86e1fe",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/ml/train.py",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "9e1140494e1d907fff88a8dfe1f4fc809f661538b6b3c1014e1769d39a5df0b4",
+    "sha256": "9e1140494e1d907fff88a8dfe1f4fc809f661538b6b3c1014e1769d39a5df0b4",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/scripts/verify-degree-plans.ts",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "d70166023d100155147883d810d53a31d7e0bb35d180e6224665d918852a575d",
+    "sha256": "d70166023d100155147883d810d53a31d7e0bb35d180e6224665d918852a575d",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/scripts/run-tests.mjs",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "765de8ec91249c5278fac5d15c94d502f8f6827840194d4bfc091770f1a54d20",
+    "sha256": "765de8ec91249c5278fac5d15c94d502f8f6827840194d4bfc091770f1a54d20",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/scripts/verify-reoptimization.mjs",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "c576b84883235e341c8258b92c5e156f7bbe79e4ef8146b9cf8a0d7a0998901e",
+    "sha256": "c576b84883235e341c8258b92c5e156f7bbe79e4ef8146b9cf8a0d7a0998901e",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/scripts/verify-assistant-route.mjs",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "b01066ec1600a193332068351c6a2191840dcc4196b408544178c344067b2d6d",
+    "sha256": "b01066ec1600a193332068351c6a2191840dcc4196b408544178c344067b2d6d",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/scripts/verify-workspace-safety.mjs",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "66d3be4cf655be030cca41ca8921a01bdc54c277e303ab908913984b6b3c7652",
+    "sha256": "66d3be4cf655be030cca41ca8921a01bdc54c277e303ab908913984b6b3c7652",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/scripts/verify-optimizer.mjs",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "eacb02bd1e4be1d27f9a2513343c3b927d5e483f2f73f29f61af8d24d22a1478",
+    "sha256": "eacb02bd1e4be1d27f9a2513343c3b927d5e483f2f73f29f61af8d24d22a1478",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/scripts/build.mjs",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "c1b977fc4dee850a72eb14b5783ffc7ef0d1d54c56f0858b1e24d0dcc127d62d",
+    "sha256": "c1b977fc4dee850a72eb14b5783ffc7ef0d1d54c56f0858b1e24d0dcc127d62d",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/scripts/verify-pending-changes.mjs",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "3ee9a106271dac082fc694c7ac61e1c1cd7e5165c0cc77be3b406267ba3e180a",
+    "sha256": "3ee9a106271dac082fc694c7ac61e1c1cd7e5165c0cc77be3b406267ba3e180a",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/scripts/verify-faculty-profiles.ts",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "abd2544bc94fe5dec8ea4af03a8bd87bb1456a970121f4719ba00264d43fd5df",
+    "sha256": "abd2544bc94fe5dec8ea4af03a8bd87bb1456a970121f4719ba00264d43fd5df",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/scripts/serve.mjs",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "1fe623620a082ab56321129b969d6cda152b2d3341ee427e546080ef61fa35fa",
+    "sha256": "1fe623620a082ab56321129b969d6cda152b2d3341ee427e546080ef61fa35fa",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/scripts/verify-planner-domain.ts",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "5a5c0e43f106ebbe702c556fb6195a56c061e8f36b9f82b9a873516581d13c68",
+    "sha256": "5a5c0e43f106ebbe702c556fb6195a56c061e8f36b9f82b9a873516581d13c68",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/lib/planning-workspace.ts",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "1fa9d1e6226476d2f1bad1c3cd636704e67d8c6320b476dd64b30ae22b662fc8",
+    "sha256": "1fa9d1e6226476d2f1bad1c3cd636704e67d8c6320b476dd64b30ae22b662fc8",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/lib/history-data.ts",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "fc453b51f231c4f278d2ba71f6a718c6c42f54fa134458e4cf184e91bf696074",
+    "sha256": "fc453b51f231c4f278d2ba71f6a718c6c42f54fa134458e4cf184e91bf696074",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/lib/assistant-model.ts",
+    "source_label": "FacultyPlan completed December 6 handoff, reviewed final delta",
+    "source_sha256": "bc9ae980053e564c4b7ecf6ce9b4ce225969dc7db9876bc09879910cab89890f",
+    "sha256": "bc9ae980053e564c4b7ecf6ce9b4ce225969dc7db9876bc09879910cab89890f",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/lib/faculty-readiness.ts",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "63a15a17982a6cb1f926b6264bf6a708b1632737b894d87d2abf0c095006aafa",
+    "sha256": "63a15a17982a6cb1f926b6264bf6a708b1632737b894d87d2abf0c095006aafa",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/lib/pending-changes.ts",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "68c1fe73e094dfc72da0ebe857aca2634e560078a4b43140303f8635e483d668",
+    "sha256": "68c1fe73e094dfc72da0ebe857aca2634e560078a4b43140303f8635e483d668",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/lib/request-body.ts",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "7fc307e6b055f387afb0a5542a080ccb1f66f11108687e32fc7f1421494bdcb7",
+    "sha256": "7fc307e6b055f387afb0a5542a080ccb1f66f11108687e32fc7f1421494bdcb7",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/lib/faculty-profile-data.ts",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "955f16959f264e9f620decdbd2ba53d7034ddeec7be9d2d506891d15c3f999ea",
+    "sha256": "955f16959f264e9f620decdbd2ba53d7034ddeec7be9d2d506891d15c3f999ea",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/lib/planner-domain.ts",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "2994740377210d0f04451d06319f6fdb34df35b8c67cdf1b31537aeead5245d5",
+    "sha256": "2994740377210d0f04451d06319f6fdb34df35b8c67cdf1b31537aeead5245d5",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/lib/planning-server.ts",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "8a8c4bb30e719568cbf8cbf86d0966b303484c41ef141c3b163e1e3078aa7889",
+    "sha256": "8a8c4bb30e719568cbf8cbf86d0966b303484c41ef141c3b163e1e3078aa7889",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/lib/faculty-history.ts",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "3575ab551cc833fc6f754568f636608ecda1343ed5b4a0983f7fe368421f7c98",
+    "sha256": "3575ab551cc833fc6f754568f636608ecda1343ed5b4a0983f7fe368421f7c98",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/lib/server-data.ts",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "09eeb03b6ff65cfb59d87780201caf33a784a3ef1eca621e76d71dad47b70fc8",
+    "sha256": "09eeb03b6ff65cfb59d87780201caf33a784a3ef1eca621e76d71dad47b70fc8",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/lib/assistant-history.ts",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "96c2f127b738b620fa3e0607bbd565af40e163bdf1c4c69416a08d7e3479e703",
+    "sha256": "96c2f127b738b620fa3e0607bbd565af40e163bdf1c4c69416a08d7e3479e703",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/lib/assistant-history-server.ts",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "0d73a328e0cd0df19f25e0f69a1e6e8519c4b86201d98b6f214f9fa6fcb71756",
+    "sha256": "0d73a328e0cd0df19f25e0f69a1e6e8519c4b86201d98b6f214f9fa6fcb71756",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/lib/degree-plan-data.ts",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "608a918fc9b9e90d3b589ad0829aeec5198d7ba3c67cf5606782c42e474256f1",
+    "sha256": "608a918fc9b9e90d3b589ad0829aeec5198d7ba3c67cf5606782c42e474256f1",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/data/synthetic_raw.csv",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "ae18bfaf3deb9f6bed084d6984895299916232804269172575f369e90bb02063",
+    "sha256": "ae18bfaf3deb9f6bed084d6984895299916232804269172575f369e90bb02063",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/data/synthetic_clean.csv",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "a56493196a22163869ab21fd215fd4dcf43fbe535378cdbd8b1160f80681f448",
+    "sha256": "a56493196a22163869ab21fd215fd4dcf43fbe535378cdbd8b1160f80681f448",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/data/synthetic_preprocessed.csv",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "de42f8c33c257bc6a0b480fedc38eb5078975adcd05129dec60cd5db12cc4983",
+    "sha256": "de42f8c33c257bc6a0b480fedc38eb5078975adcd05129dec60cd5db12cc4983",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/web/core/faculty-profile-data.js",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "65b06ba75bdc6de228a48f96a4e269e34781b9040d3cc7e58784e8dfe6c4bf10",
+    "sha256": "65b06ba75bdc6de228a48f96a4e269e34781b9040d3cc7e58784e8dfe6c4bf10",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/web/core/request-body.js",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "d8484f1e25b8fe0486618e0ccdb4cc8df68879d095c30e16f542776c8c3fbb5e",
+    "sha256": "d8484f1e25b8fe0486618e0ccdb4cc8df68879d095c30e16f542776c8c3fbb5e",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/web/core/planner-domain.js",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "f54e9cfccbca6e16842464e7e3c14d38feae59ded4c4bcd1dc51438ff725bdc6",
+    "sha256": "f54e9cfccbca6e16842464e7e3c14d38feae59ded4c4bcd1dc51438ff725bdc6",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/web/core/pending-changes.js",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "66f9ecc7a78b6318180b9e5df33006553f24f9fd0493d84fd92a2ebe71183b39",
+    "sha256": "66f9ecc7a78b6318180b9e5df33006553f24f9fd0493d84fd92a2ebe71183b39",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/web/core/degree-plan-data.js",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "ed666f6abd7b0c88615a832abd791bd7d2828ec9080766cb6ab63b26684d6eb0",
+    "sha256": "ed666f6abd7b0c88615a832abd791bd7d2828ec9080766cb6ab63b26684d6eb0",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/web/core/faculty-history.js",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "0a4affa21bd21ec1cb54d2ba7039add433bb6fd43f824d7d339d15ed87ee46ef",
+    "sha256": "0a4affa21bd21ec1cb54d2ba7039add433bb6fd43f824d7d339d15ed87ee46ef",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/web/core/assistant-history.js",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "4766b1a04108610cb056d8243fbaf33b12e55a899d14659897153890c3ad3b44",
+    "sha256": "4766b1a04108610cb056d8243fbaf33b12e55a899d14659897153890c3ad3b44",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/web/core/planning-workspace.js",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "8a9e10a2d8173f34d70eef3c4094ea759ab8938f54b4c565c859ddf62fd1dd74",
+    "sha256": "8a9e10a2d8173f34d70eef3c4094ea759ab8938f54b4c565c859ddf62fd1dd74",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/web/core/history-data.js",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "2ca203fcf0dd6eae89a5d21ec34f380a7931849ccec78cdff8eaba90c81da390",
+    "sha256": "2ca203fcf0dd6eae89a5d21ec34f380a7931849ccec78cdff8eaba90c81da390",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/web/core/assistant-model.js",
+    "source_label": "FacultyPlan completed December 6 handoff, reviewed final delta",
+    "source_sha256": "ef9616953042f566646803e58034d11e6147bafffcf5e6c277d6d3453a8ce9a7",
+    "sha256": "ef9616953042f566646803e58034d11e6147bafffcf5e6c277d6d3453a8ce9a7",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/web/core/faculty-readiness.js",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "65ce972761ee96de76e1e4c04eabe8a26cdc94a55c063689d2bc93d187a859c9",
+    "sha256": "65ce972761ee96de76e1e4c04eabe8a26cdc94a55c063689d2bc93d187a859c9",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/app/api/assistant/route.ts",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "79d6279bc4b7b653e46d51705fff71eb473f1cbc402a0d1c74564c3b8267b0db",
+    "sha256": "79d6279bc4b7b653e46d51705fff71eb473f1cbc402a0d1c74564c3b8267b0db",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/app/api/planning/route.ts",
+    "source_label": "FacultyPlan tested source snapshot, December 6; final packaging handoff pending",
+    "source_sha256": "63f1dc9bb070dab02dedae32f4c0caa08c822c57b530bf964bc6b50a58d11517",
+    "sha256": "63f1dc9bb070dab02dedae32f4c0caa08c822c57b530bf964bc6b50a58d11517",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/.env.example",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "42eeaef18ef6168ede55fb86e8a284fa5d3625e3d68884b216693d749f776d1d",
+    "sha256": "42eeaef18ef6168ede55fb86e8a284fa5d3625e3d68884b216693d749f776d1d",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/.gitignore",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "903020893bac3e31314e753028b8307cd81c077b5b86a751b93b14c0aeabacf8",
+    "sha256": "903020893bac3e31314e753028b8307cd81c077b5b86a751b93b14c0aeabacf8",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/FN_Notebook_IbrahimHasan_Individual_ITAI2376.ipynb",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "3e2e9fcdf1fd2b92d7312c1fa92cd9784c6bdfb48daae23e6ce3b032c9371814",
+    "sha256": "fa735009027b08703209f567112fa46f95d1ea7d1b29a577649a28f4c7b35a27",
+    "transformation": "Notebook metadata and cell identifiers sanitized; code, execution counts and saved outputs retained."
+  },
+  {
+    "path": "deep_learning/module_13_agents/README.md",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "0b22085eed94ee1f5221530c5cb2b91ce63a8e52fb183abd29a0f49a41127147",
+    "sha256": "a2374105c9d22355293c6e7dd2a57d88362277ce05f5a9aba965065668badd28",
+    "transformation": "Public-copy metadata/path cleanup, portable documentation and/or provenance note. Numeric/image outputs and source code retained unless separately documented."
+  },
+  {
+    "path": "deep_learning/module_13_agents/SOURCES.txt",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "b6a8510093fe44b2ee2a34cd219690ecbca778368818a1518cc7e200851ce507",
+    "sha256": "b6a8510093fe44b2ee2a34cd219690ecbca778368818a1518cc7e200851ce507",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/architecture.txt",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "72260173a5a3a44905ee334f374eff9e163fa923bba2d720be012680718a2b3d",
+    "sha256": "72260173a5a3a44905ee334f374eff9e163fa923bba2d720be012680718a2b3d",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/data/exercises.json",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "b45b5eb8ec6952e46ad9fb877af8d2204840fb22c75de005b4544757bea663b9",
+    "sha256": "b45b5eb8ec6952e46ad9fb877af8d2204840fb22c75de005b4544757bea663b9",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/data/notes.json",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "e2aff8f332571d3f1666681003e03b5524daaf7a8e98347a32eac7a472083782",
+    "sha256": "e2aff8f332571d3f1666681003e03b5524daaf7a8e98347a32eac7a472083782",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/demo.py",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "2168b1614afa6051303173b7412ebf7bdf313935420c9ae5ad637b68ffcdf8d5",
+    "sha256": "2168b1614afa6051303173b7412ebf7bdf313935420c9ae5ad637b68ffcdf8d5",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/evaluate.py",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "d0f0430a21555eb7086c8208d8c9d91cec9fda4d600df8a87bce2ba859fb4a39",
+    "sha256": "d0f0430a21555eb7086c8208d8c9d91cec9fda4d600df8a87bce2ba859fb4a39",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/evaluate_assessment.py",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "9f96d77d23a521845c00f5c48bff968597a930d9afd421d8f04db704e649e332",
+    "sha256": "9f96d77d23a521845c00f5c48bff968597a930d9afd421d8f04db704e649e332",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/evidence/assessment_evaluation.json",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "4cf2c533ac919be85b9f0324af55690452653e45f2a6e6e52c21581b0b743dbe",
+    "sha256": "4cf2c533ac919be85b9f0324af55690452653e45f2a6e6e52c21581b0b743dbe",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/evidence/assessment_evaluation_summary.txt",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "c55db42c63e0f0a10bd8491fc47c5f68233a8146a12cfa15a25de41c124e6f22",
+    "sha256": "c55db42c63e0f0a10bd8491fc47c5f68233a8146a12cfa15a25de41c124e6f22",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/evidence/cli_smoke.json",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "1f0307dc051262f3dfabbe7ce2071b7daaecfee28b88f05ac9f42d19ae3c9976",
+    "sha256": "1f0307dc051262f3dfabbe7ce2071b7daaecfee28b88f05ac9f42d19ae3c9976",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/evidence/demo_trace.json",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "9a636c0f3469f7af1675a53ec06268063a672a6b9813f1a69cdc189717598fac",
+    "sha256": "9a636c0f3469f7af1675a53ec06268063a672a6b9813f1a69cdc189717598fac",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/evidence/demo_transcript.txt",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "222da028f9bb70e6e8119f7ba5b92e1f491545ad7339d80330e9e318ca238fbc",
+    "sha256": "222da028f9bb70e6e8119f7ba5b92e1f491545ad7339d80330e9e318ca238fbc",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/evidence/evaluation.json",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "9625136764d9b0bba180e27f866c5bb0ff55ec4a726d08d930736897a4777849",
+    "sha256": "9625136764d9b0bba180e27f866c5bb0ff55ec4a726d08d930736897a4777849",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/evidence/evaluation_summary.txt",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "66b6e4e47de3f274dee7bf1c7197339eb62b9f3a3ae8be7bc60462786bc7610b",
+    "sha256": "66b6e4e47de3f274dee7bf1c7197339eb62b9f3a3ae8be7bc60462786bc7610b",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/evidence/unit_tests.txt",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "cfca4f6a1f6dc701c89d76c1368466c1d707a0569a63afb11610e3d21a64cec6",
+    "sha256": "cfca4f6a1f6dc701c89d76c1368466c1d707a0569a63afb11610e3d21a64cec6",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/learning_companion/__init__.py",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "4b3089827f815463dd29549f6ce3d738f0f63346e75dfa8399fddbf18b991d6a",
+    "sha256": "4b3089827f815463dd29549f6ce3d738f0f63346e75dfa8399fddbf18b991d6a",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/learning_companion/__main__.py",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "5e5d9d34c78cd0bf14cbadbc0add60de7e906c0896ce78aec40b10023cc99a25",
+    "sha256": "5e5d9d34c78cd0bf14cbadbc0add60de7e906c0896ce78aec40b10023cc99a25",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/learning_companion/agent.py",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "5f41832a7434c8cd90df963aaf64fa4742e7afbb69db61bf370ee1054dfd51ed",
+    "sha256": "5f41832a7434c8cd90df963aaf64fa4742e7afbb69db61bf370ee1054dfd51ed",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/learning_companion/assessment.py",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "ccc4583001084b2df66efa2d9f9e16e59bcea4b1c6370aeaf6463e7f37d4a98a",
+    "sha256": "ccc4583001084b2df66efa2d9f9e16e59bcea4b1c6370aeaf6463e7f37d4a98a",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/learning_companion/memory.py",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "9e33c117cac23725d6333980d515f49b1406a61572dcb93940c03d8dfbd2b282",
+    "sha256": "9e33c117cac23725d6333980d515f49b1406a61572dcb93940c03d8dfbd2b282",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/learning_companion/tools.py",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "3dbc80888043f85db4d0bfeace06c9f12ec02a1a61b96983486d65a44ebe9c22",
+    "sha256": "3dbc80888043f85db4d0bfeace06c9f12ec02a1a61b96983486d65a44ebe9c22",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/requirements.txt",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "868bc4e0a2bc3c90227678c765619c86bad15c2fa033ceddf5e078a047c42563",
+    "sha256": "868bc4e0a2bc3c90227678c765619c86bad15c2fa033ceddf5e078a047c42563",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/tests/test_agent.py",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "29fc0ba4230f5f623f58c9ee5f5d223ce7c85e76a8ab82497b0b26c468819c0e",
+    "sha256": "29fc0ba4230f5f623f58c9ee5f5d223ce7c85e76a8ab82497b0b26c468819c0e",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/tests/test_assessment.py",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "5d33a7b25275518ed6646fddc1f85c74f8a27f2369be6cf0338c288080515ace",
+    "sha256": "5d33a7b25275518ed6646fddc1f85c74f8a27f2369be6cf0338c288080515ace",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/tests/test_boundaries.py",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "7ec9e48160ff35056513878670789fa92617a2a05d3b528853855b8e186ab192",
+    "sha256": "7ec9e48160ff35056513878670789fa92617a2a05d3b528853855b8e186ab192",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/FN_Proposal_IbrahimHasan_Individual_ITAI2376.pdf",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "4974a95d9d4ea7a1baeb364b88d96c4ee3778dff668faeb61a68c3f122d84086",
+    "sha256": "4974a95d9d4ea7a1baeb364b88d96c4ee3778dff668faeb61a68c3f122d84086",
+    "transformation": "none"
+  },
+  {
+    "path": "deep_learning/module_13_agents/FN_Report_IbrahimHasan_Individual_ITAI2376.pdf",
+    "source_label": "StudyPilot completed assessment-feature handoff, 2026-12-06",
+    "source_sha256": "cc8824625e8d678f3778a0ffc40e3319e2b33c55c351e8e01474cfb63a8609a2",
+    "sha256": "cc8824625e8d678f3778a0ffc40e3319e2b33c55c351e8e01474cfb63a8609a2",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/data/DATA_DICTIONARY.txt",
+    "source_label": "FacultyPlan completed December 6 handoff, reviewed final delta",
+    "source_sha256": "09e40917a4b476ebc845d6a86a2241844f6ade6e8a8e4875c04bb13da5e3b64e",
+    "sha256": "09e40917a4b476ebc845d6a86a2241844f6ade6e8a8e4875c04bb13da5e3b64e",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/results/assistant-final-log.txt",
+    "source_label": "FacultyPlan completed December 6 handoff, reviewed final delta",
+    "source_sha256": "d4ea5651a9e34610ac3190ecb1f24b44d52d58b046c3ab67dfdfa1a7df953fc4",
+    "sha256": "d4ea5651a9e34610ac3190ecb1f24b44d52d58b046c3ab67dfdfa1a7df953fc4",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/results/build-log.txt",
+    "source_label": "FacultyPlan completed December 6 handoff, reviewed final delta",
+    "source_sha256": "1e521d648af5dafa114baee70e0e13369ae12f6f87fe8e0ec67ea0da50a20402",
+    "sha256": "1e521d648af5dafa114baee70e0e13369ae12f6f87fe8e0ec67ea0da50a20402",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/results/review-demo-test-log.txt",
+    "source_label": "FacultyPlan completed December 6 handoff, reviewed final delta",
+    "source_sha256": "2a0e3bca4dc92504dc7596bfa88fb975dd3ab507e2cfae06d2e246086c742bab",
+    "sha256": "2a0e3bca4dc92504dc7596bfa88fb975dd3ab507e2cfae06d2e246086c742bab",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/results/synthetic_export_example.csv",
+    "source_label": "FacultyPlan completed December 6 handoff, reviewed final delta",
+    "source_sha256": "0455549d7621e46e4503fa1aa2e88b0d6ea82b4d84fc8cb4abab5dc221202004",
+    "sha256": "0455549d7621e46e4503fa1aa2e88b0d6ea82b4d84fc8cb4abab5dc221202004",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/tests/verify-review-demo.mjs",
+    "source_label": "FacultyPlan completed December 6 handoff, reviewed final delta",
+    "source_sha256": "e93d8aed620768658e9720dc14d4e03dc35874a2aa3b079c843cfd934820a26a",
+    "sha256": "e93d8aed620768658e9720dc14d4e03dc35874a2aa3b079c843cfd934820a26a",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/web/core/assistant-history-server.js",
+    "source_label": "FacultyPlan completed December 6 handoff, reviewed final delta",
+    "source_sha256": "80dcae9a38f45049a978d917d02ef57aaa70313463059bd2e1da3fa813b8ee63",
+    "sha256": "80dcae9a38f45049a978d917d02ef57aaa70313463059bd2e1da3fa813b8ee63",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/web/core/planning-server.js",
+    "source_label": "FacultyPlan completed December 6 handoff, reviewed final delta",
+    "source_sha256": "b88b636f12c4ee00bb3262a6886e7dafbbb9153eddd500f9f089bc2452507964",
+    "sha256": "b88b636f12c4ee00bb3262a6886e7dafbbb9153eddd500f9f089bc2452507964",
+    "transformation": "none"
+  },
+  {
+    "path": "capstone/facultyplan/web/core/server-data.js",
+    "source_label": "FacultyPlan completed December 6 handoff, reviewed final delta",
+    "source_sha256": "dbcdeeab106d45ec08c7d9882d163ae66763dec8d083e935e980e3d14ba034c9",
+    "sha256": "dbcdeeab106d45ec08c7d9882d163ae66763dec8d083e935e980e3d14ba034c9",
+    "transformation": "none"
+  }
+]

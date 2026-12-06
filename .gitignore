@@ -1,0 +1,33 @@
+# Data, credentials, environments and generated caches
+.env
+.env.*
+*.pem
+*.key
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+**/data/MNIST/
+**/dataset-resized/
+**/models/
+**/fraudguard_inputs/
+**/.review/
+**/workshop-chihuahua-vs-muffin/
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.sqlite*
+*.db
+
+# The final CV checkpoint is a deliberate reproducibility artifact.
+!computer_vision/final_waste_classifier/models/
+!computer_vision/final_waste_classifier/models/waste_classifier.pt
+
+# Small trained synthetic Capstone model used by the demo.
+!capstone/facultyplan/models/
+!capstone/facultyplan/models/review_risk.json
+
+# This example contains comments only; the agent needs no keys.
+!deep_learning/module_13_agents/.env.example

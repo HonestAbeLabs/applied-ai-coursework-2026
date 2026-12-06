@@ -1,0 +1,17 @@
+{
+  "repository_url": "https://github.com/HonestAbeLabs/applied-ai-coursework-2026",
+  "identity_confirmed_by": "main chat",
+  "created": true,
+  "content_uploaded": false,
+  "anonymous_access_verified": false,
+  "status": "Repository created by main chat; upload and anonymous-access verification pending",
+  "intended_branch": "main",
+  "course_folder_links": {
+    "computer_vision": "https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/computer_vision",
+    "deep_learning": "https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/deep_learning",
+    "robotics": "https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/robotics",
+    "capstone": "https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/capstone"
+  },
+  "course_link_status": "Prepared main-branch paths; not yet verified accessible",
+  "publication_actions_by_portfolio_chat": false
+}

@@ -1,0 +1,73 @@
+{
+  "computer_vision": {
+    "included_labs": [
+      "L03",
+      "L04",
+      "L05",
+      "L06",
+      "L08",
+      "L09",
+      "L10",
+      "L11"
+    ],
+    "final": "Local tested waste classifier included",
+    "other_coursework": "No verified L01, L02 or L07 notebook was selected from the inspected source packages. This is a selected portfolio, not a claim of every course activity.",
+    "known_evidence_gap": "L10 README documents missing cloud-export CSVs; historical local files were not relabeled as cloud outputs."
+  },
+  "deep_learning": {
+    "included_modules": [
+      "02 frameworks",
+      "03 network zoo",
+      "04 optimization",
+      "05 NLP",
+      "09 diffusion",
+      "13 agent"
+    ],
+    "gaps": [
+      "Arrival viewing remains unfulfilled",
+      "Agent narrated recording and student review pending"
+    ],
+    "agent_assessment": "20 original choice/numeric exercises; persistent scored history; prescribed performance-based difficulty/path updates. 46 unit tests, 40 grading fixtures, seven path checks; nine locally executed notebook cells.",
+    "agent_limits": "No free-text grading or validated mastery; public finite bank, fixed path rules, no LLM, no human learning outcomes.",
+    "diffusion_submission": "Submitted to Canvas by the main chat on December 6, 2026 at 2:27 p.m. Central; both required files appear in the verified receipt. Canvas marks this submission late. No Canvas action was performed by this portfolio chat."
+  },
+  "robotics": {
+    "included": "Courtesy Greeter software, tests, simulated outputs, hardware checklist",
+    "gaps": [
+      "Physical PiDog run and new demo pending",
+      "Lab 1 actual Pi 5 proof pending",
+      "Lab 2 calibration records/observations pending",
+      "Lab 7 authentic steps/reflection pending",
+      "Midterm individual actions need confirmation"
+    ],
+    "excluded_for_public_review": "Private video frames and correction documents"
+  },
+  "capstone": {
+    "included": "72-file completed FacultyPlan source package reconciled with prior public sanitation retained",
+    "checks": "Completed-source rebuild, eight original test scripts and compiled-core integration/CSV/model check passed",
+    "pending": "Repository upload/access verification, student review, live presentation and Q&A"
+  },
+  "publication": {
+    "repository_url": "https://github.com/HonestAbeLabs/applied-ai-coursework-2026",
+    "identity_confirmed_by": "main chat",
+    "created": true,
+    "content_uploaded": false,
+    "anonymous_access_verified": false,
+    "status": "Repository created by main chat; upload and anonymous-access verification pending",
+    "intended_branch": "main",
+    "course_folder_links": {
+      "computer_vision": "https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/computer_vision",
+      "deep_learning": "https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/deep_learning",
+      "robotics": "https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/robotics",
+      "capstone": "https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/capstone"
+    },
+    "course_link_status": "Prepared main-branch paths; not yet verified accessible",
+    "publication_actions_by_portfolio_chat": false
+  },
+  "supplementary_data_science": {
+    "project": "FraudGuard, ITAI 2377",
+    "execution": "Hosted Colab CPU, December 6, 2026: all 11 cells and 144 response-structure checks passed",
+    "submission": "Submitted to Canvas by the main chat on December 6, 2026 at 2:27 p.m. Central; the receipt contains all three required files. No Canvas action was performed by this portfolio chat.",
+    "scope": "Optional supplement; does not replace any of the four portfolio course requirements"
+  }
+}

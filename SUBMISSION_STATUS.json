@@ -1,0 +1,36 @@
+{
+  "scope": "Two underlying coursework submissions; portfolio assignments remain unsubmitted.",
+  "submissions": [
+    {
+      "project": "FraudGuard final",
+      "status": "Submitted to Canvas by the main chat",
+      "submitted_at": "2026-12-06T14:27:00-06:00",
+      "timezone": "America/Chicago",
+      "receipt_verified_by": "main chat",
+      "late": false,
+      "files": [
+        "FN_IbrahimHasan_ProjectSAM_ITAI2377.pdf",
+        "FraudGuard_Final.ipynb",
+        "FraudGuard_Supplementary_Evidence.zip"
+      ]
+    },
+    {
+      "project": "Diffusion midterm",
+      "status": "Submitted to Canvas by the main chat",
+      "submitted_at": "2026-12-06T14:27:00-06:00",
+      "timezone": "America/Chicago",
+      "receipt_verified_by": "main chat",
+      "late": true,
+      "files": [
+        "MD_Notebook_Ibrahim_Hasan_ITAI.ipynb",
+        "MD_Report_Ibrahim_Hasan_ITAI.pdf"
+      ]
+    }
+  ],
+  "actions_by_portfolio_chat": {
+    "canvas_submission": false,
+    "publication": false
+  },
+  "repository_url": "https://github.com/HonestAbeLabs/applied-ai-coursework-2026",
+  "repository_status": "Repository created by main chat; upload and anonymous-access verification pending"
+}
