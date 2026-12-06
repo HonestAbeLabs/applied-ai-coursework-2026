@@ -18,4 +18,4 @@ Simulation images and distances are synthetic. SunFounder robot APIs and example
 
 Lab 1 still needs readable actual Pi 5 evidence. Lab 2 needs calibration/assembly records and authentic observations. Lab 7 needs actual steps and reflection, with no unsupported autonomous-recovery claim. The retrospective midterm journal exists in the private review package, but its individual details need confirmation. Private video frames and correction documents are deliberately excluded from this public collection. Their existence does not establish that the new final project ran on hardware.
 
-Shared repository course path: [robotics](https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/robotics). The repository has been created; this main-branch folder awaits upload and anonymous-access verification.
+Shared repository course path: [robotics](https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/robotics). The course folder is included in the verified public base snapshot, anonymously cloned and hash-matched by the main chat on December 6, 2026.
