@@ -1,0 +1,37 @@
+[
+  {
+    "file": "cat_patch_grid.png",
+    "source_cell_index": 5,
+    "source_output_index": 0,
+    "sha256": "d42bb04799939d24b7d0e5ac15c144773f650143f31f055a589a83b24bee355b",
+    "original_source_cell_index": 6
+  },
+  {
+    "file": "sales_chart.png",
+    "source_cell_index": 13,
+    "source_output_index": 0,
+    "sha256": "24034f4853649113b9e15394fbffb888c4780a016cbe2fd663036062d2b35c36",
+    "original_source_cell_index": 22
+  },
+  {
+    "file": "audit_chart_a.png",
+    "source_cell_index": 23,
+    "source_output_index": 1,
+    "sha256": "095003b7709045bb554f4589a30ec451fc9792c0999b837040a7953a875badc1",
+    "original_source_cell_index": 32
+  },
+  {
+    "file": "audit_chart_b.png",
+    "source_cell_index": 23,
+    "source_output_index": 3,
+    "sha256": "2e657680b73c373d5bd203793b168ffa1772061fcf89e322912fe2b1c2e8fe19",
+    "original_source_cell_index": 32
+  },
+  {
+    "file": "audit_chart_c.png",
+    "source_cell_index": 23,
+    "source_output_index": 5,
+    "sha256": "50059b82e2e8076e4d192e2e2ed7a8b12e86b169800e33f6346318fa80ce854a",
+    "original_source_cell_index": 32
+  }
+]

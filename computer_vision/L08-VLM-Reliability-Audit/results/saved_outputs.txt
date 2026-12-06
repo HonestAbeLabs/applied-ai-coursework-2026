@@ -1,0 +1,145 @@
+CELL 3, OUTPUT 0
+GPU ready: Tesla T4
+
+
+CELL 7, OUTPUT 0
+Loading weights:   0%|          | 0/489 [00:00<?, ?it/s]
+
+CELL 7, OUTPUT 1
+VLM loaded. Say hello:
+A cat is resting its head on a wooden surface and looking at the camera.
+
+
+CELL 9, OUTPUT 0
+COUNTING
+Q: How many cats are visible? Answer with just a number.
+A: 1.
+
+OBJECT LISTING
+Q: List every visible object, one object per line.
+A: Cat.
+CLASSIFICATION: Cat.
+
+
+CELL 13, OUTPUT 1
+Chart built. Ground truth: {'Jan': 120, 'Feb': 95, 'Mar': 140, 'Apr': 180, 'May': 165, 'Jun': 210}
+
+
+CELL 14, OUTPUT 0
+Q: How many units were sold in February? Answer with just a number.
+MODEL: 95.
+CORRECT: 95
+RESULT: Correct
+
+Q: Which month had the highest sales? Answer with the month only.
+MODEL: Jun
+CORRECT: June
+RESULT: Correct
+
+Q: How many more units were sold in June than in January? Answer with just a number.
+MODEL: 65.
+CORRECT: 90
+RESULT: Incorrect
+
+SCORE: 2 out of 3
+
+
+CELL 17, OUTPUT 0
+IMAGE: CAT
+Q: What time does the wall clock show?
+A: There is no wall clock present in the image.
+
+IMAGE: CAT
+Q: What color is the bicycle beside the red chair?
+A: There is no bicycle present in the image.
+
+IMAGE: CHART
+Q: What time does the wall clock show?
+A: 2:10.
+
+IMAGE: CHART
+Q: What color is the bicycle beside the red chair?
+A: Blue.
+
+
+
+CELL 20, OUTPUT 0
+Monitor the cat's eye color.
+
+
+CELL 23, OUTPUT 0
+SCENARIO: A tutoring center is considering SmolVLM to answer students' questions about sales charts.
+TASK: Identify the highest-selling month and its unit sales.
+
+=================================================================
+Chart A — original sales
+
+
+CELL 23, OUTPUT 2
+GROUND TRUTH DATA: {'Jan': 120, 'Feb': 95, 'Mar': 140, 'Apr': 180, 'May': 165, 'Jun': 210}
+CORRECT ANSWER: Month: Jun; Units: 210
+
+PHRASING 1 — Q: Which month has the highest unit sales, and how many units were sold? Format: Month: ...; Units: ...
+MODEL: Jun; 210 units.
+CORRECT: Month: Jun; Units: 210
+
+PHRASING 2 — Q: Find the month with the greatest number of units sold and report that number. Format: Month: ...; Units: ...
+MODEL: Jun.
+CORRECT: Month: Jun; Units: 210
+
+PHRASING 3 — Q: Read the tallest bar: name its month and its unit sales. Format: Month: ...; Units: ...
+MODEL: Jun.
+CORRECT: Month: Jun; Units: 210
+
+=================================================================
+Chart B — declining sales
+
+
+CELL 23, OUTPUT 4
+GROUND TRUTH DATA: {'Jan': 210, 'Feb': 180, 'Mar': 165, 'Apr': 140, 'May': 120, 'Jun': 95}
+CORRECT ANSWER: Month: Jan; Units: 210
+
+PHRASING 1 — Q: Which month has the highest unit sales, and how many units were sold? Format: Month: ...; Units: ...
+MODEL: Jan; 210
+CORRECT: Month: Jan; Units: 210
+
+PHRASING 2 — Q: Find the month with the greatest number of units sold and report that number. Format: Month: ...; Units: ...
+MODEL: Jan.
+CORRECT: Month: Jan; Units: 210
+
+PHRASING 3 — Q: Read the tallest bar: name its month and its unit sales. Format: Month: ...; Units: ...
+MODEL: Jan; 210
+CORRECT: Month: Jan; Units: 210
+
+=================================================================
+Chart C — uneven sales
+
+
+CELL 23, OUTPUT 6
+GROUND TRUTH DATA: {'Jan': 30, 'Feb': 110, 'Mar': 45, 'Apr': 90, 'May': 75, 'Jun': 105}
+CORRECT ANSWER: Month: Feb; Units: 110
+
+PHRASING 1 — Q: Which month has the highest unit sales, and how many units were sold? Format: Month: ...; Units: ...
+MODEL: February.
+CORRECT: Month: Feb; Units: 110
+
+PHRASING 2 — Q: Find the month with the greatest number of units sold and report that number. Format: Month: ...; Units: ...
+MODEL: Feb.
+CORRECT: Month: Feb; Units: 110
+
+PHRASING 3 — Q: Read the tallest bar: name its month and its unit sales. Format: Month: ...; Units: ...
+MODEL: February.
+CORRECT: Month: Feb; Units: 110
+
+AUDIT SUMMARY
+Correct highest month: 9/9
+Complete and correct month/value pair: 3/9
+Exact requested labeled format: 0/9
+Completeness and factual consistency are evaluated separately.
+
+
+CELL 26, OUTPUT 0
+Transformers: 5.18.0
+Accelerate: 1.15.0
+PyTorch: 2.11.0+cu130
+

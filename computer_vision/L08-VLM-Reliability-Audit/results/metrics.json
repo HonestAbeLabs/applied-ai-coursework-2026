@@ -1,0 +1,13 @@
+{
+  "provenance": "Transcribed from saved source notebook outputs, cells 23, 26, and 32; not rerun.",
+  "chart_questions_correct": 2,
+  "chart_questions_total": 3,
+  "false_premise_tests_rejected": 2,
+  "false_premise_tests_total": 4,
+  "audit_responses": 9,
+  "audit_month_correct": 9,
+  "audit_month_and_value_correct": 3,
+  "audit_exact_labeled_format": 0,
+  "independent_audit_images": 3,
+  "prompts_per_image": 3
+}
