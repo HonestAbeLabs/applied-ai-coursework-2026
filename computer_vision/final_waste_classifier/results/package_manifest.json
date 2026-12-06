@@ -1,63 +1,51 @@
 {
   ".gitignore": {
-    "bytes": 120,
-    "sha256": "4e1d7ca45ceacf768c5007a92cb5ac522132d40da8a3b5376120c4a53c0d4008"
-  },
-  "AI_usage_log.md": {
-    "bytes": 2902,
-    "sha256": "2a3810cc83efb35eb4db7668da043e5aeb716c146c6f555a5bc879cb53e9d699"
+    "bytes": 320,
+    "sha256": "2fc18c65d9abf7318bbce6691b4a4171c3cad64d0a813a816bffcccb0a2ead6d"
   },
   "README.md": {
-    "bytes": 8419,
-    "sha256": "9abc60013ceb3ca4e6efcfff99de142d8138cc36a7ec7d677eeafdf8bdd0bdeb"
+    "bytes": 7933,
+    "sha256": "0aaf40b9b2f0f74b596dc85dc04fef092e77ac029ba46ef327f3ea3ef9724d6a"
   },
   "data/README.md": {
     "bytes": 1421,
     "sha256": "adc0d09d9515008810fd0844d8e92fc2b625f4069cb83432b4c1bcd7b5eda02b"
   },
   "deliverables/FP_Hasan_Ibrahim_ITAI1378.pdf": {
-    "bytes": 2325948,
-    "sha256": "eaddcc0df690859636e6f7bb2f711d934dfc6e323087b922693c143d6dbf15f5"
+    "bytes": 2311296,
+    "sha256": "084bfed1ad57fa8c2cfd1184b36c9ee1095ffaa12924c3f8bf44bc1b3b3c725a"
   },
   "deliverables/FP_Hasan_Ibrahim_ITAI1378.pptx": {
-    "bytes": 91775,
-    "sha256": "1abfc663f39c221be5af229cfba0fdbf1561cca92aa340b728224385158d9a94"
+    "bytes": 91291,
+    "sha256": "e84f2b139f7e0e76f8e97cb48b2c61cda2ead292e3fbd6ce2a61503f0e0ce334"
   },
   "deliverables/MD_Hasan_Ibrahim_ITAI1378.pdf": {
-    "bytes": 1482384,
-    "sha256": "425e5594f73b46d57c63a1d7b3736fa38a3d6e079c3351b08595f54a1bc6450c"
+    "bytes": 1461973,
+    "sha256": "454edfd24d76ffa6715faa04c0e853d4383b620b8f60f7748cd21d501f7e718f"
   },
   "deliverables/MD_Hasan_Ibrahim_ITAI1378.pptx": {
-    "bytes": 58584,
-    "sha256": "ab9cbd0b2904f4dcac78ed5dce4d130200f48cf60954390bacad7c9ca5c7f5d0"
+    "bytes": 58451,
+    "sha256": "b89cfb5ebf708354605bd9d1cdfad5050014e2140990d79ac4a20490ec03f2a3"
   },
-  "docs/AI_usage_log.md": {
-    "bytes": 2902,
-    "sha256": "2a3810cc83efb35eb4db7668da043e5aeb716c146c6f555a5bc879cb53e9d699"
-  },
-  "docs/DEMO_RECORDING_PLAN.md": {
-    "bytes": 2576,
-    "sha256": "f5f3a2b238e1aff59c5ce71639de5fd2bead84c9c368f613fb4fc83b6465ede1"
-  },
-  "docs/PRESENTATION_NOTES.md": {
-    "bytes": 3031,
-    "sha256": "8b9f37886c18114e6a688dc6bfa35aa8917f27f7e402bc9da6b51cc31e202741"
+  "docs/AI_ASSISTANCE.md": {
+    "bytes": 2357,
+    "sha256": "f3eb3ca5221a7b92caaeec2d68155c3b0f53f42686e6889bc6ed8298c2f0a1f3"
   },
   "docs/PROVENANCE.md": {
-    "bytes": 2855,
-    "sha256": "35d76462cb91034f370822401dc026ab131cd066001bf445d5f29e446cf28386"
+    "bytes": 1759,
+    "sha256": "2f18bb4851d2a81aade44a5469983839f0108b3e660dc4bbe76c7c526e2467b3"
   },
   "docs/licenses/TrashNet-MIT.txt": {
     "bytes": 1067,
     "sha256": "e33347ae1589c1c7d7de5cf2e433e6c8060256273c7287a29d7c6e1e45c466f1"
   },
   "docs/presentation.pdf": {
-    "bytes": 2325948,
-    "sha256": "eaddcc0df690859636e6f7bb2f711d934dfc6e323087b922693c143d6dbf15f5"
+    "bytes": 2311296,
+    "sha256": "084bfed1ad57fa8c2cfd1184b36c9ee1095ffaa12924c3f8bf44bc1b3b3c725a"
   },
   "docs/proposal.pdf": {
-    "bytes": 1482384,
-    "sha256": "425e5594f73b46d57c63a1d7b3736fa38a3d6e079c3351b08595f54a1bc6450c"
+    "bytes": 1461973,
+    "sha256": "454edfd24d76ffa6715faa04c0e853d4383b620b8f60f7748cd21d501f7e718f"
   },
   "models/waste_classifier.pt": {
     "bytes": 4144559,
@@ -79,10 +67,6 @@
     "bytes": 146704,
     "sha256": "1becf6b7e76f2311cc2b2327a07ecde146131e8498937998d2702d39559c476a"
   },
-  "results/browser_verification.json": {
-    "bytes": 212,
-    "sha256": "250556d7c6027f9ab0d597223ee4d6cb83c7889b7d0748092695bb4d452e5574"
-  },
   "results/cli_example.json": {
     "bytes": 523,
     "sha256": "cc7c73f7e397238fdc5385b8378b191a27d7b71d6cacfa7b2d90dbccd1d564b3"
@@ -94,10 +78,6 @@
   "results/data_audit.json": {
     "bytes": 1925,
     "sha256": "3ef3174826b92c4e232b69996f4af490dc8f4d6eaf5a7463d56d9872925aea68"
-  },
-  "results/deck_verification.json": {
-    "bytes": 2119,
-    "sha256": "6215919a28ff639fc2bf21991a49f43fcf67122843e1838a05bde310fdf3cf77"
   },
   "results/demo_examples.json": {
     "bytes": 750,
@@ -134,10 +114,6 @@
   "results/metrics.json": {
     "bytes": 21837,
     "sha256": "a79a447dfa51971ce7fa97b1d06db8ebbd88692678642640c681df4f9ddd72f9"
-  },
-  "results/package_smoke_verification.json": {
-    "bytes": 214,
-    "sha256": "00c12b6e5fa9c1e2c9b6a411b3ff6a8d0d7bf56d56a3effe3b314dd5871ade06"
   },
   "results/per_class_metrics.csv": {
     "bytes": 414,
