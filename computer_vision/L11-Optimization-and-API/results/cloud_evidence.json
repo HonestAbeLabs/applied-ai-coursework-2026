@@ -1,0 +1,43 @@
+{
+  "run": "Actual clean Colab CPU run, 2026-11-15 America/Chicago",
+  "benchmark_raw": "Actual cloud timing arrays and configuration export.",
+  "derived_csvs": "lab_record_derived.csv and quality_per_image_derived.csv are derived from the saved cloud results, not original runtime CSV downloads.",
+  "pass_checks": [
+    "PASS valid image returns 200",
+    "PASS response has the expected model_version",
+    "PASS response has a detections list",
+    "PASS bad image returns 400",
+    "PASS error has a detail message",
+    "PASS empty upload returns 400",
+    "PASS candidate active",
+    "PASS config_id is the baseline",
+    "PASS imgsz is 640",
+    "PASS same detection count as before",
+    "PASS full detections restored",
+    "PASS benchmark coverage and evidence exported"
+  ],
+  "model": {
+    "model_version": "yolov8n-f59b3d833e2f",
+    "weight_sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch_threads": 1
+  },
+  "metrics": {
+    "baseline_ms": {
+      "median_ms": 226.37725350000437,
+      "p95_ms": 380.5908613000326,
+      "count": 104
+    },
+    "candidate_ms": {
+      "median_ms": 61.27208899999914,
+      "p95_ms": 98.80549634993372,
+      "count": 104
+    }
+  },
+  "quality_rows": 8,
+  "reference_objects": 30,
+  "notebook_sha256": "d57fa0fd1c4d65a0852819f4570ab00289b3dde85923ff1cb4ac31748c9a9110",
+  "notebook": "Exact finalized canonical notebook; code and outputs equal raw saved Colab notebook.",
+  "retrieval": "Saved Drive notebook retrieved through the Drive connector; final narrative reconciled to cloud results.",
+  "experiments_rerun_for_portfolio": false
+}

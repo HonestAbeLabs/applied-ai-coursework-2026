@@ -1,0 +1,14 @@
+[
+  {
+    "file": "timing_comparison.png",
+    "source_cell_index": 9,
+    "source_output_index": 1,
+    "sha256": "78f11b36dee04bb8fd076ae9f65e0f1b1587654e5963d468ec40c0c07c096480"
+  },
+  {
+    "file": "detection_comparison.png",
+    "source_cell_index": 15,
+    "source_output_index": 0,
+    "sha256": "b4340d2d0dfca59a2f5a95aec499bad2c38702fcaa7b09f0aaeba0a48edf9797"
+  }
+]
