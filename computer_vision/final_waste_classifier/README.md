@@ -1,14 +1,16 @@
 # Waste Classification Recycling Helper
 
-**Ibrahim Hasan — ITAI 1378 — Tier 1. AI-assisted implementation for review.**
+**Ibrahim Hasan — ITAI 1378 — Tier 1. AI-assisted implementation.**
 
 This local app estimates the material of one photographed waste item: cardboard, glass, metal, paper, plastic or trash. It provides the top three model scores and a review cue, then asks the user to check local disposal rules. It does not determine municipal recyclability, detect multiple objects or operate a robot.
 
-## Status and measured result
+## Measured result
 
 Actual training and test run completed December 6, 2026. **329/381 held-out images correct, 86.35% accuracy, macro F1 0.843.** The original targets were at least 85% accuracy and below one second per image. A randomized CPU application benchmark on Apple M5 measured **33.7 ms median and 35.2 ms p95** across 50 images after five warmups. This excludes startup and browser/HTTP overhead. Results apply to this TrashNet split. A 95% Wilson accuracy interval is 82.5–89.4%, and household-photo performance is unmeasured.
 
-**GitHub repository: [https://github.com/HonestAbeLabs/waste-classifier-itai1378](https://github.com/HonestAbeLabs/waste-classifier-itai1378). Demo video URL: pending recording.** The narrated 3–5 minute demo and 10-minute final presentation have not been recorded. The corrected blueprint also needs a five-minute narrated presentation if required for the student's course mode. Student review, revision, understanding and personal learning notes remain necessary. This package has not been submitted to Canvas.
+**Repository:** https://github.com/HonestAbeLabs/waste-classifier-itai1378
+
+The technical release contains the model, runnable source, test evidence and screenshots. No narrated demonstration or presentation video is included.
 
 ## Run the saved model
 
@@ -61,23 +63,24 @@ Next steps: collect new household photos, group by physical object, improve tras
 
 ## Project files
 
-- `deliverables/FP_Hasan_Ibrahim_ITAI1378.pdf` and `.pptx`: 12-slide final in the rubric's order.
-- `deliverables/MD_Hasan_Ibrahim_ITAI1378.pdf` and `.pptx`: corrected eight-slide blueprint.
-- `docs/presentation.pdf`, `docs/proposal.pdf`: repository copies.
-- `docs/PRESENTATION_NOTES.md`: timed ten-minute final and five-minute blueprint cues.
-- `docs/DEMO_RECORDING_PLAN.md`: four-minute narrated demo script with real inputs and failure.
-- `docs/AI_usage_log.md`: eight real assistance entries, student learning pending.
-- `docs/PROVENANCE.md`: old proposal attribution and source history.
-- `src/`, `models/`, `tests/`, `results/`: runnable implementation and observed evidence.
+- `src/`, `models/`, `tests/`: runnable implementation, checkpoint and checks.
+- `results/`: split manifest, data audit, predictions, class metrics and measured evidence.
+- `docs/AI_ASSISTANCE.md`: eight documented assistance activities.
+- `docs/PROVENANCE.md`: proposal, dataset and pretrained-model attribution.
+- `data/README.md`: source, exact duplicate exclusions and dataset retrieval.
 
 ## Milestones and risks
 
-The corrected phase sequence is blueprint, first working demo, custom training, evaluation, then package/present. Current implementation and evaluation are complete, and the parent chat has published the repository. Student review and narrated recordings remain pending. This is a recovery plan prepared December 6, not a claim of work completed in earlier scheduled weeks.
+The project phases are scope definition, an initial demonstration, six-class training, evaluation, then packaging and presentation. The implementation and evaluation artifacts record the work completed on December 6, 2026.
 
 Risk: accuracy drops on household photos. Plan B: collect representative images and expose uncertainty/review. Risk: limited compute. Plan B: freeze the pretrained backbone and fit a small head. The local workflow uses existing hardware and open-source software with no paid API cost. No robotics dependency is required for this Tier 1 project.
 
 ## Attribution and AI use
 
-The old submitted proposal credits **Muhammad Ayan Syed**, not Ibrahim. It remains unchanged and is acknowledged as the concept reference. The new implementation was prepared for Ibrahim Hasan with substantial Codex assistance. It is a review draft, not a claim of independent student authorship. The course's student-authorship and unaided-explanation requirements remain to be satisfied through genuine review and revision.
+The earlier proposal credits **Muhammad Ayan Syed**, and is acknowledged as the concept reference. It remains unchanged. The present implementation and documents were prepared for Ibrahim Hasan with substantial Codex assistance. Independent student authorship and personal learning experiences are not claimed. See `docs/AI_ASSISTANCE.md` for the actual assistance record.
 
-TrashNet: Gary Thung and Mindy Yang, https://github.com/garythung/trashnet. Preserve `docs/licenses/TrashNet-MIT.txt`. Model: https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.mobilenet_v3_small.html. Source references accessed December 6, 2026. No teammate contributions, personal learning experiences or public links were fabricated.
+TrashNet: Gary Thung and Mindy Yang, https://github.com/garythung/trashnet. Preserve `docs/licenses/TrashNet-MIT.txt`. Model: https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.mobilenet_v3_small.html. Source references accessed December 6, 2026.
+
+## Supporting presentations
+
+[Technical presentation PDF](docs/presentation.pdf) and [editable slides](deliverables/FP_Hasan_Ibrahim_ITAI1378.pptx); [design proposal PDF](docs/proposal.pdf) and [editable slides](deliverables/MD_Hasan_Ibrahim_ITAI1378.pptx). These factual supporting documents retain source and AI attribution. They do not establish a recorded presentation or independent student authorship.

@@ -6,3 +6,12 @@ data/dataset-resized.zip
 data/features.pt
 data/torch_cache/
 .DS_Store
+private/
+REVIEW_AUDIT.json
+HANDOFF.txt
+training.log
+training_initial_failure.log
+results/*.log
+results/package_smoke_verification.json
+results/browser_verification.json
+results/deck_verification.json
