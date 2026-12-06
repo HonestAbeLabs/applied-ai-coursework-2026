@@ -4,64 +4,60 @@
     "sha256": "4e1d7ca45ceacf768c5007a92cb5ac522132d40da8a3b5376120c4a53c0d4008"
   },
   "AI_usage_log.md": {
-    "bytes": 2735,
-    "sha256": "892bbc1de1c5f42d97a9672042018ae63fe8bb43ba736ba5846e0bf2fc069489"
-  },
-  "HANDOFF.txt": {
-    "bytes": 5044,
-    "sha256": "17469d150169a630336c06c4958157a762d8476951ed29782d32cd80af5caf2b"
+    "bytes": 2902,
+    "sha256": "2a3810cc83efb35eb4db7668da043e5aeb716c146c6f555a5bc879cb53e9d699"
   },
   "README.md": {
-    "bytes": 8387,
-    "sha256": "ce54c2225d948f6e9d57fef0913784ed841a55614907eec7b153595cd1e3d9df"
+    "bytes": 8419,
+    "sha256": "9abc60013ceb3ca4e6efcfff99de142d8138cc36a7ec7d677eeafdf8bdd0bdeb"
   },
   "data/README.md": {
     "bytes": 1421,
     "sha256": "adc0d09d9515008810fd0844d8e92fc2b625f4069cb83432b4c1bcd7b5eda02b"
   },
   "deliverables/FP_Hasan_Ibrahim_ITAI1378.pdf": {
-    "bytes": 2324549,
-    "sha256": "2204ef54877b2f1ec1a9c51fb8547ed99274f5e7279d89503e285dab781892b1"
+    "bytes": 2325948,
+    "sha256": "eaddcc0df690859636e6f7bb2f711d934dfc6e323087b922693c143d6dbf15f5"
   },
   "deliverables/FP_Hasan_Ibrahim_ITAI1378.pptx": {
-    "bytes": 91407,
-    "sha256": "82a1e85bb27b590d4ba2ae5c8f48dc9fe718f12c5b057cd91db918471c95c511"
+    "bytes": 91775,
+    "sha256": "1abfc663f39c221be5af229cfba0fdbf1561cca92aa340b728224385158d9a94"
   },
   "deliverables/MD_Hasan_Ibrahim_ITAI1378.pdf": {
-    "bytes": 1467725,
-    "sha256": "698fbd952b00d07a03aa69be54e8c15e1e8172e941bf99e98139a8ff040f4dd2"
+    "bytes": 1482384,
+    "sha256": "425e5594f73b46d57c63a1d7b3736fa38a3d6e079c3351b08595f54a1bc6450c"
   },
   "deliverables/MD_Hasan_Ibrahim_ITAI1378.pptx": {
-    "bytes": 58060,
-    "sha256": "bcf8584fd410475d4f829140b70a6ba8e0638e97e1029750601e7255d509d345"
+    "bytes": 58584,
+    "sha256": "ab9cbd0b2904f4dcac78ed5dce4d130200f48cf60954390bacad7c9ca5c7f5d0"
   },
   "docs/AI_usage_log.md": {
-    "bytes": 2735,
-    "sha256": "892bbc1de1c5f42d97a9672042018ae63fe8bb43ba736ba5846e0bf2fc069489"
+    "bytes": 2902,
+    "sha256": "2a3810cc83efb35eb4db7668da043e5aeb716c146c6f555a5bc879cb53e9d699"
   },
   "docs/DEMO_RECORDING_PLAN.md": {
-    "bytes": 2377,
-    "sha256": "6a87cdc6f0ddf03601413787d9a2cb4a8c480d946fb86672dd7b9f3698152fc1"
+    "bytes": 2576,
+    "sha256": "f5f3a2b238e1aff59c5ce71639de5fd2bead84c9c368f613fb4fc83b6465ede1"
   },
   "docs/PRESENTATION_NOTES.md": {
-    "bytes": 2856,
-    "sha256": "d9b81bd8d80f97399e68104d62b34e3ec4b8d42f1db037d099a089846a93cd30"
+    "bytes": 3031,
+    "sha256": "8b9f37886c18114e6a688dc6bfa35aa8917f27f7e402bc9da6b51cc31e202741"
   },
   "docs/PROVENANCE.md": {
-    "bytes": 2465,
-    "sha256": "756a6db896812d35c0a251ad4a8cfa61d210b86f8ee1f1a3f7b9437df8d9752f"
+    "bytes": 2855,
+    "sha256": "35d76462cb91034f370822401dc026ab131cd066001bf445d5f29e446cf28386"
   },
   "docs/licenses/TrashNet-MIT.txt": {
     "bytes": 1067,
     "sha256": "e33347ae1589c1c7d7de5cf2e433e6c8060256273c7287a29d7c6e1e45c466f1"
   },
   "docs/presentation.pdf": {
-    "bytes": 2324549,
-    "sha256": "2204ef54877b2f1ec1a9c51fb8547ed99274f5e7279d89503e285dab781892b1"
+    "bytes": 2325948,
+    "sha256": "eaddcc0df690859636e6f7bb2f711d934dfc6e323087b922693c143d6dbf15f5"
   },
   "docs/proposal.pdf": {
-    "bytes": 1467725,
-    "sha256": "698fbd952b00d07a03aa69be54e8c15e1e8172e941bf99e98139a8ff040f4dd2"
+    "bytes": 1482384,
+    "sha256": "425e5594f73b46d57c63a1d7b3736fa38a3d6e079c3351b08595f54a1bc6450c"
   },
   "models/waste_classifier.pt": {
     "bytes": 4144559,
@@ -82,10 +78,6 @@
   "results/app_success.png": {
     "bytes": 146704,
     "sha256": "1becf6b7e76f2311cc2b2327a07ecde146131e8498937998d2702d39559c476a"
-  },
-  "results/benchmark.log": {
-    "bytes": 351,
-    "sha256": "2434a80a561fb2841db8c503efdae87c3427e636b31b7d4f7bd79f0a10f9c239"
   },
   "results/browser_verification.json": {
     "bytes": 212,
@@ -163,10 +155,6 @@
     "bytes": 4776,
     "sha256": "ee265b4ed511db6fa5b051bbe9708a9363e7bd2e79cf00a8bc84bd65363d0e41"
   },
-  "results/verification.log": {
-    "bytes": 5038,
-    "sha256": "a2e0a20718d27416eb61b6b4fc9260119bf13d7eb52def5b6fd104b9d20329fe"
-  },
   "src/app.py": {
     "bytes": 4326,
     "sha256": "62c1d508a88fdc1ab0acc091e800bee6df0e695fd714d2e2319bc83775690642"
@@ -186,13 +174,5 @@
   "tests/verify_pipeline.py": {
     "bytes": 2739,
     "sha256": "b33711bace10b8ee9cf323eba170e679eaa29748ce427d69f5f69811b83af7e3"
-  },
-  "training.log": {
-    "bytes": 756,
-    "sha256": "8633ccc3bf3e08ab860d0a17b26a60179b069a3b4387593d0158b6f06f5c64af"
-  },
-  "training_initial_failure.log": {
-    "bytes": 279,
-    "sha256": "bd81996e63b55340691520b5e1a77cdf3fe431cff95c275e0a76a28a70dcf33d"
   }
 }
