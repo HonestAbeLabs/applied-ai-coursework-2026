@@ -1,0 +1,32 @@
+{
+  "clip": "https://github.com/intel-iot-devkit/sample-videos/raw/master/worker-zone-detection.mp4 (28 s to 58 s)",
+  "capture_fps": 59.94,
+  "analysis_fps": 9.99,
+  "detector": "yolov8n.pt",
+  "classes": [
+    "person"
+  ],
+  "ultralytics_version": "8.4.211",
+  "tracker": "ByteTrack",
+  "baseline_settings": {
+    "tracker_type": "bytetrack",
+    "track_high_thresh": 0.25,
+    "track_low_thresh": 0.1,
+    "new_track_thresh": 0.25,
+    "track_buffer": 30,
+    "match_thresh": 0.8,
+    "fuse_score": true
+  },
+  "one_change": {
+    "match_thresh": [
+      0.8,
+      0.5
+    ]
+  },
+  "median_ms_per_frame": {
+    "baseline": 114,
+    "changed": 116
+  },
+  "what_changed_in_the_results": "Changing only match_thresh to 0.5 produced 14 IDs versus 4 baseline IDs. Short tracks: 8 versus 0. Zone IDs: 4 versus 4. These are track counts, not counts of people.",
+  "limits_of_this_test": "One public camera clip, 28\u201358 seconds, person-only pretrained detector and no annotated ground truth. Track count is not accuracy; static snapshots cannot prove ID continuity. Dwell is sampled box-foot occupancy, not verified worker attendance. Colab CPU timings are hardware-dependent and exclude decoding and thumbnail creation."
+}
