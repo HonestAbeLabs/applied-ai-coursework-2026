@@ -14,22 +14,6 @@
     "training",
     "display"
   ],
-  "evidence_basis": "Downloaded executed notebook and matching saved results; hosted execution confirmed by coordinating chat.",
-  "canvas_submission": "Submitted to Canvas by the main chat on December 6, 2026 at 2:27 p.m. Central; the receipt contains all three required files. No Canvas action was performed by this portfolio chat.",
-  "portfolio_publication": "VERIFIED PUBLIC: main-chat anonymous HTTPS clone and exact SHA-256 equality for the 357-file base snapshot at the recorded commit. Later document revisions are outside that historical snapshot.",
-  "submission_status": {
-    "project": "FraudGuard final",
-    "status": "Submitted to Canvas by the main chat",
-    "submitted_at": "2026-12-06T14:27:00-06:00",
-    "timezone": "America/Chicago",
-    "receipt_verified_by": "main chat",
-    "late": false,
-    "files": [
-      "FN_IbrahimHasan_ProjectSAM_ITAI2377.pdf",
-      "FraudGuard_Final.ipynb",
-      "FraudGuard_Supplementary_Evidence.zip"
-    ]
-  },
-  "portfolio_repository_url": "https://github.com/HonestAbeLabs/applied-ai-coursework-2026",
-  "verified_publication_commit": "420cb4060305aa90dee089e66b2da2ca535d9f08"
+  "evidence_basis": "Downloaded executed hosted notebook and matching saved results. Editorial document corrections preserve the recorded measurements.",
+  "portfolio_repository_url": "https://github.com/HonestAbeLabs/applied-ai-coursework-2026"
 }
