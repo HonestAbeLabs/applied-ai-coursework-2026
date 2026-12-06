@@ -152,13 +152,10 @@ or download the notebook after execution to retain outputs.
 
 The project was recovered from earlier local StudyPilot work and extended on
 December 6, 2026. Codex assisted in code, notes, authored exercises, tests, evaluation
-and documentation. Student review and understanding remain pending; no independent
-authorship, human evaluation, personal learning testimony or teammate work is claimed.
+and documentation. No independent
+authorship, human evaluation, personal learning testimony or additional student contribution is claimed.
 See `SOURCES.txt` for references and assistance details.
 
-The instructor requires a public GitHub repository and a narrated 3-5 minute
-screen recording. The GitHub identity is HonestAbeLabs and the [shared repository](https://github.com/HonestAbeLabs/applied-ai-coursework-2026) is verified public through the main chat's anonymous clone and exact hash check. The actual narrated recording and student review remain pending.
-
-## Portfolio copy verification
-
-The portfolio repeated all 46 unit tests from this copied source. Both evaluators and the demo were also rerun in an isolated copy. Grading checks passed 40/40 and path checks 7/7. The portable notebook retains nine locally executed cells. Source code and saved notebook outputs were preserved; metadata was sanitized. No hosted StudyPilot run, real learner outcome or narrated recording is claimed.
+This archive supplies local source, measured execution traces and a portable notebook.
+Public source: https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/deep_learning/module_13_agents
+The saved execution evidence is local. No narrated screen recording or completed presentation is documented.

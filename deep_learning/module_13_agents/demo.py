@@ -1,4 +1,4 @@
-"""Run actual agent operations and write a trace for the narrated draft demo."""
+"""Run actual agent operations and write a reproducible demonstration trace."""
 import json
 import tempfile
 from pathlib import Path

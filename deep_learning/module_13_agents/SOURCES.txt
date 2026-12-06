@@ -38,17 +38,17 @@ the notebook's game-based Q-learning. Course files are not redistributed here.
 
 AI ASSISTANCE DISCLOSURE
 Codex assisted with implementation, tests, authored study-note paraphrases, evaluation
-execution, documentation, report/proposal drafts and demonstration materials. The
-student has not yet approved or demonstrated understanding of these drafts. No
-student testimony, human study data, teammate work or model-generated answers are
-invented. Synthetic feedback is explicitly labeled in code and evidence.
+execution, documentation, proposal/report text and demonstration materials. No
+student testimony, human study data or additional student contributions are claimed. Synthetic feedback is explicitly labeled in code and evidence.
 
 RECOVERY PROVENANCE
 Recovered existing StudyPilot work from the local Deep Learning CAPSTONE folder.
 Re-executed tests/evaluation on December 6, 2026; added strict schema/feedback
 checks, measured uniform/oracle comparisons, best-action permutation tests and an
 embedded-source notebook. Original course PDFs/notebook are excluded from source ZIP.
-No new external service, paid API, publication or Canvas submission was used.
+The implementation and evaluation use no external service, paid API or model download.
+The executed evidence is local. Public source: https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/deep_learning/module_13_agents
+No narrated recording is documented.
 The course notebook calls gym.make("TicTacToe-v0") without including a custom
 environment registration; it also uses the older four-value step API. It was
 inspected as a conceptual Q-learning example, not executed or asserted runnable.
