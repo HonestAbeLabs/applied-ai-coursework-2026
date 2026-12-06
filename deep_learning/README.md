@@ -11,4 +11,4 @@
 
 The diffusion section supersedes the earlier independent reference draft. Its validation split contains 12,000 images. Do not mix its measurements with older 2,000- or 5,000-image versions. Conceptual modules do not claim model training. Individual project notes preserve unresolved review requirements.
 
-Shared repository course path: [deep_learning](https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/deep_learning). The repository has been created; this main-branch folder awaits upload and anonymous-access verification.
+Shared repository course path: [deep_learning](https://github.com/HonestAbeLabs/applied-ai-coursework-2026/tree/main/deep_learning). The course folder is included in the verified public base snapshot, anonymously cloned and hash-matched by the main chat on December 6, 2026.
