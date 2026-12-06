@@ -1,0 +1,18 @@
+{
+  "run": "Actual clean Colab CPU run, 2026-11-15 America/Chicago",
+  "raw_runtime_files": [
+    "basic_log.json",
+    "memory_log.json",
+    "zone_log.json",
+    "cup_log.json",
+    "react_trace.json",
+    "summary.json",
+    "source_manifest.json"
+  ],
+  "cup_log": "Exact [] file obtained from the Colab editor; earlier missing-file note is superseded.",
+  "zone_alerts_first_20_seconds": 12,
+  "notebook_sha256": "fb426765e3bb4f1cd51ad8eeb6a8a60cd1a99f3bdf6de4a5b10de94d5adec496",
+  "notebook": "Exact finalized canonical notebook; code and outputs equal raw saved Colab notebook.",
+  "retrieval": "Saved Drive notebook retrieved through the Drive connector; final narrative reconciled to cloud results.",
+  "experiments_rerun_for_portfolio": false
+}

@@ -1,0 +1,728 @@
+[
+  {
+    "time_s": 7.5,
+    "plan": "Check frame 450 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.14",
+    "decision": "IGNORE"
+  },
+  {
+    "time_s": 7.5,
+    "plan": "Check frame 450 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.12",
+    "decision": "IGNORE"
+  },
+  {
+    "time_s": 9.0,
+    "plan": "Check frame 540 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.86",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 9.5,
+    "plan": "Check frame 570 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.88",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 10.0,
+    "plan": "Check frame 600 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.88",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 10.5,
+    "plan": "Check frame 630 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.88",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 11.0,
+    "plan": "Check frame 660 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.90",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 11.5,
+    "plan": "Check frame 690 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.87",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 11.5,
+    "plan": "Check frame 690 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.56",
+    "decision": "HUMAN_REVIEW"
+  },
+  {
+    "time_s": 12.0,
+    "plan": "Check frame 720 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.92",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 12.0,
+    "plan": "Check frame 720 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.77",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 12.5,
+    "plan": "Check frame 750 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.91",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 12.5,
+    "plan": "Check frame 750 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.90",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 13.0,
+    "plan": "Check frame 780 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.91",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 13.0,
+    "plan": "Check frame 780 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.89",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 13.5,
+    "plan": "Check frame 810 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.90",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 13.5,
+    "plan": "Check frame 810 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.86",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 14.0,
+    "plan": "Check frame 840 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.93",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 14.0,
+    "plan": "Check frame 840 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.87",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 14.5,
+    "plan": "Check frame 870 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.91",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 14.5,
+    "plan": "Check frame 870 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.88",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 15.0,
+    "plan": "Check frame 900 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.89",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 15.0,
+    "plan": "Check frame 900 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.89",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 15.5,
+    "plan": "Check frame 930 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.88",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 15.5,
+    "plan": "Check frame 930 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.88",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 16.0,
+    "plan": "Check frame 960 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.89",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 16.0,
+    "plan": "Check frame 960 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.87",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 16.5,
+    "plan": "Check frame 990 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.85",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 16.5,
+    "plan": "Check frame 990 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.81",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 16.5,
+    "plan": "Check frame 990 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.73",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 17.0,
+    "plan": "Check frame 1020 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.89",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 17.0,
+    "plan": "Check frame 1020 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.89",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 17.0,
+    "plan": "Check frame 1020 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.73",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 17.5,
+    "plan": "Check frame 1050 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.90",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 17.5,
+    "plan": "Check frame 1050 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.87",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 17.5,
+    "plan": "Check frame 1050 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.41",
+    "decision": "HUMAN_REVIEW"
+  },
+  {
+    "time_s": 17.5,
+    "plan": "Check frame 1050 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.11",
+    "decision": "IGNORE"
+  },
+  {
+    "time_s": 18.0,
+    "plan": "Check frame 1080 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.90",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 18.0,
+    "plan": "Check frame 1080 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.85",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 18.0,
+    "plan": "Check frame 1080 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.40",
+    "decision": "HUMAN_REVIEW"
+  },
+  {
+    "time_s": 18.5,
+    "plan": "Check frame 1110 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.90",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 18.5,
+    "plan": "Check frame 1110 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.87",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 18.5,
+    "plan": "Check frame 1110 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.49",
+    "decision": "HUMAN_REVIEW"
+  },
+  {
+    "time_s": 19.0,
+    "plan": "Check frame 1140 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.88",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 19.0,
+    "plan": "Check frame 1140 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.88",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 19.0,
+    "plan": "Check frame 1140 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.82",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 19.5,
+    "plan": "Check frame 1170 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.87",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 19.5,
+    "plan": "Check frame 1170 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.87",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 19.5,
+    "plan": "Check frame 1170 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.78",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 20.0,
+    "plan": "Check frame 1200 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.89",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 20.0,
+    "plan": "Check frame 1200 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.88",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 20.0,
+    "plan": "Check frame 1200 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.81",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 20.5,
+    "plan": "Check frame 1230 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.84",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 20.5,
+    "plan": "Check frame 1230 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.83",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 20.5,
+    "plan": "Check frame 1230 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.61",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 21.0,
+    "plan": "Check frame 1260 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.91",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 21.0,
+    "plan": "Check frame 1260 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.91",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 21.0,
+    "plan": "Check frame 1260 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.72",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 21.5,
+    "plan": "Check frame 1290 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.90",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 21.5,
+    "plan": "Check frame 1290 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.89",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 21.5,
+    "plan": "Check frame 1290 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.82",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 22.0,
+    "plan": "Check frame 1320 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.86",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 22.0,
+    "plan": "Check frame 1320 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.85",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 22.0,
+    "plan": "Check frame 1320 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.76",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 22.5,
+    "plan": "Check frame 1350 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.88",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 22.5,
+    "plan": "Check frame 1350 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.84",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 22.5,
+    "plan": "Check frame 1350 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.77",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 23.0,
+    "plan": "Check frame 1380 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.87",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 23.0,
+    "plan": "Check frame 1380 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.80",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 23.0,
+    "plan": "Check frame 1380 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.64",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 23.5,
+    "plan": "Check frame 1410 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.85",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 23.5,
+    "plan": "Check frame 1410 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.82",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 23.5,
+    "plan": "Check frame 1410 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.62",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 24.0,
+    "plan": "Check frame 1440 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.84",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 24.0,
+    "plan": "Check frame 1440 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.77",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 24.0,
+    "plan": "Check frame 1440 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.45",
+    "decision": "HUMAN_REVIEW"
+  },
+  {
+    "time_s": 24.5,
+    "plan": "Check frame 1470 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.87",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 24.5,
+    "plan": "Check frame 1470 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.81",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 24.5,
+    "plan": "Check frame 1470 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.14",
+    "decision": "IGNORE"
+  },
+  {
+    "time_s": 25.0,
+    "plan": "Check frame 1500 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.83",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 25.0,
+    "plan": "Check frame 1500 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.81",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 25.0,
+    "plan": "Check frame 1500 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.11",
+    "decision": "IGNORE"
+  },
+  {
+    "time_s": 25.5,
+    "plan": "Check frame 1530 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.86",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 25.5,
+    "plan": "Check frame 1530 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.74",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 25.5,
+    "plan": "Check frame 1530 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.13",
+    "decision": "IGNORE"
+  },
+  {
+    "time_s": 26.0,
+    "plan": "Check frame 1560 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.80",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 26.0,
+    "plan": "Check frame 1560 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.60",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 26.0,
+    "plan": "Check frame 1560 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.58",
+    "decision": "HUMAN_REVIEW"
+  },
+  {
+    "time_s": 26.0,
+    "plan": "Check frame 1560 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.52",
+    "decision": "HUMAN_REVIEW"
+  },
+  {
+    "time_s": 26.5,
+    "plan": "Check frame 1590 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.90",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 26.5,
+    "plan": "Check frame 1590 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.86",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 26.5,
+    "plan": "Check frame 1590 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.84",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 26.5,
+    "plan": "Check frame 1590 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.26",
+    "decision": "IGNORE"
+  },
+  {
+    "time_s": 27.0,
+    "plan": "Check frame 1620 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.94",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 27.0,
+    "plan": "Check frame 1620 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.90",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 27.0,
+    "plan": "Check frame 1620 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.85",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 27.0,
+    "plan": "Check frame 1620 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.61",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 27.5,
+    "plan": "Check frame 1650 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.92",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 27.5,
+    "plan": "Check frame 1650 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.90",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 27.5,
+    "plan": "Check frame 1650 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.90",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 27.5,
+    "plan": "Check frame 1650 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.61",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 28.0,
+    "plan": "Check frame 1680 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.93",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 28.0,
+    "plan": "Check frame 1680 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.87",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 28.0,
+    "plan": "Check frame 1680 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.87",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 28.0,
+    "plan": "Check frame 1680 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.83",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 28.0,
+    "plan": "Check frame 1680 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.58",
+    "decision": "HUMAN_REVIEW"
+  },
+  {
+    "time_s": 28.5,
+    "plan": "Check frame 1710 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.90",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 28.5,
+    "plan": "Check frame 1710 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.90",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 28.5,
+    "plan": "Check frame 1710 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.87",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 28.5,
+    "plan": "Check frame 1710 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.85",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 28.5,
+    "plan": "Check frame 1710 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.70",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 29.0,
+    "plan": "Check frame 1740 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.90",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 29.0,
+    "plan": "Check frame 1740 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.87",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 29.0,
+    "plan": "Check frame 1740 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.86",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 29.0,
+    "plan": "Check frame 1740 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.80",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 29.0,
+    "plan": "Check frame 1740 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.61",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 29.5,
+    "plan": "Check frame 1770 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.90",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 29.5,
+    "plan": "Check frame 1770 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.88",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 29.5,
+    "plan": "Check frame 1770 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.86",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 29.5,
+    "plan": "Check frame 1770 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.85",
+    "decision": "ALERT"
+  },
+  {
+    "time_s": 29.5,
+    "plan": "Check frame 1770 for person with the detector (cheap tool first).",
+    "observation": "person candidate, confidence 0.71",
+    "decision": "ALERT"
+  }
+]

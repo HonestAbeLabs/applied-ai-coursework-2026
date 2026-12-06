@@ -1,0 +1,192 @@
+CELL 3, OUTPUT 0
+Model loaded. It knows 80 COCO object classes.
+
+
+CELL 6, OUTPUT 0
+FPS: 59.9 | frames: 4548 | length: 76 seconds | size: 1920x1080
+
+
+CELL 10, OUTPUT 0
+ person -> 0
+    car -> 2
+    dog -> 16
+    cup -> 41
+
+
+CELL 14, OUTPUT 0
+[   3.0s] ALERT: 1 person(s) seen
+
+
+CELL 14, OUTPUT 2
+[   3.3s] ALERT: 1 person(s) seen
+
+
+CELL 14, OUTPUT 4
+[   3.5s] ALERT: 1 person(s) seen
+
+
+CELL 14, OUTPUT 6
+[   3.8s] ALERT: 1 person(s) seen
+[   4.0s] ALERT: 1 person(s) seen
+[   4.3s] ALERT: 1 person(s) seen
+[   4.5s] ALERT: 1 person(s) seen
+[   4.8s] ALERT: 1 person(s) seen
+[   5.0s] ALERT: 1 person(s) seen
+[   5.3s] ALERT: 1 person(s) seen
+[   5.5s] ALERT: 1 person(s) seen
+[   5.8s] ALERT: 1 person(s) seen
+[   6.0s] ALERT: 1 person(s) seen
+[   6.3s] ALERT: 1 person(s) seen
+[   6.5s] ALERT: 1 person(s) seen
+[   6.8s] ALERT: 1 person(s) seen
+[   7.0s] ALERT: 1 person(s) seen
+[   7.3s] ALERT: 1 person(s) seen
+[   7.5s] ALERT: 1 person(s) seen
+[   7.8s] ALERT: 1 person(s) seen
+[   8.0s] ALERT: 1 person(s) seen
+[   8.3s] ALERT: 1 person(s) seen
+[   8.5s] ALERT: 1 person(s) seen
+[   8.8s] ALERT: 1 person(s) seen
+[   9.0s] ALERT: 1 person(s) seen
+[   9.3s] ALERT: 1 person(s) seen
+[   9.5s] ALERT: 1 person(s) seen
+[  12.5s] ALERT: 1 person(s) seen
+[  12.8s] ALERT: 1 person(s) seen
+[  13.0s] ALERT: 1 person(s) seen
+[  13.3s] ALERT: 1 person(s) seen
+[  13.5s] ALERT: 1 person(s) seen
+[  13.8s] ALERT: 1 person(s) seen
+[  14.0s] ALERT: 1 person(s) seen
+[  14.3s] ALERT: 1 person(s) seen
+[  14.5s] ALERT: 1 person(s) seen
+[  14.8s] ALERT: 1 person(s) seen
+[  15.0s] ALERT: 1 person(s) seen
+[  15.3s] ALERT: 1 person(s) seen
+[  15.5s] ALERT: 1 person(s) seen
+[  15.8s] ALERT: 1 person(s) seen
+[  16.0s] ALERT: 1 person(s) seen
+[  16.3s] ALERT: 1 person(s) seen
+[  16.5s] ALERT: 1 person(s) seen
+[  16.8s] ALERT: 1 person(s) seen
+[  17.0s] ALERT: 1 person(s) seen
+[  17.3s] ALERT: 1 person(s) seen
+[  17.5s] ALERT: 1 person(s) seen
+[  17.8s] ALERT: 1 person(s) seen
+[  18.0s] ALERT: 1 person(s) seen
+[  18.3s] ALERT: 1 person(s) seen
+[  18.5s] ALERT: 1 person(s) seen
+[  18.8s] ALERT: 1 person(s) seen
+[  19.0s] ALERT: 1 person(s) seen
+[  19.3s] ALERT: 1 person(s) seen
+[  19.5s] ALERT: 1 person(s) seen
+[  19.8s] ALERT: 1 person(s) seen
+
+Checked about 79 frames in 21 s. Alerts: 57
+
+
+CELL 17, OUTPUT 0
+[   3.0s] ALERT: 1 person(s) seen
+[   8.0s] ALERT: 1 person(s) seen
+[  13.0s] ALERT: 1 person(s) seen
+[  18.0s] ALERT: 1 person(s) seen
+
+Checked about 79 frames in 19 s. Alerts: 4
+Basic agent alerts: 57 | Agent with memory: 4
+
+
+CELL 20, OUTPUT 1
+Quick test, zone center is inside: True
+[   5.0s] ALERT: 1 person(s) seen
+
+
+CELL 20, OUTPUT 3
+[   5.3s] ALERT: 1 person(s) seen
+
+
+CELL 20, OUTPUT 5
+[   5.5s] ALERT: 1 person(s) seen
+[   5.8s] ALERT: 1 person(s) seen
+[   6.0s] ALERT: 1 person(s) seen
+[   6.3s] ALERT: 1 person(s) seen
+[   6.5s] ALERT: 1 person(s) seen
+[   6.8s] ALERT: 1 person(s) seen
+[   7.0s] ALERT: 1 person(s) seen
+[   7.3s] ALERT: 1 person(s) seen
+[   7.5s] ALERT: 1 person(s) seen
+[   7.8s] ALERT: 1 person(s) seen
+[  26.5s] ALERT: 1 person(s) seen
+[  26.8s] ALERT: 1 person(s) seen
+[  27.0s] ALERT: 1 person(s) seen
+[  27.3s] ALERT: 1 person(s) seen
+[  27.5s] ALERT: 1 person(s) seen
+[  27.8s] ALERT: 1 person(s) seen
+[  28.0s] ALERT: 1 person(s) seen
+[  28.3s] ALERT: 1 person(s) seen
+[  28.5s] ALERT: 1 person(s) seen
+[  28.8s] ALERT: 1 person(s) seen
+[  36.3s] ALERT: 1 person(s) seen
+[  36.5s] ALERT: 1 person(s) seen
+[  36.8s] ALERT: 1 person(s) seen
+[  37.0s] ALERT: 1 person(s) seen
+[  37.3s] ALERT: 1 person(s) seen
+[  37.5s] ALERT: 1 person(s) seen
+[  37.8s] ALERT: 1 person(s) seen
+[  38.0s] ALERT: 1 person(s) seen
+[  38.3s] ALERT: 1 person(s) seen
+[  38.5s] ALERT: 1 person(s) seen
+[  38.8s] ALERT: 1 person(s) seen
+[  39.0s] ALERT: 1 person(s) seen
+[  39.3s] ALERT: 1 person(s) seen
+[  39.5s] ALERT: 2 person(s) seen
+[  39.8s] ALERT: 2 person(s) seen
+
+Checked about 159 frames in 35 s. Alerts: 37
+
+
+CELL 23, OUTPUT 0
+Quick test: ALERT HUMAN_REVIEW IGNORE (expected ALERT HUMAN_REVIEW IGNORE)
+
+  7.5s | person candidate, confidence 0.14    | IGNORE
+  7.5s | person candidate, confidence 0.12    | IGNORE
+  9.0s | person candidate, confidence 0.86    | ALERT
+  9.5s | person candidate, confidence 0.88    | ALERT
+ 10.0s | person candidate, confidence 0.88    | ALERT
+ 10.5s | person candidate, confidence 0.88    | ALERT
+ 11.0s | person candidate, confidence 0.90    | ALERT
+ 11.5s | person candidate, confidence 0.87    | ALERT
+ 11.5s | person candidate, confidence 0.56    | HUMAN_REVIEW
+ 12.0s | person candidate, confidence 0.92    | ALERT
+ 12.0s | person candidate, confidence 0.77    | ALERT
+ 12.5s | person candidate, confidence 0.91    | ALERT
+ 12.5s | person candidate, confidence 0.90    | ALERT
+ 13.0s | person candidate, confidence 0.91    | ALERT
+ 13.0s | person candidate, confidence 0.89    | ALERT
+...
+
+Decisions: {'ALERT': 106, 'HUMAN_REVIEW': 8, 'IGNORE': 7}
+Sent to a human: 11.5 s | person candidate, confidence 0.56
+Sent to a human: 17.5 s | person candidate, confidence 0.41
+Sent to a human: 18.0 s | person candidate, confidence 0.40
+Sent to a human: 18.5 s | person candidate, confidence 0.49
+Sent to a human: 24.0 s | person candidate, confidence 0.45
+
+
+CELL 25, OUTPUT 0
+Class id: 41
+
+Checked about 59 frames in 10 s. Alerts: 0
+
+
+CELL 30, OUTPUT 0
+class_lookup PASS
+confidence_boundary PASS
+threshold_parameter PASS
+count_parameter PASS
+cooldown_boundary PASS
+memory_reduction PASS
+zone_center_edges PASS
+bottom_center_zone PASS
+escalation_boundaries PASS
+different_object PASS
+All 10 checks passed.
+

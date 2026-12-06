@@ -1,0 +1,30 @@
+{
+  "basic_alerts_20s": 57,
+  "memory_alerts_20s": 4,
+  "zone_alerts_40s": 37,
+  "target": "cup",
+  "target_alerts_30s": 0,
+  "decisions": {
+    "ALERT": 106,
+    "HUMAN_REVIEW": 8,
+    "IGNORE": 7
+  },
+  "checks": {
+    "class_lookup": true,
+    "confidence_boundary": true,
+    "threshold_parameter": true,
+    "count_parameter": true,
+    "cooldown_boundary": true,
+    "memory_reduction": true,
+    "zone_center_edges": true,
+    "bottom_center_zone": true,
+    "escalation_boundaries": true,
+    "different_object": true
+  },
+  "versions": {
+    "python": "3.13.18",
+    "ultralytics": "8.4.214",
+    "torch": "2.14.1+cpu",
+    "opencv": "5.0.0"
+  }
+}

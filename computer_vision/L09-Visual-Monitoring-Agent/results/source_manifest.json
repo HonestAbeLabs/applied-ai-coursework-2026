@@ -1,0 +1,14 @@
+{
+  "workers.mp4": {
+    "bytes": 12596893,
+    "sha256": "b8b58b8100a81600bc42ee7ee082ced777b12a32a3619139ef289d27cbdcd284"
+  },
+  "store.mp4": {
+    "bytes": 9214573,
+    "sha256": "3526fee39cac70d6366471e4324a6d63b337c8f8ab99c015521bee0d60ed6e04"
+  },
+  "yolov8n.pt": {
+    "bytes": 6549796,
+    "sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36"
+  }
+}
