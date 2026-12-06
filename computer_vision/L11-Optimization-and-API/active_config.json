@@ -1,0 +1,10 @@
+{
+  "config_id": "cfg-640",
+  "imgsz": 640,
+  "conf": 0.25,
+  "device": "cpu",
+  "batch": 1,
+  "rect": false,
+  "weights": "yolov8n.pt",
+  "model_version": "yolov8n-f59b3d833e2f"
+}
