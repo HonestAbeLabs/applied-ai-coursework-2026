@@ -64,4 +64,4 @@ AI assistance was used to prepare this review package, documentation, demonstrat
 
 ## Portfolio reconciliation
 
-The completed December 6 source handoff was reconciled after rebuild and tests. The additional compiled-core test checks standard 11/13 coverage, source nonmutation, 13 CSV rows and the saved model prediction. All records are synthetic; browser download completion is not claimed. The [shared repository](https://github.com/HonestAbeLabs/applied-ai-coursework-2026) has been created; upload/access verification remain pending.
+The completed December 6 source handoff was reconciled after rebuild and tests. The additional compiled-core test checks standard 11/13 coverage, source nonmutation, 13 CSV rows and the saved model prediction. All records are synthetic; browser download completion is not claimed. The [shared repository](https://github.com/HonestAbeLabs/applied-ai-coursework-2026) is verified public through the main chat's anonymous clone and exact hash check of the base snapshot.
