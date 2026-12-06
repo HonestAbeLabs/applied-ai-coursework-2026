@@ -2,7 +2,7 @@
 
 Ibrahim Hasan · Individual
 
-Coordinator-reviewed USER-REVIEW DRAFTS: 13-slide presentation and 257-word comparative report (268 with AI disclosure). Student review and submission remain pending.
+A 13-slide presentation and comparative report explain the frameworks; source citations and AI-assistance disclosure are included.
 
 The comparison recommends selecting frameworks through training workflow and deployment requirements. No training or comparative benchmark occurred. Citations and AI assistance disclosure remain in the original artifacts.
 
