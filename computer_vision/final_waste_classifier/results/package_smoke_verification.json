@@ -1,7 +1,0 @@
-{
-  "status": "passed",
-  "test": "Extracted ZIP, loaded included checkpoint, classified included trash89_failure.jpg",
-  "predicted": "paper",
-  "expected_saved_prediction": "paper",
-  "network_required": false
-}
