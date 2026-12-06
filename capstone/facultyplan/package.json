@@ -1,0 +1,19 @@
+{
+  "name": "facultyplan-capstone-review",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node scripts/run-tests.mjs",
+    "train": "python3 ml/train.py",
+    "test:demo": "node tests/verify-review-demo.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}

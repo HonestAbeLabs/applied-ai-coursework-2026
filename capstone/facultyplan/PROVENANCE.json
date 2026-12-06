@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-06",
+  "basis": "Current working tree, including uncommitted work; original source read only",
+  "head": "5eac1a6426a79350382792afaf2beef98f6601a2",
+  "files": [
+    {
+      "file": "lib/planning-workspace.ts",
+      "source_sha256": "1fa9d1e6226476d2f1bad1c3cd636704e67d8c6320b476dd64b30ae22b662fc8",
+      "package_sha256": "1fa9d1e6226476d2f1bad1c3cd636704e67d8c6320b476dd64b30ae22b662fc8",
+      "changes": []
+    },
+    {
+      "file": "lib/planner-domain.ts",
+      "source_sha256": "2994740377210d0f04451d06319f6fdb34df35b8c67cdf1b31537aeead5245d5",
+      "package_sha256": "2994740377210d0f04451d06319f6fdb34df35b8c67cdf1b31537aeead5245d5",
+      "changes": []
+    },
+    {
+      "file": "lib/degree-plan-data.ts",
+      "source_sha256": "608a918fc9b9e90d3b589ad0829aeec5198d7ba3c67cf5606782c42e474256f1",
+      "package_sha256": "608a918fc9b9e90d3b589ad0829aeec5198d7ba3c67cf5606782c42e474256f1",
+      "changes": []
+    },
+    {
+      "file": "lib/faculty-profile-data.ts",
+      "source_sha256": "7451ca828e978f3c6664620370854ffd650bdd7f0e22beb9d139d0cd83591885",
+      "package_sha256": "955f16959f264e9f620decdbd2ba53d7034ddeec7be9d2d506891d15c3f999ea",
+      "changes": [
+        "Replaced every seed fullName with a generic synthetic identity."
+      ]
+    },
+    {
+      "file": "lib/faculty-history.ts",
+      "source_sha256": "3575ab551cc833fc6f754568f636608ecda1343ed5b4a0983f7fe368421f7c98",
+      "package_sha256": "3575ab551cc833fc6f754568f636608ecda1343ed5b4a0983f7fe368421f7c98",
+      "changes": []
+    },
+    {
+      "file": "lib/history-data.ts",
+      "source_sha256": "fc453b51f231c4f278d2ba71f6a718c6c42f54fa134458e4cf184e91bf696074",
+      "package_sha256": "fc453b51f231c4f278d2ba71f6a718c6c42f54fa134458e4cf184e91bf696074",
+      "changes": []
+    },
+    {
+      "file": "lib/pending-changes.ts",
+      "source_sha256": "68c1fe73e094dfc72da0ebe857aca2634e560078a4b43140303f8635e483d668",
+      "package_sha256": "68c1fe73e094dfc72da0ebe857aca2634e560078a4b43140303f8635e483d668",
+      "changes": []
+    },
+    {
+      "file": "lib/assistant-history.ts",
+      "source_sha256": "96c2f127b738b620fa3e0607bbd565af40e163bdf1c4c69416a08d7e3479e703",
+      "package_sha256": "96c2f127b738b620fa3e0607bbd565af40e163bdf1c4c69416a08d7e3479e703",
+      "changes": []
+    },
+    {
+      "file": "lib/assistant-model.ts",
+      "source_sha256": "13f97a32aa2ad1b8afb2214fa858131043fad0ea598d36f2129b8b884c9e8391",
+      "package_sha256": "bc9ae980053e564c4b7ecf6ce9b4ce225969dc7db9876bc09879910cab89890f",
+      "changes": [
+        "Replaced two example names in the assistant prompt with generic synthetic names."
+      ]
+    },
+    {
+      "file": "lib/request-body.ts",
+      "source_sha256": "7fc307e6b055f387afb0a5542a080ccb1f66f11108687e32fc7f1421494bdcb7",
+      "package_sha256": "7fc307e6b055f387afb0a5542a080ccb1f66f11108687e32fc7f1421494bdcb7",
+      "changes": []
+    },
+    {
+      "file": "lib/faculty-readiness.ts",
+      "source_sha256": "63a15a17982a6cb1f926b6264bf6a708b1632737b894d87d2abf0c095006aafa",
+      "package_sha256": "63a15a17982a6cb1f926b6264bf6a708b1632737b894d87d2abf0c095006aafa",
+      "changes": []
+    },
+    {
+      "file": "scripts/verify-optimizer.mjs",
+      "source_sha256": "eacb02bd1e4be1d27f9a2513343c3b927d5e483f2f73f29f61af8d24d22a1478",
+      "package_sha256": "eacb02bd1e4be1d27f9a2513343c3b927d5e483f2f73f29f61af8d24d22a1478",
+      "changes": []
+    },
+    {
+      "file": "scripts/verify-workspace-safety.mjs",
+      "source_sha256": "66d3be4cf655be030cca41ca8921a01bdc54c277e303ab908913984b6b3c7652",
+      "package_sha256": "66d3be4cf655be030cca41ca8921a01bdc54c277e303ab908913984b6b3c7652",
+      "changes": []
+    },
+    {
+      "file": "scripts/verify-planner-domain.ts",
+      "source_sha256": "5a5c0e43f106ebbe702c556fb6195a56c061e8f36b9f82b9a873516581d13c68",
+      "package_sha256": "5a5c0e43f106ebbe702c556fb6195a56c061e8f36b9f82b9a873516581d13c68",
+      "changes": []
+    },
+    {
+      "file": "scripts/verify-faculty-profiles.ts",
+      "source_sha256": "abd2544bc94fe5dec8ea4af03a8bd87bb1456a970121f4719ba00264d43fd5df",
+      "package_sha256": "abd2544bc94fe5dec8ea4af03a8bd87bb1456a970121f4719ba00264d43fd5df",
+      "changes": []
+    },
+    {
+      "file": "scripts/verify-degree-plans.ts",
+      "source_sha256": "d70166023d100155147883d810d53a31d7e0bb35d180e6224665d918852a575d",
+      "package_sha256": "d70166023d100155147883d810d53a31d7e0bb35d180e6224665d918852a575d",
+      "changes": []
+    },
+    {
+      "file": "components/planning-console.tsx",
+      "source_sha256": "2cb98eb31ba2c4067990515b42d14ca164b9beb1d689780e559c808a1b86e1fe",
+      "package_sha256": "2cb98eb31ba2c4067990515b42d14ca164b9beb1d689780e559c808a1b86e1fe",
+      "changes": []
+    },
+    {
+      "file": "app/api/assistant/route.ts",
+      "source_sha256": "79d6279bc4b7b653e46d51705fff71eb473f1cbc402a0d1c74564c3b8267b0db",
+      "package_sha256": "79d6279bc4b7b653e46d51705fff71eb473f1cbc402a0d1c74564c3b8267b0db",
+      "changes": []
+    },
+    {
+      "file": "app/api/planning/route.ts",
+      "source_sha256": "63f1dc9bb070dab02dedae32f4c0caa08c822c57b530bf964bc6b50a58d11517",
+      "package_sha256": "63f1dc9bb070dab02dedae32f4c0caa08c822c57b530bf964bc6b50a58d11517",
+      "changes": []
+    },
+    {
+      "file": "scripts/verify-assistant-route.mjs",
+      "source_sha256": "29d336df519a89e9b14f32a9cddad9d4dff9f2179c0048cc681cb24b92da63a4",
+      "package_sha256": "b01066ec1600a193332068351c6a2191840dcc4196b408544178c344067b2d6d",
+      "changes": [
+        "Replaced name-like synthetic fixture aliases with generic synthetic aliases."
+      ]
+    },
+    {
+      "file": "scripts/verify-reoptimization.mjs",
+      "source_sha256": "c576b84883235e341c8258b92c5e156f7bbe79e4ef8146b9cf8a0d7a0998901e",
+      "package_sha256": "c576b84883235e341c8258b92c5e156f7bbe79e4ef8146b9cf8a0d7a0998901e",
+      "changes": []
+    },
+    {
+      "file": "scripts/verify-pending-changes.mjs",
+      "source_sha256": "3ee9a106271dac082fc694c7ac61e1c1cd7e5165c0cc77be3b406267ba3e180a",
+      "package_sha256": "3ee9a106271dac082fc694c7ac61e1c1cd7e5165c0cc77be3b406267ba3e180a",
+      "changes": []
+    },
+    {
+      "file": "lib/server-data.ts",
+      "source_sha256": "09eeb03b6ff65cfb59d87780201caf33a784a3ef1eca621e76d71dad47b70fc8",
+      "package_sha256": "09eeb03b6ff65cfb59d87780201caf33a784a3ef1eca621e76d71dad47b70fc8",
+      "changes": []
+    },
+    {
+      "file": "lib/assistant-history-server.ts",
+      "source_sha256": "0d73a328e0cd0df19f25e0f69a1e6e8519c4b86201d98b6f214f9fa6fcb71756",
+      "package_sha256": "0d73a328e0cd0df19f25e0f69a1e6e8519c4b86201d98b6f214f9fa6fcb71756",
+      "changes": []
+    },
+    {
+      "file": "lib/planning-server.ts",
+      "source_sha256": "8a8c4bb30e719568cbf8cbf86d0966b303484c41ef141c3b163e1e3078aa7889",
+      "package_sha256": "8a8c4bb30e719568cbf8cbf86d0966b303484c41ef141c3b163e1e3078aa7889",
+      "changes": []
+    }
+  ]
+}
