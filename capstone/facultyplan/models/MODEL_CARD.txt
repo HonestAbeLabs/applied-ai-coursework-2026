@@ -1,0 +1,12 @@
+FacultyPlan separate synthetic review model
+Prepared: December 6, 2026
+Model: logistic regression, 5 standardized features, seed 20261206
+Data: 1,200 generated examples; no personnel records
+Groups: 60 train / 20 validation / 20 test; 12 records each
+Selection: validation log loss over L2 {0, .01, .1}; validation F1 threshold .4
+Test: accuracy .75, precision .634615, recall .75, F1 .6875, AUC .834966
+Confusion: TN 114, FP 38, FN 22, TP 66
+Intended: academic pipeline demonstration
+Excluded: faculty evaluation, assignment authority, operational deployment
+Limits: simulated target; no real-world calibration or fairness study; no measured human outcomes
+The real FacultyPlan scheduler is deterministic rules plus bounded optimization.

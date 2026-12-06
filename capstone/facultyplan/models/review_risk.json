@@ -1,0 +1,47 @@
+{
+  "model_type": "logistic_regression",
+  "purpose": "synthetic review-needed demonstration only",
+  "seed": 20261206,
+  "features": [
+    "remaining_capacity",
+    "overlapping_meetings",
+    "preference_match",
+    "recent_course_count",
+    "short_notice"
+  ],
+  "medians": [
+    2,
+    0.0,
+    0.0,
+    4.0,
+    0.0
+  ],
+  "means": [
+    2.3541666666666665,
+    0.5972222222222222,
+    0.4861111111111111,
+    3.977777777777778,
+    0.2833333333333333
+  ],
+  "scales": [
+    1.6510465956813911,
+    0.830992081494266,
+    0.49980706154018284,
+    2.6414548927848993,
+    0.4506168611531925
+  ],
+  "weights": [
+    -1.1732248554473113,
+    0.9004900296663358,
+    -0.5135884091561954,
+    -0.31108874304393597,
+    0.3083582091427995
+  ],
+  "intercept": -0.7161438981437572,
+  "l2": 0.0,
+  "threshold": 0.4,
+  "epochs": 900,
+  "learning_rate": 0.15,
+  "training_rows": 720,
+  "training_groups": 60
+}
