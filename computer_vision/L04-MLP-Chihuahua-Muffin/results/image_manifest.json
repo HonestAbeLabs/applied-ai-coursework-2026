@@ -1,0 +1,26 @@
+[
+  {
+    "file": "sample_images.png",
+    "source_cell_index": 24,
+    "source_output_index": 1,
+    "sha256": "8fb3cde7e705b833b0ca9fc02a4c71661717339111c5691b5d80c700b977d627"
+  },
+  {
+    "file": "original_protocol_predictions.png",
+    "source_cell_index": 46,
+    "source_output_index": 1,
+    "sha256": "b0156e7dfec79024e54a8fad4b0fcb8eb9117cec0a260d790063eab9757c35c0"
+  },
+  {
+    "file": "learning_curves.png",
+    "source_cell_index": 52,
+    "source_output_index": 1,
+    "sha256": "192b7367b4fe48dfc0680299764134b7abd5ce314e56f9e88696d05ed26396a0"
+  },
+  {
+    "file": "selected_predictions.png",
+    "source_cell_index": 53,
+    "source_output_index": 1,
+    "sha256": "677d5dab037db92cf63aa41c5035a7cd66a73aca99ae700ad05aa0e3c7943f99"
+  }
+]

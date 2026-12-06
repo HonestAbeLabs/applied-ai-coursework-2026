@@ -1,0 +1,43 @@
+{
+  "python": "3.14.3",
+  "torch": "2.15.0",
+  "torchvision": "0.29.2",
+  "numpy": "2.4.4",
+  "device": "cpu",
+  "seeds": [
+    42,
+    7,
+    123
+  ],
+  "learning_rates": [
+    0.1,
+    0.01
+  ],
+  "epoch_budgets": [
+    3,
+    10,
+    20
+  ],
+  "batch_size": 32,
+  "threads": 2,
+  "repository_commit": "665014963d033523614a7984d4fc4746d4332875",
+  "exact_cross_split_hash_overlap": 0,
+  "repeatability_check": "exact probabilities equal for seed42 SGD0.1 epoch3",
+  "selected": {
+    "seed": 42,
+    "lr": 0.01,
+    "epoch": 20,
+    "correct": 28,
+    "confusion": [
+      [
+        15,
+        2
+      ],
+      [
+        0,
+        13
+      ]
+    ],
+    "validation_loss": 0.46684452692667644
+  }
+}

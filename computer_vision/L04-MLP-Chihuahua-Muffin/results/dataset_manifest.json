@@ -1,0 +1,902 @@
+[
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/1.jpg",
+    "label": 0,
+    "sha256": "2d598b93e7dca3f6a6cd75315c6567df0e5aa979bab0ec7e547aa45508db3a9f"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/10.jpg",
+    "label": 0,
+    "sha256": "bfecc2b2e891009d12e2f1d3e7c1299c38d84f4d42f9cd1a5bd8d685b0769b75"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/11.jpg",
+    "label": 0,
+    "sha256": "b134042839305f594312ad0d68525eb33d212265a0637ef15a21653819e546d5"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/12.jpg",
+    "label": 0,
+    "sha256": "c5ddfc710dea5b1625877cf536076dcefe4961fdd882a639b3365e67e08f1793"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/13.jpg",
+    "label": 0,
+    "sha256": "a25945aa40105d99b7859666f133628e1ec2583e4d8c1b216fbcec52d0819637"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/14.jpg",
+    "label": 0,
+    "sha256": "122493853568747809f484bbfe84bea248b4432f1303f9d25dac9cfb2f151f06"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/15.jpg",
+    "label": 0,
+    "sha256": "a1eac3cf8123fb851f26ebbdec75f4b44fce5aef30ba63fbe5df34a8b633b77f"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/16.jpg",
+    "label": 0,
+    "sha256": "77a3a5eb0211988844ae5f800f2073c008cf2fcd01415943e33d9918c52d0f0d"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/17.jpg",
+    "label": 0,
+    "sha256": "f33bacd0f92491e4bd27e30a93eca82da5825310eb30adc65d19e7f09e18b5b1"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/18.jpg",
+    "label": 0,
+    "sha256": "f1ea289b6b6cefe58426cd884ff7df86d4b9bc017765527b71165bd6826a5445"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/19.jpg",
+    "label": 0,
+    "sha256": "671c708275b6551533e9af48c87ee2f8c875be2f04640f4e73d6b55120cbbb68"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/2.jpg",
+    "label": 0,
+    "sha256": "7c6de8206e77ee517f1ec7a58dad60c13281a5af924a7b7288d9b6f5f92817c3"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/20.jpg",
+    "label": 0,
+    "sha256": "2f11cfc028746c37bd3952eb8082f04c59825bfc8231d1af62b0fb2786726e10"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/22.jpg",
+    "label": 0,
+    "sha256": "10752f58644bb0f8211f4c8cdb4709feb675fd20dc72df6dcbdc27cd767eff9e"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/23.jpg",
+    "label": 0,
+    "sha256": "40a0a5a43933a2fb3a93ddfbaaf33d52700efdb7f80171acb7da7a9f0a0d1f4e"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/24.jpg",
+    "label": 0,
+    "sha256": "a96531e0176dbbc77b4a6049c1def4d99585e545cafff4a4dd5e0475bfd883f6"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/25.jpg",
+    "label": 0,
+    "sha256": "8faa047661b4c6222788a4b0156a0d7e011adc0a06fa19faddf53b510b1c7b1c"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/26.jpg",
+    "label": 0,
+    "sha256": "25a7357d3747c684eae4abd66c58ea35ee72e1b9495233d8c78bf8980efd39fb"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/28.jpg",
+    "label": 0,
+    "sha256": "d71d19fa14a752db790e4f902f214a9dfad0fa220d52b18a77b30bc9751ee710"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/29.jpg",
+    "label": 0,
+    "sha256": "2b863095308bb54be5424a01e5f27952d6fa2573448ad04ccd1dc6169f9897dd"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/3.jpg",
+    "label": 0,
+    "sha256": "9c7601a07d81d7b6b9f633d36ea7abc2234e2e72217350d26e46f33f2e6a1205"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/30.jpg",
+    "label": 0,
+    "sha256": "fa949873c8fb75f08c6daf27abb7abeebfd6cae84c73109c9a32b8589ea665a3"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/31.jpg",
+    "label": 0,
+    "sha256": "31cc3469d98812ec453dae54fb2c73b7448b87602d0f177a1d4918111bccbfd1"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/32.jpg",
+    "label": 0,
+    "sha256": "09f2f616c8524eea9b2d06747515d5bef153541a696c785c1f441409ebfd9910"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/33.jpg",
+    "label": 0,
+    "sha256": "e15ed55b7286e5fbd37f9664977b9aaf1eeb06c16d95deaaddc046adcc1b69ff"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/36.jpg",
+    "label": 0,
+    "sha256": "9ea7d5ecdd457493715eeab694b5346002f5fa3737a4bf66d198defae59ebf21"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/37.jpg",
+    "label": 0,
+    "sha256": "5503fded993a327151e49c39893e64d117dbb8f63402f7c109eb93440ba7613a"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/38.jpg",
+    "label": 0,
+    "sha256": "5d193863ab8b4d16347e8196e5efaf477467e49e553daa38fd52ce2ab00086dc"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/4.jpg",
+    "label": 0,
+    "sha256": "2dc475df3d1acf4c963156fc1b234403cc1814622532fbcce05819fbb1574619"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/40.jpg",
+    "label": 0,
+    "sha256": "3c14b1b6444490dd3a09167a6b2342235b774730e220d3043e5b0e19b04dcb63"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/41.jpg",
+    "label": 0,
+    "sha256": "9725d55ac8221fb066d4ddcd3f961f4b6ba6a84960f385e4f732082dcc7a7f7d"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/42.jpg",
+    "label": 0,
+    "sha256": "8bc25e1d06dcf68394258290ccac7a0154b09d43d584d882698d06240b3a6e88"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/45.jpg",
+    "label": 0,
+    "sha256": "cbd0ff223869f6bb0afca10b253a7577c4ef491bbfcc536773dd4c46d7ef794a"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/47.jpg",
+    "label": 0,
+    "sha256": "5f512042399597d0aaf6d69e49a37b91774bfd46088f862c87ea5904c271e2e6"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/49.jpg",
+    "label": 0,
+    "sha256": "9fc4d298e2cfd8664289077505f8e13ba327d3df7768e537200fd8ca79b018e2"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/5.jpg",
+    "label": 0,
+    "sha256": "22627d0be3dce4ea4f7a4c80ed1ab9c2769998950dcc0ab5a779ab156e7b3e54"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/50.jpg",
+    "label": 0,
+    "sha256": "66dcfb21f129fa9906302b4e1713667b5733cc51616095c2a8e2b448357b1386"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/53.jpg",
+    "label": 0,
+    "sha256": "953f2a48380b4e924a88fe63de4659cfcf7e86b31f1fa02a0b08a114ef77c9f9"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/54.jpg",
+    "label": 0,
+    "sha256": "cbfd43c81cc712f2d0a22dcc93190f56c99e51a879a949c174ec5df624b9e3b1"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/55.jpg",
+    "label": 0,
+    "sha256": "e19a8268a9d42281fe826e3f0f589b642f8a7da7d22c192fe393576249d0078d"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/56.jpg",
+    "label": 0,
+    "sha256": "0ea01a3fab225f282a253d631a3146de71b3910f2e184cbf25efbcd84d384dd0"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/57.jpg",
+    "label": 0,
+    "sha256": "c130cbdc98e52d842b1945ed2dbe5cbf49c45dd6d334a3eff6a1b24d8b0aa957"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/58.jpg",
+    "label": 0,
+    "sha256": "818443a83112450edc4293dee3a5025c8344017d70b56b22fb2227858db83445"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/59.jpg",
+    "label": 0,
+    "sha256": "55b3f6afb6f77c0e08fbd9430ddba25b521843e62da94690d07a74468a699cfd"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/6.jpg",
+    "label": 0,
+    "sha256": "f6ec3bc00f6b5c8b60cee43f2f4b11a50aa8ad8f5fd5f6251136192b1b5054cd"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/60.jpg",
+    "label": 0,
+    "sha256": "10c9f64fce95a17a18436aed6ab3b770545c528b7bc8fc95d3eb8a291f1bbbae"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/61.jpg",
+    "label": 0,
+    "sha256": "5c072faf36cf465bcff173c976eaee6dcaba49fbceb1edb8697e23ef3a774a49"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/62.jpg",
+    "label": 0,
+    "sha256": "9ac38be7e389cdec0902ae5c299269c040dcbbc5e5715bcf71cb92ad02851971"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/63.jpg",
+    "label": 0,
+    "sha256": "f587aacba6c8f0c39f738d5ab4655622077be4db35c96335ff4e9d3310656e37"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/64.jpg",
+    "label": 0,
+    "sha256": "b49b9cec2ddc57e64e0f9f2b0df7ca61a233d44e7ca6c0631af992c6e32f85f0"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/65.jpg",
+    "label": 0,
+    "sha256": "ee6fdf61ccc37d44eeb7003ee47085598586b7797ce4f66377d835db61a7373c"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/66.jpg",
+    "label": 0,
+    "sha256": "49d76bde7997ac92776cb70e2a4c07aac6686d49a2f698b0790234b5eaf9abdd"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/68.jpg",
+    "label": 0,
+    "sha256": "ee3120d657e689004985ed24c15407698cb74a2e0c0ba32125084f57c52757de"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/7.jpg",
+    "label": 0,
+    "sha256": "56e36787fb91952d526c33e56ae93687829071ba34889e9a95e7fe69d723159f"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/9.jpg",
+    "label": 0,
+    "sha256": "158b76518ad2fad5179f2ba7e2f204d22338a1547855dbc13c71981ddc515fc5"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/cashew1.jpg",
+    "label": 0,
+    "sha256": "8e6b75c2a2f93f1f55c499a1a73e1b29450056d84539dd5a9379b6e9e16866d8"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/cashew10.jpg",
+    "label": 0,
+    "sha256": "f2563bb0c0b7839a54d2be89d345bf518a9d34cab1bad6aad35c698bf3b9b7ae"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/cashew11.jpg",
+    "label": 0,
+    "sha256": "df2387831e912f73565e79078d087e9b7e4c170476198f92269c3e9357cf4b45"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/cashew12.jpg",
+    "label": 0,
+    "sha256": "e2a1549fdcf94d45ec1dac746fc708bddb023e0a3cabb0ec3c3815cd826d0311"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/cashew14.jpg",
+    "label": 0,
+    "sha256": "31f0c9fcc6f711b6d417ec0b06224f267b77b2ecd20d29961979c0d30877b444"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/cashew2.jpg",
+    "label": 0,
+    "sha256": "2d3665a3b57df08e58e21d01567e88904eb17fb735a1c73f9e2e02a9089c7a1d"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/cashew3.jpg",
+    "label": 0,
+    "sha256": "11902d11d23a73f98f41ec54c252588c6521e26a6f1226abaaf581f156d71bb9"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/cashew5.jpg",
+    "label": 0,
+    "sha256": "cb0b83e048daf8d67d3b45848f0058d7bbab39d1438798724dfc59cf2ba21321"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/cashew8.jpg",
+    "label": 0,
+    "sha256": "97e6c1f4fd89a23681e2096a7f925723e19a310b122997b1d3d03d0d416dbcb2"
+  },
+  {
+    "split": "train",
+    "path": "data/train/chihuahua/cashew9.jpg",
+    "label": 0,
+    "sha256": "9288cb86615d44dcc75982ed12c0fe478fe9b503df1cf0c0a0d41228ab42f895"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/100.jpg",
+    "label": 1,
+    "sha256": "39520f4d37a3282ee238172e53a54b1619636d44c001ce1b7908629a5164dc53"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/102.jpg",
+    "label": 1,
+    "sha256": "f429d47f26f80971bbc035a8b3070eb77ed63abf67f691ef2bd7e970a89bb7f5"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/103.jpg",
+    "label": 1,
+    "sha256": "7a56c4a2ce6352450f9b4f40af8953ba4ce28aad13a53fd614c763d68498cc1a"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/104.jpg",
+    "label": 1,
+    "sha256": "8ee5ea3e3e4ca454f7fece7b3836d892953d1ae2a74d685e7dda9000cf83e9ec"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/106.jpg",
+    "label": 1,
+    "sha256": "3b74b2bdbb8807ddb9c4aa8cd58e6586c844c9744d7537640572e78dfa5127e4"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/107.jpg",
+    "label": 1,
+    "sha256": "60d8bdef07870710209e350de209b1f823211df4ec152646d7bcc3a37d8109ac"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/109.jpg",
+    "label": 1,
+    "sha256": "f4a2cbfc0b686f7616b46f853ab917b323fa5927fdd3f80a90de6d1a3f2b59cd"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/110.jpg",
+    "label": 1,
+    "sha256": "93aaff6fe1ac97f7154a485edd9e1ad799717084e2f42f002382da3b2dac41e5"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/111.jpg",
+    "label": 1,
+    "sha256": "98654c5811598dfee01585577ba1995f1359e530ecd8768735240eadda4f3e8b"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/112.jpg",
+    "label": 1,
+    "sha256": "f1f92866ed651f551f9ce2d39a0fcb5b91c125f9fa79a26535fc643b862adb35"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/113.jpg",
+    "label": 1,
+    "sha256": "d97c7dbe953c046caa7c2a250ad2ba7d0cffb19da2c728419e45597f4aab7832"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/114.jpg",
+    "label": 1,
+    "sha256": "ae80f87f6796a609d7895280f08250155ea49a1f622823d1318d2987313ad5b9"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/115.jpg",
+    "label": 1,
+    "sha256": "695b0a69ad2e5aeb6acf02541c158e8e0ee3dc891fe85e58e5d008b83323c3cd"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/116.jpg",
+    "label": 1,
+    "sha256": "5ee92b7c02a4bccd6cbb2eb0a533a8ffb511e521ae5d34ab4e6e137016f5a142"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/117.jpg",
+    "label": 1,
+    "sha256": "a99dd679fa27f70afdd139171f94ab18f563ab7d3087d206a6973f0642e0f06d"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/118.jpg",
+    "label": 1,
+    "sha256": "d6fa99c3cbe0241ac42855d7cda666323e3975ccc8470b56c241c4e72b7fcc54"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/119.jpg",
+    "label": 1,
+    "sha256": "189264a97895d9951b66ad7f4194741d4efb4f01b0058ac395a573b2dfac4e96"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/120.jpg",
+    "label": 1,
+    "sha256": "e7bde3071a80717cb76983130d368cf1958f19d1980635697302b4860981af6f"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/121.jpg",
+    "label": 1,
+    "sha256": "33c6fd6ddeac84fb5ad564fdd29eb323ce06ae8c240693e2cd4c10a2ebbf2cc8"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/123.jpg",
+    "label": 1,
+    "sha256": "dc06ea35c7a96760350d57783e7c447bd4a36b0e43154fdefc7d11b9f4ac2617"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/124.jpg",
+    "label": 1,
+    "sha256": "b5109a46891985d0d09528719bee3900004abca23822428e148e9336dad3a10b"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/125.jpg",
+    "label": 1,
+    "sha256": "bab6518b9669c3bee7dedcb3c4386a394eafe18491d1c87a6954f10e352edc85"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/126.jpg",
+    "label": 1,
+    "sha256": "6b3ea8401f2cd8ca012899093e56e2c5a69d82f80946deaa55770daa6e19acac"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/127.jpg",
+    "label": 1,
+    "sha256": "851a0ec3f1e7871bcedde9b4a781b56a069294f0abc2c7a9b77f5607a565a882"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/128.jpg",
+    "label": 1,
+    "sha256": "bd9221d357edac96a17411cce3f68d719ef6af1cf0dc5c3551b6309fbf54516e"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/129.jpg",
+    "label": 1,
+    "sha256": "a291b811a64d9adeee768eef543afd0668eab03fdf75e1ac01f6284f99d8c977"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/130.jpg",
+    "label": 1,
+    "sha256": "baf39734229e5574b72984e89b9ede46ea53f90ad0bbee04d18fb23525edfbf8"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/131.jpg",
+    "label": 1,
+    "sha256": "9de75356434787a86a1af5060e9abbf63ad78c6bd1266a1051bcecdd4fdb796a"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/132.jpg",
+    "label": 1,
+    "sha256": "053b6dad90810536230c6df2889b0456ad46ccc3aa97531e06b003aabfc811af"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/134.jpg",
+    "label": 1,
+    "sha256": "ecb80e05954ea33a7b0dbbe7d7e2a6d842e79dc8f3bc5bbacd63b33a4b0ac926"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/135.jpg",
+    "label": 1,
+    "sha256": "098ff50c0b506a43ad5343ddb2bc6ff2eaafce8e4185cd992a09ed6689560b6f"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/136.jpg",
+    "label": 1,
+    "sha256": "4e5d6cb8d4465425c536c48ac1c4453022ac280378834689ef7444a2e613afa9"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/69.jpg",
+    "label": 1,
+    "sha256": "b7672b2def56ab724c8f3402ed9930466b7d018d0d562518d1e9cab82193db37"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/70.jpg",
+    "label": 1,
+    "sha256": "6f85ed07029db1a9f0189e43a32fd5d9cdc445ccc8f0c62b1201c13d7cd3f5a5"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/72.jpg",
+    "label": 1,
+    "sha256": "9c3403bcf327feaca3c4b5286c347f157c6879cb1e01f6c6601f0b8b5f7945d1"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/73.jpg",
+    "label": 1,
+    "sha256": "4ab3474c73c6b9a8c4cad962fdf2216e2048cb3785efc4f20181bdf6f5d33775"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/76.jpg",
+    "label": 1,
+    "sha256": "97fe874717ca4fe9e919d9dbc9bdd9a7cec6fd3c56da5c401f84008c0743f8c2"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/77.jpg",
+    "label": 1,
+    "sha256": "b5a6244ca61fb0609b37ce14288fc34a8eadf53eebd83b1721e61fcf9c12bb3f"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/78.jpg",
+    "label": 1,
+    "sha256": "32a27d735ad4bb57a02b5e6b4f410ae39039c6c48250ffac3663115c56bc3d89"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/79.jpg",
+    "label": 1,
+    "sha256": "6c86bdda878344408c7cafa383ed231a2ea3b61bf2ff11472288eb41460db453"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/80.jpg",
+    "label": 1,
+    "sha256": "cf43cc6a7e07e31dbf25dd32875665bdee835b4d6072697336cda8f10872d3aa"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/81.jpg",
+    "label": 1,
+    "sha256": "33d1f80bce089a9ba2d7b8bd79c79f172ed65fe7efc9f3e3bd2d499c68b8c7c4"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/82.jpg",
+    "label": 1,
+    "sha256": "cfe8ff23679f70d31b4df12da32abcdff7981557c34b8878bc00ac5e94afc056"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/83.jpg",
+    "label": 1,
+    "sha256": "6ac1313ceaa1b2df4132e97d1514619297317828a961b97868091fbb8fd953a3"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/84.jpg",
+    "label": 1,
+    "sha256": "aa3af9c14d5e527eba8868e2470b74b8333b11ab0baf21d2e6efbf214ccb401d"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/85.jpg",
+    "label": 1,
+    "sha256": "bbb1c3c678bba7a104d6f080d2ae979438b0c5ffd301c2f406f1a9a521899266"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/86.jpg",
+    "label": 1,
+    "sha256": "0c4237b0cb314a9050fe85f845c5c2ec2372b396c69221d85e7bfa57578cc0c3"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/87.jpg",
+    "label": 1,
+    "sha256": "d2b3de5f0ae548074ddffd4e7dbaee141504a1f1091ea887a85b7449c45f060b"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/88.jpg",
+    "label": 1,
+    "sha256": "7f8d09bdc37a4c7ee60add90803e893fcf51bd0dfe1659388ec5e893fb6b2feb"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/91.jpg",
+    "label": 1,
+    "sha256": "33ef7b9c11f5bce0970ceb1836648784be17a45082d7b202fd0985da0602f60d"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/94.jpg",
+    "label": 1,
+    "sha256": "51d56ad6f6e304e742038c02e239b902c68b7a1b1d540ef1e59944ba3668b967"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/96.jpg",
+    "label": 1,
+    "sha256": "c2879051b15de84ed2185404d37c571431f6a84aa2d582815fc58b8566f9154f"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/97.jpg",
+    "label": 1,
+    "sha256": "82997fdaa2e88321cdb0c04e3b98a41f6731a6f817be78c161ddd70fe30c3731"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/98.jpg",
+    "label": 1,
+    "sha256": "8672a132f9478310f603077d3df79fa594a68b94abb1db87dde2438794c3c749"
+  },
+  {
+    "split": "train",
+    "path": "data/train/muffin/99.jpg",
+    "label": 1,
+    "sha256": "63b8a244ba260f74b23a291037722e8ead2409f23d1c66c19429f87e40eb36ce"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/chihuahua/21.jpg",
+    "label": 0,
+    "sha256": "be52f8fce14cc606558dc37a1d1d6ffc00c38abf5f73c71119067cd5cd246936"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/chihuahua/27.jpg",
+    "label": 0,
+    "sha256": "fed6ca914d8a8fc10f52e8530fe54778f4e30460235bb586dea4440f97e30dba"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/chihuahua/34.jpg",
+    "label": 0,
+    "sha256": "d2e68ac4f62173e7e713810e99a1a37def3aeb0a728e8252e83c26cc03328e54"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/chihuahua/35.jpg",
+    "label": 0,
+    "sha256": "860989f5a9f0aab68eacdb91698c888e79af37f1779d1d32002ed2d3fff2234c"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/chihuahua/39.jpg",
+    "label": 0,
+    "sha256": "1a761c854642c47888b8b77a9feb6cebf3576630acca0acd7ef29d91e6e0e091"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/chihuahua/43.jpg",
+    "label": 0,
+    "sha256": "5d2e2cb6177d2049d679c48f5f40b6491c73d73c1cc3e2f10d83829cf38e890c"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/chihuahua/44.jpg",
+    "label": 0,
+    "sha256": "3f3281ebc6b2963537b2a73060e7be16320c3359736c9571e65da873db6b8594"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/chihuahua/46.jpg",
+    "label": 0,
+    "sha256": "3911934233fca77df0495f744dde3ae34914c787ad968805191d8b30e97f36e9"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/chihuahua/48.jpg",
+    "label": 0,
+    "sha256": "2f04070c2bdb29a29a7021d1a940a4dea800ea2e7c4b4876bbf6005b4789dc0e"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/chihuahua/51.jpg",
+    "label": 0,
+    "sha256": "61aaec90118cfae7659e0511b28ee4616314c4c97b618af3646c0ea678b870c3"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/chihuahua/52.jpg",
+    "label": 0,
+    "sha256": "ae8980b155558e5479dbfa59bb25a70f0bf7289e1e648e78e67cf4cb2b54da4b"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/chihuahua/67.jpg",
+    "label": 0,
+    "sha256": "0869cb9c5ad6661d784d6f97565eb52c49635ee2a12fb3b87a9a7c9c54fc3594"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/chihuahua/8.jpg",
+    "label": 0,
+    "sha256": "90e03a7c394b4191f0649df5c544a5d9eebad2343d3f420add97c3acdd06eaf5"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/chihuahua/cashew13.jpg",
+    "label": 0,
+    "sha256": "f56b0fdc714c9f802e48ec18b5b0b04eea29bfd6a55d6db025f74eb1459ad726"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/chihuahua/cashew4.jpg",
+    "label": 0,
+    "sha256": "4741876eb53fae0625d7bf31bbc9ece17944961b6a39b93414e4183db9697929"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/chihuahua/cashew6.jpg",
+    "label": 0,
+    "sha256": "caa06227a234878fb6c835182463eeb891be535fc3aa90033ff8b8bd1a383304"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/chihuahua/cashew7.jpg",
+    "label": 0,
+    "sha256": "61d5b78b7a4f7a4f55b956d48bcb586e174f77584c3a191ee976ea0d49b418cb"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/muffin/101.jpg",
+    "label": 1,
+    "sha256": "51177971e8f255cc2af71e1e59289c315a03fee16dadd824082f6c42d8e4c1cd"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/muffin/105.jpg",
+    "label": 1,
+    "sha256": "f4dd58f1a3c6286f734cc8f45534ebe7c101ffd3a9d987e02e5afa45dcf55978"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/muffin/108.jpg",
+    "label": 1,
+    "sha256": "8fe70163f660975f220406017a3adb9a1c29d7041d3302cbced0599fcb93458a"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/muffin/122.jpg",
+    "label": 1,
+    "sha256": "0a2958583f6ddeef17d6450ea85bca74a4532edf09c3b6b8a5df1c193e09cddf"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/muffin/133.jpg",
+    "label": 1,
+    "sha256": "a9783174abbb4a6a4b41a3e94465555e073de68478b50e6bcca53c61e652cb2d"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/muffin/71.jpg",
+    "label": 1,
+    "sha256": "f2365cbd4f162abc7298dce8649709f5c02c6c148ca5fa631917a34cf42ab806"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/muffin/74.jpg",
+    "label": 1,
+    "sha256": "095e41b2d519392cdbbc8ee9faa74d3aeb16bac9b79f1b14051b60efabd2d5b2"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/muffin/75.jpg",
+    "label": 1,
+    "sha256": "d0b1c9f0ad5a43e497f5596f822f33f229f1e5008ed0adf31c627a7d40f5f4e4"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/muffin/89.jpg",
+    "label": 1,
+    "sha256": "752cb95711e136dbc0c0a3937b7512bdd6d048eaa15f55ac1fc1862181968021"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/muffin/90.jpg",
+    "label": 1,
+    "sha256": "fa618970661b7b1d294a55fcad858354896e48afcd4ec5a2f4595a55c869888b"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/muffin/92.jpg",
+    "label": 1,
+    "sha256": "b489e1d6a2e22478dc740edf5b51388e944abffec460f999f1ada9e5215d6509"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/muffin/93.jpg",
+    "label": 1,
+    "sha256": "e308b21f0537eb08c9bab206261e6995d2a2f637b7dea009d0a2c67b2af14851"
+  },
+  {
+    "split": "validation",
+    "path": "data/validation/muffin/95.jpg",
+    "label": 1,
+    "sha256": "fc865c0187b2bf1d2298e0ca3fd8cdbec989ba5e754d2800629fe75f51d5fff5"
+  }
+]
