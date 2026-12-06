@@ -18,6 +18,3 @@ Open `MD_Notebook_Ibrahim_Hasan_ITAI.ipynb` in Jupyter/Colab from this directory
 
 ## Data and source credits
 MNIST comes from the public torchvision-compatible archive URLs listed in the notebook. The recovered blank public ITAI 2376 template is credited in the notebook and repository SOURCES.md. CLIP is `openai/clip-vit-base-patch32`, revision `3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268`. The six-page report explains the measured results. Codex assisted implementation, execution and analysis. Portfolio assembly did not rerun training.
-
-## Submission status
-Submitted to Canvas by the main chat on December 6, 2026 at 2:27 p.m. Central; both required files appear in the verified receipt. Canvas marks this submission late. No Canvas action was performed by this portfolio chat.
