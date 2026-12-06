@@ -1,0 +1,62 @@
+[
+  {
+    "file": "sample_image.png",
+    "source_cell_index": 6,
+    "source_output_index": 0,
+    "sha256": "ef12e582a4397bcb7da38b779e156599afac0c82a57ca6b72bb5f00c1844e960"
+  },
+  {
+    "file": "sample_detection.png",
+    "source_cell_index": 10,
+    "source_output_index": 3,
+    "sha256": "15c12ec41a18a22f8a2694309368b17a29dc17f92eb9cf3944e49255ad31b39d"
+  },
+  {
+    "file": "custom_detection.png",
+    "source_cell_index": 14,
+    "source_output_index": 3,
+    "sha256": "2703533855d0280d8153e187d2eab4a25247c8cadee3ecea76fec170b3c2be6b"
+  },
+  {
+    "file": "threshold_comparison.png",
+    "source_cell_index": 17,
+    "source_output_index": 0,
+    "sha256": "75927526a394a8002c5bd457e7b941b610fdfd1a7b1a690b73e574b888cdd02a"
+  },
+  {
+    "file": "sample_segmentation.png",
+    "source_cell_index": 21,
+    "source_output_index": 3,
+    "sha256": "dde7db0a873ebc62c2c73af7731bc0c253fd041486927222391c0382fd45652e"
+  },
+  {
+    "file": "single_mask.png",
+    "source_cell_index": 23,
+    "source_output_index": 1,
+    "sha256": "5acba9ae0215cf8e08906119892cc55f577074530a818933ed4427435c5946c2"
+  },
+  {
+    "file": "boxes_and_masks.png",
+    "source_cell_index": 25,
+    "source_output_index": 0,
+    "sha256": "05d33e8add078966e5cc7f5ebdfc9b7699b02590a8bc96995c6eea72e7714688"
+  },
+  {
+    "file": "custom_segmentation.png",
+    "source_cell_index": 27,
+    "source_output_index": 3,
+    "sha256": "c11edc6673650a4c469c1f38291ea4e6d14d0114056b0aa76486a1d7d7b9c50f"
+  },
+  {
+    "file": "sam_masks.png",
+    "source_cell_index": 32,
+    "source_output_index": 3,
+    "sha256": "4cc454da0c0263f8d0fa636b66a907c02a6b2df0103cb7817187c5a4c117a1b4"
+  },
+  {
+    "file": "iou_visualization.png",
+    "source_cell_index": 35,
+    "source_output_index": 0,
+    "sha256": "f2726be098cc4e9834f07b3021e189a89ad0a675ebe3854e9cfd9f54f1ce2d2a"
+  }
+]

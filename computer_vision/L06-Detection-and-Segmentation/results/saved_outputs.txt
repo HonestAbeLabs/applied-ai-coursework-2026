@@ -1,0 +1,273 @@
+CELL 4, OUTPUT 0
+Setup complete. Local CPU execution; no cloud API or GPU required.
+{'python': '3.14.3', 'ultralytics': '8.4.211', 'torch': '2.15.0', 'device': 'cpu'}
+
+
+CELL 6, OUTPUT 1
+Image size: 810 wide by 1080 tall pixels
+
+
+CELL 8, OUTPUT 0
+YOLO11 nano loaded.
+Number of object classes it knows: 80
+First ten classes: ['person', 'bicycle', 'car', 'motorcycle', 'airplane', 'bus', 'train', 'truck', 'boat', 'traffic light']
+
+
+CELL 10, OUTPUT 0
+
+
+
+CELL 10, OUTPUT 1
+image 1/1 [local workspace path removed]
+
+
+CELL 10, OUTPUT 2
+Speed: 6.3ms preprocess, 51.1ms inference, 4.6ms postprocess per image at shape (1, 3, 640, 480)
+
+
+CELL 12, OUTPUT 0
+DETECTED OBJECTS
+==================================================
+  bus             confidence: 94.04%    box: (3, 229) to (796, 728)
+  person          confidence: 88.84%    box: (670, 394) to (809, 878)
+  person          confidence: 87.88%    box: (47, 399) to (239, 904)
+  person          confidence: 85.64%    box: (223, 408) to (344, 860)
+  person          confidence: 62.35%    box: (0, 556) to (68, 872)
+
+Total objects detected: 5
+
+
+CELL 14, OUTPUT 0
+
+
+
+CELL 14, OUTPUT 1
+image 1/1 [local workspace path removed]
+
+
+CELL 14, OUTPUT 2
+Speed: 2.8ms preprocess, 25.6ms inference, 0.4ms postprocess per image at shape (1, 3, 384, 640)
+
+
+CELL 14, OUTPUT 4
+Detected:
+  person (84%)
+  person (77%)
+  tie (46%)
+
+
+CELL 17, OUTPUT 1
+Threshold -> detection count: {'0.1': 6, '0.25': 5, '0.7': 4}
+Same image, model, image size and NMS IoU; only confidence cutoff varies.
+
+
+CELL 21, OUTPUT 0
+
+
+
+CELL 21, OUTPUT 1
+image 1/1 [local workspace path removed]
+
+
+CELL 21, OUTPUT 2
+Speed: 1.3ms preprocess, 80.1ms inference, 7.8ms postprocess per image at shape (1, 3, 640, 480)
+
+
+CELL 23, OUTPUT 0
+Number of objects with masks: 6
+Each mask shape: torch.Size([1080, 810])    (this is height x width, one pixel per cell)
+
+
+
+CELL 25, OUTPUT 1
+Same image, two different levels of detail.
+Detection is faster. Segmentation gives more precise outlines.
+
+
+CELL 27, OUTPUT 0
+
+
+
+CELL 27, OUTPUT 1
+image 1/1 [local workspace path removed]
+
+
+CELL 27, OUTPUT 2
+Speed: 1.1ms preprocess, 63.6ms inference, 2.7ms postprocess per image at shape (1, 3, 384, 640)
+
+
+CELL 27, OUTPUT 4
+YOLO11-seg produced 3 masks.
+Look at the visualization above and judge:
+  • Are the masks tight around the objects, or sloppy?
+  • Did any objects get missed?
+
+
+CELL 30, OUTPUT 0
+SAM 2.1 small loaded (the SAM 2 family).
+SAM produces masks from spatial prompts; it does not classify them into COCO categories.
+
+
+CELL 32, OUTPUT 0
+
+
+
+CELL 32, OUTPUT 1
+image 1/1 [local workspace path removed]
+
+
+CELL 32, OUTPUT 2
+Speed: 6.3ms preprocess, 716.1ms inference, 5.4ms postprocess per image at shape (1, 3, 1024, 1024)
+
+
+CELL 32, OUTPUT 4
+YOLO box prompts: 5; SAM masks returned: 5
+Semantic labels come from YOLO only: ['bus', 'person', 'person', 'person', 'person']
+Mask quality is inspected visually, not measured against ground-truth masks.
+
+
+CELL 35, OUTPUT 1
+Calculated IoU values: [0.9025, 0.2857142857142857, 0.025]
+IoU checks passed: identical, disjoint, and known partial-overlap boxes.
+
+
+CELL 36, OUTPUT 0
+{
+  "sample_detection": [
+    {
+      "label": "bus",
+      "confidence": 0.9403764009475708,
+      "xyxy": [
+        3.7987804412841797,
+        229.38475036621094,
+        796.2316284179688,
+        728.3489379882812
+      ]
+    },
+    {
+      "label": "person",
+      "confidence": 0.8883681297302246,
+      "xyxy": [
+        670.9692993164062,
+        394.88909912109375,
+        809.810302734375,
+        878.68994140625
+      ]
+    },
+    {
+      "label": "person",
+      "confidence": 0.8788212537765503,
+      "xyxy": [
+        47.4273681640625,
+        399.5662841796875,
+        239.4169921875,
+        904.1893310546875
+      ]
+    },
+    {
+      "label": "person",
+      "confidence": 0.8564199209213257,
+      "xyxy": [
+        223.08409118652344,
+        408.7216491699219,
+        344.4901123046875,
+        860.4142456054688
+      ]
+    },
+    {
+      "label": "person",
+      "confidence": 0.6234585642814636,
+      "xyxy": [
+        0.023818016052246094,
+        556.0902709960938,
+        68.76541137695312,
+        872.330810546875
+      ]
+    }
+  ],
+  "custom_detection": [
+    {
+      "label": "person",
+      "confidence": 0.8429204821586609,
+      "xyxy": [
+        748.4716796875,
+        41.7999267578125,
+        1148.051513671875,
+        711.036865234375
+      ]
+    },
+    {
+      "label": "person",
+      "confidence": 0.771008312702179,
+      "xyxy": [
+        148.72433471679688,
+        203.34144592285156,
+        1126.203369140625,
+        714.96240234375
+      ]
+    },
+    {
+      "label": "tie",
+      "confidence": 0.4568011164665222,
+      "xyxy": [
+        361.52069091796875,
+        437.77679443359375,
+        524.5833129882812,
+        717.2893676757812
+      ]
+    }
+  ],
+  "threshold_counts": {
+    "0.1": 6,
+    "0.25": 5,
+    "0.7": 4
+  },
+  "sample_mask_count": 6,
+  "custom_mask_count": 3,
+  "custom_segmentation": [
+    {
+      "label": "person",
+      "confidence": 0.9065708518028259,
+      "xyxy": [
+        747.2784423828125,
+        42.04998779296875,
+        1148.1300048828125,
+        711.4556274414062
+      ]
+    },
+    {
+      "label": "person",
+      "confidence": 0.834722638130188,
+      "xyxy": [
+        119.14035034179688,
+        201.6697998046875,
+        1068.24853515625,
+        715.2139892578125
+      ]
+    },
+    {
+      "label": "tie",
+      "confidence": 0.32984471321105957,
+      "xyxy": [
+        440.69635009765625,
+        437.8335266113281,
+        517.2379760742188,
+        716.410400390625
+      ]
+    }
+  ],
+  "sam_prompt_count": 5,
+  "sam_mask_count": 5,
+  "iou_values": [
+    0.9025,
+    0.2857142857142857,
+    0.025
+  ],
+  "environment": {
+    "python": "3.14.3",
+    "ultralytics": "8.4.211",
+    "torch": "2.15.0",
+    "device": "cpu"
+  }
+}
+
