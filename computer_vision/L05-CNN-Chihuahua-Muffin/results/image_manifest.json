@@ -1,0 +1,20 @@
+[
+  {
+    "file": "prediction_grid.png",
+    "source_cell_index": 25,
+    "source_output_index": 1,
+    "sha256": "f151ec496e63e39ad71c8f8c9c01651bf8e05b50843d205d0269387ae9863190"
+  },
+  {
+    "file": "learning_curves.png",
+    "source_cell_index": 30,
+    "source_output_index": 1,
+    "sha256": "4e125d021b1b17229d68fef712bc8e441d134cc02152f1df4fafc1ffb58d1886"
+  },
+  {
+    "file": "baseline_errors.png",
+    "source_cell_index": 30,
+    "source_output_index": 2,
+    "sha256": "55150e14a6c0e388b82072e5f52b76c93458e8372fc9429707310d28f152311b"
+  }
+]

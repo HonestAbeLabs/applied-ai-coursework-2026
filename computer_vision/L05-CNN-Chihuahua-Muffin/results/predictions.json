@@ -1,0 +1,1262 @@
+[
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/chihuahua/21.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/chihuahua/27.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/chihuahua/34.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/chihuahua/35.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/chihuahua/39.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/chihuahua/43.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/chihuahua/44.jpg",
+    "actual": 0,
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/chihuahua/46.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/chihuahua/48.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/chihuahua/51.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/chihuahua/52.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/chihuahua/67.jpg",
+    "actual": 0,
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/chihuahua/8.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/chihuahua/cashew13.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/chihuahua/cashew4.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/chihuahua/cashew6.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/chihuahua/cashew7.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/muffin/101.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/muffin/105.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/muffin/108.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/muffin/122.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/muffin/133.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/muffin/71.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/muffin/74.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/muffin/75.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/muffin/89.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/muffin/90.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/muffin/92.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/muffin/93.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_baseline_10",
+    "path": "data/validation/muffin/95.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/chihuahua/21.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/chihuahua/27.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/chihuahua/34.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/chihuahua/35.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/chihuahua/39.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/chihuahua/43.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/chihuahua/44.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/chihuahua/46.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/chihuahua/48.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/chihuahua/51.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/chihuahua/52.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/chihuahua/67.jpg",
+    "actual": 0,
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/chihuahua/8.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/chihuahua/cashew13.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/chihuahua/cashew4.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/chihuahua/cashew6.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/chihuahua/cashew7.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/muffin/101.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/muffin/105.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/muffin/108.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/muffin/122.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/muffin/133.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/muffin/71.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/muffin/74.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/muffin/75.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/muffin/89.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/muffin/90.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/muffin/92.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/muffin/93.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_epochs_20",
+    "path": "data/validation/muffin/95.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/chihuahua/21.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/chihuahua/27.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/chihuahua/34.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/chihuahua/35.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/chihuahua/39.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/chihuahua/43.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/chihuahua/44.jpg",
+    "actual": 0,
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/chihuahua/46.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/chihuahua/48.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/chihuahua/51.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/chihuahua/52.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/chihuahua/67.jpg",
+    "actual": 0,
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/chihuahua/8.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/chihuahua/cashew13.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/chihuahua/cashew4.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/chihuahua/cashew6.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/chihuahua/cashew7.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/muffin/101.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/muffin/105.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/muffin/108.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/muffin/122.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/muffin/133.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/muffin/71.jpg",
+    "actual": 1,
+    "predicted": 0,
+    "correct": false
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/muffin/74.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/muffin/75.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/muffin/89.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/muffin/90.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/muffin/92.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/muffin/93.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_lr_0001",
+    "path": "data/validation/muffin/95.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/chihuahua/21.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/chihuahua/27.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/chihuahua/34.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/chihuahua/35.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/chihuahua/39.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/chihuahua/43.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/chihuahua/44.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/chihuahua/46.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/chihuahua/48.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/chihuahua/51.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/chihuahua/52.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/chihuahua/67.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/chihuahua/8.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/chihuahua/cashew13.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/chihuahua/cashew4.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/chihuahua/cashew6.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/chihuahua/cashew7.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/muffin/101.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/muffin/105.jpg",
+    "actual": 1,
+    "predicted": 0,
+    "correct": false
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/muffin/108.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/muffin/122.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/muffin/133.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/muffin/71.jpg",
+    "actual": 1,
+    "predicted": 0,
+    "correct": false
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/muffin/74.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/muffin/75.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/muffin/89.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/muffin/90.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/muffin/92.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/muffin/93.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "CNN_four_blocks",
+    "path": "data/validation/muffin/95.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/chihuahua/21.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/chihuahua/27.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/chihuahua/34.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/chihuahua/35.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/chihuahua/39.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/chihuahua/43.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/chihuahua/44.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/chihuahua/46.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/chihuahua/48.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/chihuahua/51.jpg",
+    "actual": 0,
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/chihuahua/52.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/chihuahua/67.jpg",
+    "actual": 0,
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/chihuahua/8.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/chihuahua/cashew13.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/chihuahua/cashew4.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/chihuahua/cashew6.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/chihuahua/cashew7.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/muffin/101.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/muffin/105.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/muffin/108.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/muffin/122.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/muffin/133.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/muffin/71.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/muffin/74.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/muffin/75.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/muffin/89.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/muffin/90.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/muffin/92.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/muffin/93.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "MLP_original_settings",
+    "path": "data/validation/muffin/95.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/chihuahua/21.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/chihuahua/27.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/chihuahua/34.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/chihuahua/35.jpg",
+    "actual": 0,
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/chihuahua/39.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/chihuahua/43.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/chihuahua/44.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/chihuahua/46.jpg",
+    "actual": 0,
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/chihuahua/48.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/chihuahua/51.jpg",
+    "actual": 0,
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/chihuahua/52.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/chihuahua/67.jpg",
+    "actual": 0,
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/chihuahua/8.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/chihuahua/cashew13.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/chihuahua/cashew4.jpg",
+    "actual": 0,
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/chihuahua/cashew6.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/chihuahua/cashew7.jpg",
+    "actual": 0,
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/muffin/101.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/muffin/105.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/muffin/108.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/muffin/122.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/muffin/133.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/muffin/71.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/muffin/74.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/muffin/75.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/muffin/89.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/muffin/90.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/muffin/92.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/muffin/93.jpg",
+    "actual": 1,
+    "predicted": 0,
+    "correct": false
+  },
+  {
+    "run": "MLP_matched_settings",
+    "path": "data/validation/muffin/95.jpg",
+    "actual": 1,
+    "predicted": 1,
+    "correct": true
+  }
+]
