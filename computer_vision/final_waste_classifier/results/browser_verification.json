@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "checks": [
+    "No file message",
+    "Browser upload plastic success",
+    "Browser upload known tissue error",
+    "No JavaScript runtime errors"
+  ],
+  "narration_recorded": false
+}

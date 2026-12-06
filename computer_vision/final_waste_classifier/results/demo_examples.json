@@ -1,0 +1,32 @@
+{
+  "success": {
+    "path": "dataset-resized/plastic/plastic10.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9999502897262573,
+    "correct": true
+  },
+  "failures": [
+    {
+      "path": "dataset-resized/trash/trash89.jpg",
+      "true": "trash",
+      "predicted": "paper",
+      "confidence": 0.999996542930603,
+      "correct": false
+    },
+    {
+      "path": "dataset-resized/paper/paper409.jpg",
+      "true": "paper",
+      "predicted": "cardboard",
+      "confidence": 0.9994097948074341,
+      "correct": false
+    },
+    {
+      "path": "dataset-resized/plastic/plastic459.jpg",
+      "true": "plastic",
+      "predicted": "trash",
+      "confidence": 0.9990505576133728,
+      "correct": false
+    }
+  ]
+}

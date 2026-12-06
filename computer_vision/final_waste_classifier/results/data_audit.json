@@ -1,0 +1,56 @@
+{
+  "raw_images": 2527,
+  "conflicting_groups": 3,
+  "conflicting_files_excluded": 6,
+  "same_label_duplicates_excluded": 0,
+  "retained_images": 2521,
+  "conflicts": [
+    {
+      "sha256_pixels": "684010bfdc81e925e7be6b70521ce2169c41e63d88a75ee7a3451683df38278d",
+      "files": [
+        {
+          "path": "dataset-resized/glass/glass115.jpg",
+          "label": 1,
+          "sha256_pixels": "684010bfdc81e925e7be6b70521ce2169c41e63d88a75ee7a3451683df38278d"
+        },
+        {
+          "path": "dataset-resized/metal/metal91.jpg",
+          "label": 2,
+          "sha256_pixels": "684010bfdc81e925e7be6b70521ce2169c41e63d88a75ee7a3451683df38278d"
+        }
+      ]
+    },
+    {
+      "sha256_pixels": "25fbdb9baa0a577acbab2a31896f96c4451d6df8b0f9f59cdf52734db579c100",
+      "files": [
+        {
+          "path": "dataset-resized/glass/glass176.jpg",
+          "label": 1,
+          "sha256_pixels": "25fbdb9baa0a577acbab2a31896f96c4451d6df8b0f9f59cdf52734db579c100"
+        },
+        {
+          "path": "dataset-resized/plastic/plastic152.jpg",
+          "label": 4,
+          "sha256_pixels": "25fbdb9baa0a577acbab2a31896f96c4451d6df8b0f9f59cdf52734db579c100"
+        }
+      ]
+    },
+    {
+      "sha256_pixels": "0d1773b331b5c727c6546f213437b508f40976b9c59e088f777eb57fbedd0548",
+      "files": [
+        {
+          "path": "dataset-resized/glass/glass389.jpg",
+          "label": 1,
+          "sha256_pixels": "0d1773b331b5c727c6546f213437b508f40976b9c59e088f777eb57fbedd0548"
+        },
+        {
+          "path": "dataset-resized/plastic/plastic332.jpg",
+          "label": 4,
+          "sha256_pixels": "0d1773b331b5c727c6546f213437b508f40976b9c59e088f777eb57fbedd0548"
+        }
+      ]
+    }
+  ],
+  "same_label_duplicates": [],
+  "policy": "Exclude every member of a conflicting-label exact-pixel group; retain first sorted representative of each same-label group. Original data remain unchanged."
+}

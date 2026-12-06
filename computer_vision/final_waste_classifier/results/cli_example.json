@@ -1,0 +1,21 @@
+{
+  "category": "plastic",
+  "model_score": 0.9999502897262573,
+  "review_suggested": false,
+  "top_three": [
+    {
+      "category": "plastic",
+      "score": 0.9999502897262573
+    },
+    {
+      "category": "paper",
+      "score": 3.7285633879946545e-05
+    },
+    {
+      "category": "metal",
+      "score": 1.1270604773017112e-05
+    }
+  ],
+  "elapsed_ms": 96.901,
+  "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+}

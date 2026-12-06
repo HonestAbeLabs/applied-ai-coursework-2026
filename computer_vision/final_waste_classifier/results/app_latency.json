@@ -1,0 +1,1164 @@
+{
+  "n": 50,
+  "warmups": 5,
+  "seed": 1378,
+  "device": "CPU",
+  "cpu": "Apple M5",
+  "threads": 4,
+  "median_ms": 33.659,
+  "p95_ms": 35.152300000000004,
+  "max_ms": 35.826,
+  "scope": "JPEG decode, EXIF orientation, RGB conversion, pretrained resize/crop/normalization, backbone, head, top-three output. Excludes model load, process start, browser and HTTP overhead.",
+  "samples": [
+    {
+      "path": "dataset-resized/glass/glass321.jpg",
+      "true": "glass",
+      "category": "glass",
+      "model_score": 0.9999208450317383,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "glass",
+          "score": 0.9999208450317383
+        },
+        {
+          "category": "plastic",
+          "score": 4.2868956370512024e-05
+        },
+        {
+          "category": "trash",
+          "score": 2.3114691430237144e-05
+        }
+      ],
+      "elapsed_ms": 33.214,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/paper/paper16.jpg",
+      "true": "paper",
+      "category": "paper",
+      "model_score": 1.0,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "paper",
+          "score": 1.0
+        },
+        {
+          "category": "plastic",
+          "score": 6.8316694523673505e-09
+        },
+        {
+          "category": "glass",
+          "score": 3.5969345280051357e-09
+        }
+      ],
+      "elapsed_ms": 35.277,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/cardboard/cardboard144.jpg",
+      "true": "cardboard",
+      "category": "paper",
+      "model_score": 0.9843420386314392,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "paper",
+          "score": 0.9843420386314392
+        },
+        {
+          "category": "trash",
+          "score": 0.010381772182881832
+        },
+        {
+          "category": "cardboard",
+          "score": 0.0052176350727677345
+        }
+      ],
+      "elapsed_ms": 33.196,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/paper/paper453.jpg",
+      "true": "paper",
+      "category": "paper",
+      "model_score": 0.9999982118606567,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "paper",
+          "score": 0.9999982118606567
+        },
+        {
+          "category": "cardboard",
+          "score": 1.1977143685726332e-06
+        },
+        {
+          "category": "trash",
+          "score": 5.634470312543272e-07
+        }
+      ],
+      "elapsed_ms": 33.196,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/glass/glass288.jpg",
+      "true": "glass",
+      "category": "glass",
+      "model_score": 0.8149659037590027,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "glass",
+          "score": 0.8149659037590027
+        },
+        {
+          "category": "plastic",
+          "score": 0.1657934933900833
+        },
+        {
+          "category": "trash",
+          "score": 0.013755474239587784
+        }
+      ],
+      "elapsed_ms": 34.024,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/glass/glass250.jpg",
+      "true": "glass",
+      "category": "glass",
+      "model_score": 0.9999927282333374,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "glass",
+          "score": 0.9999927282333374
+        },
+        {
+          "category": "plastic",
+          "score": 3.8028679227863904e-06
+        },
+        {
+          "category": "metal",
+          "score": 3.4451295505277812e-06
+        }
+      ],
+      "elapsed_ms": 33.431,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/plastic/plastic174.jpg",
+      "true": "plastic",
+      "category": "glass",
+      "model_score": 0.9986814856529236,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "glass",
+          "score": 0.9986814856529236
+        },
+        {
+          "category": "plastic",
+          "score": 0.0013181305257603526
+        },
+        {
+          "category": "trash",
+          "score": 3.920634981113835e-07
+        }
+      ],
+      "elapsed_ms": 33.72,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/paper/paper251.jpg",
+      "true": "paper",
+      "category": "trash",
+      "model_score": 0.9911602139472961,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "trash",
+          "score": 0.9911602139472961
+        },
+        {
+          "category": "plastic",
+          "score": 0.0045199766755104065
+        },
+        {
+          "category": "paper",
+          "score": 0.004286997020244598
+        }
+      ],
+      "elapsed_ms": 33.925,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/cardboard/cardboard223.jpg",
+      "true": "cardboard",
+      "category": "cardboard",
+      "model_score": 0.9169974327087402,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "cardboard",
+          "score": 0.9169974327087402
+        },
+        {
+          "category": "paper",
+          "score": 0.08300257474184036
+        },
+        {
+          "category": "plastic",
+          "score": 1.2046622366312931e-08
+        }
+      ],
+      "elapsed_ms": 33.724,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/paper/paper385.jpg",
+      "true": "paper",
+      "category": "paper",
+      "model_score": 0.9999790191650391,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "paper",
+          "score": 0.9999790191650391
+        },
+        {
+          "category": "trash",
+          "score": 1.8126083887182176e-05
+        },
+        {
+          "category": "plastic",
+          "score": 2.7791475076810457e-06
+        }
+      ],
+      "elapsed_ms": 33.179,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/cardboard/cardboard111.jpg",
+      "true": "cardboard",
+      "category": "cardboard",
+      "model_score": 0.9999997615814209,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "cardboard",
+          "score": 0.9999997615814209
+        },
+        {
+          "category": "paper",
+          "score": 2.6332875791013066e-07
+        },
+        {
+          "category": "metal",
+          "score": 4.958694077572545e-08
+        }
+      ],
+      "elapsed_ms": 33.546,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/plastic/plastic17.jpg",
+      "true": "plastic",
+      "category": "plastic",
+      "model_score": 0.9575170874595642,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "plastic",
+          "score": 0.9575170874595642
+        },
+        {
+          "category": "metal",
+          "score": 0.04237233102321625
+        },
+        {
+          "category": "trash",
+          "score": 6.96238421369344e-05
+        }
+      ],
+      "elapsed_ms": 33.395,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/paper/paper430.jpg",
+      "true": "paper",
+      "category": "paper",
+      "model_score": 0.9997310042381287,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "paper",
+          "score": 0.9997310042381287
+        },
+        {
+          "category": "cardboard",
+          "score": 0.00026292141410522163
+        },
+        {
+          "category": "plastic",
+          "score": 4.134520622756099e-06
+        }
+      ],
+      "elapsed_ms": 33.509,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/paper/paper321.jpg",
+      "true": "paper",
+      "category": "paper",
+      "model_score": 0.9999727010726929,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "paper",
+          "score": 0.9999727010726929
+        },
+        {
+          "category": "glass",
+          "score": 2.594536817923654e-05
+        },
+        {
+          "category": "plastic",
+          "score": 1.249312617801479e-06
+        }
+      ],
+      "elapsed_ms": 33.681,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/plastic/plastic114.jpg",
+      "true": "plastic",
+      "category": "glass",
+      "model_score": 0.8460028171539307,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "glass",
+          "score": 0.8460028171539307
+        },
+        {
+          "category": "trash",
+          "score": 0.1138957142829895
+        },
+        {
+          "category": "plastic",
+          "score": 0.03761124238371849
+        }
+      ],
+      "elapsed_ms": 32.752,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/cardboard/cardboard170.jpg",
+      "true": "cardboard",
+      "category": "cardboard",
+      "model_score": 0.9999978542327881,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "cardboard",
+          "score": 0.9999978542327881
+        },
+        {
+          "category": "paper",
+          "score": 2.110588638970512e-06
+        },
+        {
+          "category": "trash",
+          "score": 8.224390946054427e-09
+        }
+      ],
+      "elapsed_ms": 33.06,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/paper/paper88.jpg",
+      "true": "paper",
+      "category": "paper",
+      "model_score": 0.8438628911972046,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "paper",
+          "score": 0.8438628911972046
+        },
+        {
+          "category": "trash",
+          "score": 0.15555748343467712
+        },
+        {
+          "category": "cardboard",
+          "score": 0.0004329895309638232
+        }
+      ],
+      "elapsed_ms": 32.907,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/metal/metal128.jpg",
+      "true": "metal",
+      "category": "metal",
+      "model_score": 0.999193012714386,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "metal",
+          "score": 0.999193012714386
+        },
+        {
+          "category": "plastic",
+          "score": 0.0006350442417897284
+        },
+        {
+          "category": "trash",
+          "score": 0.00015349204477388412
+        }
+      ],
+      "elapsed_ms": 34.285,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/paper/paper519.jpg",
+      "true": "paper",
+      "category": "paper",
+      "model_score": 0.9999995231628418,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "paper",
+          "score": 0.9999995231628418
+        },
+        {
+          "category": "trash",
+          "score": 4.935210426992853e-07
+        },
+        {
+          "category": "glass",
+          "score": 2.6751722614903883e-08
+        }
+      ],
+      "elapsed_ms": 33.377,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/metal/metal258.jpg",
+      "true": "metal",
+      "category": "metal",
+      "model_score": 1.0,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "metal",
+          "score": 1.0
+        },
+        {
+          "category": "trash",
+          "score": 4.158279942600984e-09
+        },
+        {
+          "category": "plastic",
+          "score": 8.128757666980846e-10
+        }
+      ],
+      "elapsed_ms": 33.31,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/plastic/plastic265.jpg",
+      "true": "plastic",
+      "category": "plastic",
+      "model_score": 0.9999977350234985,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "plastic",
+          "score": 0.9999977350234985
+        },
+        {
+          "category": "glass",
+          "score": 2.155685706384247e-06
+        },
+        {
+          "category": "trash",
+          "score": 7.726132622565274e-08
+        }
+      ],
+      "elapsed_ms": 33.215,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/glass/glass418.jpg",
+      "true": "glass",
+      "category": "glass",
+      "model_score": 0.9500303864479065,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "glass",
+          "score": 0.9500303864479065
+        },
+        {
+          "category": "trash",
+          "score": 0.04365241900086403
+        },
+        {
+          "category": "plastic",
+          "score": 0.006272326689213514
+        }
+      ],
+      "elapsed_ms": 33.213,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/glass/glass436.jpg",
+      "true": "glass",
+      "category": "glass",
+      "model_score": 0.999483585357666,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "glass",
+          "score": 0.999483585357666
+        },
+        {
+          "category": "plastic",
+          "score": 0.0005139363347552717
+        },
+        {
+          "category": "metal",
+          "score": 2.503928953956347e-06
+        }
+      ],
+      "elapsed_ms": 33.799,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/glass/glass476.jpg",
+      "true": "glass",
+      "category": "glass",
+      "model_score": 0.541784405708313,
+      "review_suggested": true,
+      "top_three": [
+        {
+          "category": "glass",
+          "score": 0.541784405708313
+        },
+        {
+          "category": "trash",
+          "score": 0.43644019961357117
+        },
+        {
+          "category": "plastic",
+          "score": 0.02145925536751747
+        }
+      ],
+      "elapsed_ms": 33.436,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/plastic/plastic84.jpg",
+      "true": "plastic",
+      "category": "plastic",
+      "model_score": 0.7421794533729553,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "plastic",
+          "score": 0.7421794533729553
+        },
+        {
+          "category": "metal",
+          "score": 0.2518102824687958
+        },
+        {
+          "category": "glass",
+          "score": 0.003761315019801259
+        }
+      ],
+      "elapsed_ms": 35.2,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/metal/metal122.jpg",
+      "true": "metal",
+      "category": "metal",
+      "model_score": 0.9999973773956299,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "metal",
+          "score": 0.9999973773956299
+        },
+        {
+          "category": "plastic",
+          "score": 1.7701900105748791e-06
+        },
+        {
+          "category": "trash",
+          "score": 6.180617901918595e-07
+        }
+      ],
+      "elapsed_ms": 33.854,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/metal/metal75.jpg",
+      "true": "metal",
+      "category": "metal",
+      "model_score": 0.9979420304298401,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "metal",
+          "score": 0.9979420304298401
+        },
+        {
+          "category": "paper",
+          "score": 0.0012726896675303578
+        },
+        {
+          "category": "cardboard",
+          "score": 0.0007791181560605764
+        }
+      ],
+      "elapsed_ms": 33.637,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/metal/metal36.jpg",
+      "true": "metal",
+      "category": "metal",
+      "model_score": 0.9999852180480957,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "metal",
+          "score": 0.9999852180480957
+        },
+        {
+          "category": "trash",
+          "score": 1.3913207112636883e-05
+        },
+        {
+          "category": "plastic",
+          "score": 3.0056710897952144e-07
+        }
+      ],
+      "elapsed_ms": 33.793,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/glass/glass463.jpg",
+      "true": "glass",
+      "category": "glass",
+      "model_score": 0.36301690340042114,
+      "review_suggested": true,
+      "top_three": [
+        {
+          "category": "glass",
+          "score": 0.36301690340042114
+        },
+        {
+          "category": "plastic",
+          "score": 0.3251473009586334
+        },
+        {
+          "category": "metal",
+          "score": 0.3117936849594116
+        }
+      ],
+      "elapsed_ms": 33.134,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/cardboard/cardboard81.jpg",
+      "true": "cardboard",
+      "category": "cardboard",
+      "model_score": 0.8874313235282898,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "cardboard",
+          "score": 0.8874313235282898
+        },
+        {
+          "category": "paper",
+          "score": 0.10981161892414093
+        },
+        {
+          "category": "trash",
+          "score": 0.002026765141636133
+        }
+      ],
+      "elapsed_ms": 33.339,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/plastic/plastic28.jpg",
+      "true": "plastic",
+      "category": "plastic",
+      "model_score": 0.9959762692451477,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "plastic",
+          "score": 0.9959762692451477
+        },
+        {
+          "category": "trash",
+          "score": 0.0024017852265387774
+        },
+        {
+          "category": "glass",
+          "score": 0.00162165192887187
+        }
+      ],
+      "elapsed_ms": 32.816,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/glass/glass24.jpg",
+      "true": "glass",
+      "category": "glass",
+      "model_score": 0.9636685848236084,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "glass",
+          "score": 0.9636685848236084
+        },
+        {
+          "category": "metal",
+          "score": 0.03631090745329857
+        },
+        {
+          "category": "trash",
+          "score": 1.6829746527946554e-05
+        }
+      ],
+      "elapsed_ms": 34.642,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/plastic/plastic442.jpg",
+      "true": "plastic",
+      "category": "plastic",
+      "model_score": 0.8816314935684204,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "plastic",
+          "score": 0.8816314935684204
+        },
+        {
+          "category": "paper",
+          "score": 0.11355412751436234
+        },
+        {
+          "category": "trash",
+          "score": 0.004524555057287216
+        }
+      ],
+      "elapsed_ms": 34.058,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/cardboard/cardboard194.jpg",
+      "true": "cardboard",
+      "category": "cardboard",
+      "model_score": 1.0,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "cardboard",
+          "score": 1.0
+        },
+        {
+          "category": "paper",
+          "score": 1.0867914207457474e-10
+        },
+        {
+          "category": "trash",
+          "score": 5.699483940357908e-11
+        }
+      ],
+      "elapsed_ms": 33.567,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/glass/glass105.jpg",
+      "true": "glass",
+      "category": "glass",
+      "model_score": 0.9999998807907104,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "glass",
+          "score": 0.9999998807907104
+        },
+        {
+          "category": "plastic",
+          "score": 7.844810312462869e-08
+        },
+        {
+          "category": "metal",
+          "score": 5.764682065034776e-09
+        }
+      ],
+      "elapsed_ms": 34.037,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/cardboard/cardboard24.jpg",
+      "true": "cardboard",
+      "category": "cardboard",
+      "model_score": 1.0,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "cardboard",
+          "score": 1.0
+        },
+        {
+          "category": "paper",
+          "score": 2.3924775049977143e-08
+        },
+        {
+          "category": "trash",
+          "score": 1.1606573480094085e-08
+        }
+      ],
+      "elapsed_ms": 34.673,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/glass/glass324.jpg",
+      "true": "glass",
+      "category": "glass",
+      "model_score": 0.9810125827789307,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "glass",
+          "score": 0.9810125827789307
+        },
+        {
+          "category": "plastic",
+          "score": 0.0189858116209507
+        },
+        {
+          "category": "metal",
+          "score": 9.632965429773321e-07
+        }
+      ],
+      "elapsed_ms": 35.094,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/cardboard/cardboard188.jpg",
+      "true": "cardboard",
+      "category": "cardboard",
+      "model_score": 1.0,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "cardboard",
+          "score": 1.0
+        },
+        {
+          "category": "paper",
+          "score": 2.2291581913691516e-08
+        },
+        {
+          "category": "metal",
+          "score": 9.580611859405508e-10
+        }
+      ],
+      "elapsed_ms": 35.826,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/paper/paper206.jpg",
+      "true": "paper",
+      "category": "paper",
+      "model_score": 1.0,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "paper",
+          "score": 1.0
+        },
+        {
+          "category": "metal",
+          "score": 3.6570309447370164e-08
+        },
+        {
+          "category": "trash",
+          "score": 1.1178119541099818e-09
+        }
+      ],
+      "elapsed_ms": 33.545,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/plastic/plastic425.jpg",
+      "true": "plastic",
+      "category": "plastic",
+      "model_score": 0.9999998807907104,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "plastic",
+          "score": 0.9999998807907104
+        },
+        {
+          "category": "metal",
+          "score": 9.775899911801389e-08
+        },
+        {
+          "category": "glass",
+          "score": 1.9856932098605284e-08
+        }
+      ],
+      "elapsed_ms": 32.917,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/plastic/plastic295.jpg",
+      "true": "plastic",
+      "category": "plastic",
+      "model_score": 0.9992932081222534,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "plastic",
+          "score": 0.9992932081222534
+        },
+        {
+          "category": "trash",
+          "score": 0.0006343488348647952
+        },
+        {
+          "category": "glass",
+          "score": 4.2766529077198356e-05
+        }
+      ],
+      "elapsed_ms": 34.634,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/metal/metal236.jpg",
+      "true": "metal",
+      "category": "metal",
+      "model_score": 0.9999891519546509,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "metal",
+          "score": 0.9999891519546509
+        },
+        {
+          "category": "plastic",
+          "score": 7.2074844865710475e-06
+        },
+        {
+          "category": "glass",
+          "score": 1.716066435619723e-06
+        }
+      ],
+      "elapsed_ms": 32.989,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/glass/glass461.jpg",
+      "true": "glass",
+      "category": "glass",
+      "model_score": 0.992703914642334,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "glass",
+          "score": 0.992703914642334
+        },
+        {
+          "category": "plastic",
+          "score": 0.007289506029337645
+        },
+        {
+          "category": "metal",
+          "score": 6.5293957050016616e-06
+        }
+      ],
+      "elapsed_ms": 32.563,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/glass/glass256.jpg",
+      "true": "glass",
+      "category": "glass",
+      "model_score": 0.9877275228500366,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "glass",
+          "score": 0.9877275228500366
+        },
+        {
+          "category": "metal",
+          "score": 0.011889285407960415
+        },
+        {
+          "category": "plastic",
+          "score": 0.00037946077645756304
+        }
+      ],
+      "elapsed_ms": 34.751,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/plastic/plastic34.jpg",
+      "true": "plastic",
+      "category": "plastic",
+      "model_score": 0.97804194688797,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "plastic",
+          "score": 0.97804194688797
+        },
+        {
+          "category": "metal",
+          "score": 0.014497912488877773
+        },
+        {
+          "category": "glass",
+          "score": 0.004324922803789377
+        }
+      ],
+      "elapsed_ms": 33.965,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/glass/glass124.jpg",
+      "true": "glass",
+      "category": "glass",
+      "model_score": 0.9999946355819702,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "glass",
+          "score": 0.9999946355819702
+        },
+        {
+          "category": "plastic",
+          "score": 5.344527835404733e-06
+        },
+        {
+          "category": "metal",
+          "score": 9.368203990334223e-09
+        }
+      ],
+      "elapsed_ms": 34.276,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/trash/trash83.jpg",
+      "true": "trash",
+      "category": "trash",
+      "model_score": 0.9915763735771179,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "trash",
+          "score": 0.9915763735771179
+        },
+        {
+          "category": "paper",
+          "score": 0.005180165637284517
+        },
+        {
+          "category": "cardboard",
+          "score": 0.0014118404360488057
+        }
+      ],
+      "elapsed_ms": 34.089,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/glass/glass238.jpg",
+      "true": "glass",
+      "category": "glass",
+      "model_score": 0.9996196031570435,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "glass",
+          "score": 0.9996196031570435
+        },
+        {
+          "category": "trash",
+          "score": 0.00023162367870099843
+        },
+        {
+          "category": "cardboard",
+          "score": 6.748698797309771e-05
+        }
+      ],
+      "elapsed_ms": 33.96,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/plastic/plastic116.jpg",
+      "true": "plastic",
+      "category": "plastic",
+      "model_score": 0.9999847412109375,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "plastic",
+          "score": 0.9999847412109375
+        },
+        {
+          "category": "glass",
+          "score": 1.4503287275147159e-05
+        },
+        {
+          "category": "trash",
+          "score": 6.927939466550015e-07
+        }
+      ],
+      "elapsed_ms": 34.187,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    },
+    {
+      "path": "dataset-resized/plastic/plastic475.jpg",
+      "true": "plastic",
+      "category": "glass",
+      "model_score": 0.9126988649368286,
+      "review_suggested": false,
+      "top_three": [
+        {
+          "category": "glass",
+          "score": 0.9126988649368286
+        },
+        {
+          "category": "plastic",
+          "score": 0.08730067312717438
+        },
+        {
+          "category": "trash",
+          "score": 3.989753736277635e-07
+        }
+      ],
+      "elapsed_ms": 33.911,
+      "guidance": "Check local disposal rules. This model estimates material category only. Scores are uncalibrated; the 0.70 review rule is a heuristic."
+    }
+  ]
+}

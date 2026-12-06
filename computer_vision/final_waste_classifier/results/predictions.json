@@ -1,0 +1,2669 @@
+[
+  {
+    "path": "dataset-resized/cardboard/cardboard105.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999997615814209,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard111.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999997615814209,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard112.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999285936355591,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard114.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard120.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999533891677856,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard128.jpg",
+    "true": "cardboard",
+    "predicted": "paper",
+    "confidence": 0.9608797430992126,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard129.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999933242797852,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard134.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9723343253135681,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard139.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999943971633911,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard144.jpg",
+    "true": "cardboard",
+    "predicted": "paper",
+    "confidence": 0.9843419194221497,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard155.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999891519546509,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard156.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard164.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999991655349731,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard165.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard169.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.39535588026046753,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard170.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999978542327881,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard176.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999990463256836,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard182.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9107258319854736,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard185.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.7442401051521301,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard188.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard191.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9626439213752747,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard194.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard205.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999961853027344,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard206.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999690055847168,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard207.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard208.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999996423721313,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard21.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.999998927116394,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard216.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999915361404419,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard222.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard223.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9169971346855164,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard24.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard245.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999829530715942,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard25.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999934434890747,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard250.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999997615814209,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard254.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.6667921543121338,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard266.jpg",
+    "true": "cardboard",
+    "predicted": "trash",
+    "confidence": 0.48012426495552063,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard274.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9994495511054993,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard297.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9998993873596191,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard302.jpg",
+    "true": "cardboard",
+    "predicted": "paper",
+    "confidence": 0.9963852167129517,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard304.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999992847442627,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard316.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999994039535522,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard32.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999998807907104,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard336.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999983310699463,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard351.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999198913574219,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard355.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.999994158744812,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard365.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard384.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9498320817947388,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard390.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999998807907104,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard398.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999998807907104,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard399.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999998807907104,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard400.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999996423721313,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard51.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard57.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999850988388062,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard58.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999973773956299,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard6.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999983310699463,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard68.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard72.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999988079071045,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard73.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard76.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9997380375862122,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard81.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.88742995262146,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/cardboard/cardboard88.jpg",
+    "true": "cardboard",
+    "predicted": "cardboard",
+    "confidence": 0.9999953508377075,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass105.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9999998807907104,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass124.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9999946355819702,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass127.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9645311832427979,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass129.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9999973773956299,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass132.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.986936628818512,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass140.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.7033696174621582,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass15.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9999991655349731,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass166.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9312158823013306,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass167.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9999001026153564,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass173.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9984855055809021,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass189.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9919552206993103,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass2.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9999998807907104,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass21.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.5535739064216614,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass213.jpg",
+    "true": "glass",
+    "predicted": "cardboard",
+    "confidence": 0.9826411604881287,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/glass/glass222.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.935688853263855,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass224.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9999825954437256,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass236.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9999949932098389,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass237.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9999997615814209,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass238.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9996196031570435,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass24.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9636678099632263,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass240.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass248.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9999845027923584,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass249.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass250.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9999927282333374,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass254.jpg",
+    "true": "glass",
+    "predicted": "plastic",
+    "confidence": 0.865656316280365,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/glass/glass256.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.987727165222168,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass268.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9981324076652527,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass275.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.999988317489624,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass278.jpg",
+    "true": "glass",
+    "predicted": "metal",
+    "confidence": 0.6323348879814148,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/glass/glass288.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.81496661901474,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass289.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9997482895851135,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass291.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9999979734420776,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass292.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass297.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9999909400939941,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass311.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9995854496955872,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass314.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9999312162399292,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass316.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9004834294319153,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass321.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9999208450317383,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass324.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9810119867324829,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass328.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9999772310256958,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass333.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9999998807907104,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass35.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9994649291038513,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass356.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9999011754989624,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass362.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.7369363307952881,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass368.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass370.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9720811247825623,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass390.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9999942779541016,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass393.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9999995231628418,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass398.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9999943971633911,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass400.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9885576963424683,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass408.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9969671368598938,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass416.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.6221917271614075,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass417.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.6420209407806396,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass418.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9500297904014587,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass420.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9982061386108398,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass426.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9962303042411804,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass427.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9990676045417786,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass436.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.999483585357666,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass441.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9987371563911438,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass460.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9999772310256958,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass461.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.992703914642334,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass463.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.363015353679657,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass476.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.5417858362197876,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass478.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9999836683273315,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass481.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9034720659255981,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass491.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9999507665634155,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass54.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9981195330619812,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass6.jpg",
+    "true": "glass",
+    "predicted": "plastic",
+    "confidence": 0.5393818020820618,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/glass/glass60.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.999984860420227,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass61.jpg",
+    "true": "glass",
+    "predicted": "metal",
+    "confidence": 0.6579231023788452,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/glass/glass69.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9999916553497314,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass72.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9999977350234985,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass74.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9145564436912537,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass88.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9999927282333374,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/glass/glass93.jpg",
+    "true": "glass",
+    "predicted": "glass",
+    "confidence": 0.9999998807907104,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal114.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9999998807907104,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal117.jpg",
+    "true": "metal",
+    "predicted": "cardboard",
+    "confidence": 0.9766818284988403,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/metal/metal121.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9999967813491821,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal122.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9999973773956299,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal128.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.999193012714386,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal131.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9978519678115845,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal132.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9277378916740417,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal134.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9922667145729065,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal151.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9928019046783447,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal16.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal167.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9999644756317139,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal174.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9980599284172058,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal175.jpg",
+    "true": "metal",
+    "predicted": "plastic",
+    "confidence": 0.897287130355835,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/metal/metal177.jpg",
+    "true": "metal",
+    "predicted": "plastic",
+    "confidence": 0.9837108254432678,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/metal/metal18.jpg",
+    "true": "metal",
+    "predicted": "plastic",
+    "confidence": 0.9433758854866028,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/metal/metal183.jpg",
+    "true": "metal",
+    "predicted": "glass",
+    "confidence": 0.9307378530502319,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/metal/metal209.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.7942816019058228,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal22.jpg",
+    "true": "metal",
+    "predicted": "glass",
+    "confidence": 0.8179646134376526,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/metal/metal226.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9999998807907104,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal23.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.999992847442627,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal236.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9999891519546509,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal25.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9999996423721313,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal250.jpg",
+    "true": "metal",
+    "predicted": "glass",
+    "confidence": 0.48592641949653625,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/metal/metal258.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal26.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9082444310188293,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal260.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.8190029859542847,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal261.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9978419542312622,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal281.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9977625608444214,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal285.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.7600584626197815,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal289.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9990390539169312,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal291.jpg",
+    "true": "metal",
+    "predicted": "plastic",
+    "confidence": 0.9794700145721436,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/metal/metal295.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.999985933303833,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal298.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9249796271324158,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal313.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9999996423721313,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal325.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9985027313232422,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal327.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9775797724723816,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal335.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9905796647071838,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal340.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9936467409133911,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal345.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9997010827064514,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal354.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9999841451644897,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal357.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9999995231628418,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal36.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9999852180480957,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal360.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9312472343444824,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal363.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9799903631210327,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal364.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9998151659965515,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal370.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.999879002571106,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal38.jpg",
+    "true": "metal",
+    "predicted": "glass",
+    "confidence": 0.532799243927002,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/metal/metal383.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9194373488426208,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal390.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9999997615814209,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal392.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9999923706054688,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal403.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9999468326568604,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal409.jpg",
+    "true": "metal",
+    "predicted": "glass",
+    "confidence": 0.9684641361236572,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/metal/metal47.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.7132875323295593,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal49.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9999997615814209,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal54.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9999979734420776,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal59.jpg",
+    "true": "metal",
+    "predicted": "glass",
+    "confidence": 0.9472160935401917,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/metal/metal60.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9980705380439758,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal61.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal66.jpg",
+    "true": "metal",
+    "predicted": "glass",
+    "confidence": 0.6618041396141052,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/metal/metal75.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9979420304298401,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal79.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.99858558177948,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/metal/metal90.jpg",
+    "true": "metal",
+    "predicted": "metal",
+    "confidence": 0.9999731779098511,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper1.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9988828301429749,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper109.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper111.jpg",
+    "true": "paper",
+    "predicted": "metal",
+    "confidence": 0.536310613155365,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/paper/paper119.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9999747276306152,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper130.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9999071359634399,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper136.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9996551275253296,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper156.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9951786994934082,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper16.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper161.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper171.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9951682090759277,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper176.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9996247291564941,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper179.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9999957084655762,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper182.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper196.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper20.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9997020363807678,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper204.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9957079887390137,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper206.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper21.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9996775388717651,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper217.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper219.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.999968409538269,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper225.jpg",
+    "true": "paper",
+    "predicted": "trash",
+    "confidence": 0.5490801334381104,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/paper/paper250.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper251.jpg",
+    "true": "paper",
+    "predicted": "trash",
+    "confidence": 0.9911602139472961,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/paper/paper274.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper289.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9999970197677612,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper299.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9563795924186707,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper3.jpg",
+    "true": "paper",
+    "predicted": "metal",
+    "confidence": 0.9987257122993469,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/paper/paper306.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9987084865570068,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper321.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9999727010726929,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper325.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9997120499610901,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper327.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper332.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9999806880950928,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper335.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper337.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9998308420181274,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper339.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9985653758049011,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper355.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9998553991317749,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper356.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper362.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.8671742081642151,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper364.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9998914003372192,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper371.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper374.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.8999017477035522,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper385.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9999790191650391,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper388.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper399.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.5708306431770325,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper400.jpg",
+    "true": "paper",
+    "predicted": "cardboard",
+    "confidence": 0.9249107241630554,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/paper/paper408.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9999957084655762,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper409.jpg",
+    "true": "paper",
+    "predicted": "cardboard",
+    "confidence": 0.9994097948074341,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/paper/paper414.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper416.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9845453500747681,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper418.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper420.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper430.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9997310042381287,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper431.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.998783528804779,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper448.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9997429251670837,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper451.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9928293824195862,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper453.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9999982118606567,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper456.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9053100347518921,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper461.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9999997615814209,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper463.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9999641180038452,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper476.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.8564267754554749,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper478.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9674403071403503,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper486.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9629992842674255,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper489.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9996339082717896,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper495.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9999978542327881,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper501.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9980278611183167,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper511.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.960709810256958,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper512.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper519.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9999995231628418,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper525.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9999997615814209,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper526.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper528.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9153988361358643,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper53.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.8881062865257263,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper530.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9999995231628418,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper532.jpg",
+    "true": "paper",
+    "predicted": "trash",
+    "confidence": 0.7374176979064941,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/paper/paper535.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9987645149230957,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper536.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9617144465446472,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper537.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9999903440475464,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper545.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9999997615814209,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper569.jpg",
+    "true": "paper",
+    "predicted": "metal",
+    "confidence": 0.5866214632987976,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/paper/paper580.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9999420642852783,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper581.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper583.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.7389482259750366,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper59.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9998548030853271,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper591.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9982006549835205,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper65.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper66.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9999942779541016,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper71.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9929510354995728,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper81.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.9999858140945435,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper88.jpg",
+    "true": "paper",
+    "predicted": "paper",
+    "confidence": 0.8438641428947449,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/paper/paper97.jpg",
+    "true": "paper",
+    "predicted": "metal",
+    "confidence": 0.9914877414703369,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/plastic/plastic1.jpg",
+    "true": "plastic",
+    "predicted": "glass",
+    "confidence": 0.6599735617637634,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/plastic/plastic10.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9999502897262573,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic114.jpg",
+    "true": "plastic",
+    "predicted": "glass",
+    "confidence": 0.8460028171539307,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/plastic/plastic116.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9999847412109375,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic12.jpg",
+    "true": "plastic",
+    "predicted": "paper",
+    "confidence": 0.9105806946754456,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/plastic/plastic120.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9988686442375183,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic124.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9515447020530701,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic134.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9985755681991577,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic147.jpg",
+    "true": "plastic",
+    "predicted": "glass",
+    "confidence": 0.648137092590332,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/plastic/plastic151.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9999985694885254,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic155.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9995600581169128,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic17.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9575144648551941,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic171.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9210838079452515,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic174.jpg",
+    "true": "plastic",
+    "predicted": "glass",
+    "confidence": 0.9986814856529236,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/plastic/plastic188.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.8326352834701538,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic194.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9999914169311523,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic20.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 1.0,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic226.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9998273253440857,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic23.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9992130994796753,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic245.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9982088804244995,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic246.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9999749660491943,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic265.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9999977350234985,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic268.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9985477328300476,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic27.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9999712705612183,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic271.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9832760095596313,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic275.jpg",
+    "true": "plastic",
+    "predicted": "trash",
+    "confidence": 0.5135553479194641,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/plastic/plastic277.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.8802669644355774,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic28.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9959762692451477,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic295.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9992932081222534,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic306.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9993798732757568,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic313.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.999922513961792,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic322.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9974063038825989,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic329.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9998939037322998,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic34.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9780412316322327,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic340.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9934724569320679,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic37.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9964009523391724,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic39.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9999921321868896,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic391.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9333562850952148,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic392.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9373487830162048,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic401.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.999969482421875,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic403.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9999996423721313,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic410.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.999715268611908,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic42.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9998924732208252,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic423.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.999998927116394,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic425.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9999998807907104,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic428.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9949018955230713,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic440.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.999853253364563,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic442.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.8816318511962891,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic443.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.941739022731781,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic447.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9999984502792358,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic449.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.3891765773296356,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic453.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.925384521484375,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic455.jpg",
+    "true": "plastic",
+    "predicted": "paper",
+    "confidence": 0.959155261516571,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/plastic/plastic459.jpg",
+    "true": "plastic",
+    "predicted": "trash",
+    "confidence": 0.9990505576133728,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/plastic/plastic463.jpg",
+    "true": "plastic",
+    "predicted": "glass",
+    "confidence": 0.9777332544326782,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/plastic/plastic466.jpg",
+    "true": "plastic",
+    "predicted": "glass",
+    "confidence": 0.7081758975982666,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/plastic/plastic467.jpg",
+    "true": "plastic",
+    "predicted": "metal",
+    "confidence": 0.8636168241500854,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/plastic/plastic47.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9999879598617554,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic475.jpg",
+    "true": "plastic",
+    "predicted": "glass",
+    "confidence": 0.9127033352851868,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/plastic/plastic482.jpg",
+    "true": "plastic",
+    "predicted": "trash",
+    "confidence": 0.9933465719223022,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/plastic/plastic59.jpg",
+    "true": "plastic",
+    "predicted": "paper",
+    "confidence": 0.7489289045333862,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/plastic/plastic6.jpg",
+    "true": "plastic",
+    "predicted": "glass",
+    "confidence": 0.9990220069885254,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/plastic/plastic60.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9999998807907104,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic64.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9973834156990051,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic76.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9978674650192261,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic77.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9999750852584839,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic84.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.7421858310699463,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic87.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9999918937683105,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic88.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.997465968132019,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic89.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9997866749763489,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/plastic/plastic94.jpg",
+    "true": "plastic",
+    "predicted": "glass",
+    "confidence": 0.9158266186714172,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/plastic/plastic97.jpg",
+    "true": "plastic",
+    "predicted": "plastic",
+    "confidence": 0.9999489784240723,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/trash/trash1.jpg",
+    "true": "trash",
+    "predicted": "plastic",
+    "confidence": 0.5970035195350647,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/trash/trash100.jpg",
+    "true": "trash",
+    "predicted": "trash",
+    "confidence": 0.9999992847442627,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/trash/trash111.jpg",
+    "true": "trash",
+    "predicted": "trash",
+    "confidence": 0.9584153294563293,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/trash/trash115.jpg",
+    "true": "trash",
+    "predicted": "trash",
+    "confidence": 0.9999634027481079,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/trash/trash117.jpg",
+    "true": "trash",
+    "predicted": "plastic",
+    "confidence": 0.5242137312889099,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/trash/trash12.jpg",
+    "true": "trash",
+    "predicted": "trash",
+    "confidence": 0.9920676946640015,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/trash/trash121.jpg",
+    "true": "trash",
+    "predicted": "glass",
+    "confidence": 0.8390995264053345,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/trash/trash122.jpg",
+    "true": "trash",
+    "predicted": "trash",
+    "confidence": 0.9748535752296448,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/trash/trash128.jpg",
+    "true": "trash",
+    "predicted": "trash",
+    "confidence": 0.9700614213943481,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/trash/trash17.jpg",
+    "true": "trash",
+    "predicted": "trash",
+    "confidence": 0.9760138988494873,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/trash/trash22.jpg",
+    "true": "trash",
+    "predicted": "trash",
+    "confidence": 0.9907150268554688,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/trash/trash30.jpg",
+    "true": "trash",
+    "predicted": "trash",
+    "confidence": 0.9999948740005493,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/trash/trash36.jpg",
+    "true": "trash",
+    "predicted": "trash",
+    "confidence": 0.9540264010429382,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/trash/trash37.jpg",
+    "true": "trash",
+    "predicted": "trash",
+    "confidence": 0.9822711944580078,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/trash/trash42.jpg",
+    "true": "trash",
+    "predicted": "trash",
+    "confidence": 0.9999938011169434,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/trash/trash60.jpg",
+    "true": "trash",
+    "predicted": "trash",
+    "confidence": 0.9914759397506714,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/trash/trash68.jpg",
+    "true": "trash",
+    "predicted": "trash",
+    "confidence": 0.9964487552642822,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/trash/trash83.jpg",
+    "true": "trash",
+    "predicted": "trash",
+    "confidence": 0.9915763735771179,
+    "correct": true
+  },
+  {
+    "path": "dataset-resized/trash/trash89.jpg",
+    "true": "trash",
+    "predicted": "paper",
+    "confidence": 0.999996542930603,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/trash/trash90.jpg",
+    "true": "trash",
+    "predicted": "paper",
+    "confidence": 0.7873466610908508,
+    "correct": false
+  },
+  {
+    "path": "dataset-resized/trash/trash92.jpg",
+    "true": "trash",
+    "predicted": "cardboard",
+    "confidence": 0.8200176358222961,
+    "correct": false
+  }
+]
