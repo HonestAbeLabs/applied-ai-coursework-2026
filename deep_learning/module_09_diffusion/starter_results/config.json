@@ -1,0 +1,26 @@
+{
+  "model_version": "recovered_starter_v1",
+  "seed": 42,
+  "epochs": 12,
+  "batch_size": 128,
+  "train_n": 48000,
+  "validation_n": 12000,
+  "test_n": 10000,
+  "channels": [
+    32,
+    64,
+    128
+  ],
+  "time_embedding": 64,
+  "diffusion_steps": 200,
+  "schedule": "cosine",
+  "optimizer": "Adam",
+  "initial_lr": 0.0003,
+  "weight_decay": 1e-05,
+  "context_drop": 0.1,
+  "guidance": 1.5,
+  "gradient_clip": 1.0,
+  "parameters": 1585025,
+  "device": "mps",
+  "torch_version": "2.11.0"
+}

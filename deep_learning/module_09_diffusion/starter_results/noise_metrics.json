@@ -1,0 +1,13 @@
+{
+  "selected_epoch": 12,
+  "validation": {
+    "n": 12000,
+    "noise_mse": 0.04147589454054833,
+    "zero_predictor_mse": 0.9998967138926188
+  },
+  "test": {
+    "n": 10000,
+    "noise_mse": 0.04155079743862152,
+    "zero_predictor_mse": 0.9997977649688721
+  }
+}

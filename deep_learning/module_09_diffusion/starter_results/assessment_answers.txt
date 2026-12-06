@@ -1,0 +1,72 @@
+## Measured answers — Ibrahim Hasan
+
+These answers describe the executed starter-based experiment above. See the companion PDF for figures laid out with the discussion.
+
+### 1. Forward and reverse diffusion
+
+Forward diffusion combines the clean image with independent Gaussian noise:
+`x_t = sqrt(alpha_bar_t) * x_0 + sqrt(1-alpha_bar_t) * noise`.
+The cumulative schedule gradually removes signal. Related small denoising tasks are easier to learn than a single jump from pure noise to a complete image.
+
+The example is a digit 6. Its shape stays clear through step 51. By step 101, noise covers much of the background and breaks up the strokes, though the loop is still visible. At steps 151 and 200, the digit is difficult to identify; the final image is dominated by noise.
+
+In reverse generation, the U-Net predicts added noise. That prediction gives a clipped clean-image estimate and the DDPM posterior mean. Noise with posterior variance is added except at the final step.
+
+In these fixed trajectories, digits 1, 2 and 4 start to become identifiable at about 50% of the reverse process. The 0 and 3 are clearer around 75%, and their edges sharpen further by 90-100%. This timing varies by image and is a subjective reading of one trajectory per class, not a measured recognition threshold. Across the full notebook grid, denoising does not always recover the requested class: the requested 5 ends up resembling a 6, and the requested 7 resembles a 1.
+
+### 2. U-Net and class conditioning
+
+The encoder changes 28×28×32 features to 14×14×64 and then 7×7×128. Each DownBlock uses two convolution/GroupNorm/GELU blocks plus a pixel-rearrangement pooling block.
+The decoder concatenates equal-resolution skip features **before** its transposed convolution, as required by the starter's UpBlock interface. It returns to 14×14 and then 28×28, and a final skip brings in the initial full-resolution features.
+These short routes help restore edges and stroke positions while the deeper features represent broader context; a plain compression path has to recover those details from its bottleneck.
+
+A sinusoidal timestep embedding and an MLP embedding of the one-hot requested class are added, then projected into encoder, middle, and decoder features. The class embedding is zeroed after its MLP for 10% of training examples, including its bias. At sampling, conditional and null predictions are combined as `null + 1.5 * (conditional - null)`. The output predicts noise, not the final digit directly.
+
+### 3. Loss and training progress
+
+The target is the actual Gaussian noise added to an image. Pixelwise mean squared error measures noise-prediction error, not digit-recognition accuracy or diversity.
+Over 12 epochs, training MSE changed from **0.12291** to **0.04154**;
+full-validation MSE changed from **0.06337** to **0.04158**.
+Each epoch uses all 48,000 training and 12,000 validation images, with batch means weighted by the actual number of images.
+Epoch **12** was selected by validation loss. Fresh fixed-noise evaluation gives **0.04148** validation MSE and **0.04155** test MSE, versus approximately 1 for a zero-noise predictor.
+
+The epoch-1 grid contains broken strokes, stray marks, and many images that do not match their requested class. By epoch 12, the 0s form clearer loops, the 1s are more continuous, and most 7s and 8s have recognizable structures. Improvement is not uniform: the first-row 5 still has disconnected strokes, and the third-row 6 is an open U-like shape. Cleaner edges do not always mean the requested digit is correct.
+
+Time embeddings identify the noise level so the model can make broad corrections early and finer corrections later. A model without them would need to infer the level from the image. This run did not include a time-conditioning ablation. Training uses changing weights and class dropout, while validation does not; their loss ratio alone does not diagnose overfitting.
+
+### 4. CLIP evaluation
+
+CLIP ViT-B/32 uses its standard RGB preprocessing and ten fixed digit prompts. Normalized image/text cosine is a relative alignment measurement, not a probability or calibrated quality score. Prompt agreement means that the intended digit had the highest cosine of those ten prompts.
+There are 20 generated images per class (200 total) and 20 real test images per class for reference.
+Generated agreement is **25.5%**, with mean requested-prompt cosine **0.270**.
+Real-digit agreement is **26.5%**, with cosine **0.266**.
+
+Generated prompt agreement is 25.5%, compared with 26.5% for real MNIST. The weak real-digit result shows that CLIP is not a reliable digit evaluator here. Generated mean cosine is highest for digit 3 (0.283) and lowest for 6 (0.260). The overall generated cosine (0.270) exceeds the real reference (0.266), but this does not establish better image quality.
+
+The highest individual requested-prompt cosine is **0.313** for requested digit **7**, sample index 127.
+The lowest is **0.239** for digit **1**, index 81. Both images appear in the executed CLIP cell.
+These are alignment extremes, not guaranteed best/worst examples by human judgment.
+
+Shared strokes may explain some class confusion: 3 versus 8 depends on loop closure, and 4 versus 9 can share a stem and loop. This is a hypothesis; prompt bias, CLIP limitations and small sample size can also contribute.
+A specific CLIP-based change would generate several candidates and rank them by requested-prompt cosine before review. Independent digit accuracy and diversity checks are needed because selecting high CLIP scores can reward artifacts. CLIP did not train or select this diffusion checkpoint.
+
+### 5. Applications, limitations, and three improvements
+
+The model could generate examples for testing an OCR interface or teaching denoising. Larger diffusion systems can support image creation, restoration, and augmentation, but this experiment establishes results only on MNIST.
+Limitations include low resolution, 12 epochs, one training seed, ambiguous samples, and 200 sequential generation steps. Neither MSE nor CLIP establishes diversity or absence of memorization. No FID, nearest-neighbor study, human accuracy study, or task-specific classifier evaluation was performed.
+
+1. **Train longer with averaged weights.** Compare a longer run and exponential-moving-average weights on the same validation noise and sample seeds; averaging may stabilize parameter updates, but improvement must be measured.
+2. **Tune guidance.** Compare 1.0, 1.5 and 2.0 with identical random seeds, independent digit-classification checks and visual review. Stronger guidance may improve class identity while reducing variety.
+3. **Evaluate quality and variety independently.** Use larger balanced samples, a held-out digit classifier and nearest training neighbors to distinguish correctness, repetition and possible memorization.
+
+### Sources and assistance
+
+- [Blank L09 template, public course repository](https://github.com/ChristianMp15/Deep_Learning_ITAI2376/blob/main/L09_Diffusion_student_notebook_ITAI_2376.ipynb). This is a matching public blank, not a current-semester Canvas download.
+- [Ho et al., DDPM](https://arxiv.org/abs/2006.11239).
+- [Nichol & Dhariwal, Improved DDPM; cosine schedule](https://arxiv.org/abs/2102.09672).
+- [Ronneberger et al., U-Net](https://arxiv.org/abs/1505.04597).
+- [Ho & Salimans, Classifier-Free Diffusion Guidance](https://arxiv.org/abs/2207.12598).
+- [Torchvision MNIST source and checksums](https://docs.pytorch.org/vision/stable/_modules/torchvision/datasets/mnist.html).
+- [OpenAI CLIP](https://github.com/openai/CLIP) and [Transformers CLIP documentation](https://huggingface.co/docs/transformers/model_doc/clip).
+
+Codex assisted with implementation, debugging, execution, analysis and drafting. All reported outputs come from the new starter-based run. No completed public student solution or pretrained diffusion checkpoint was copied. Optional architecture-comparison and style-conditioning challenges were not performed.

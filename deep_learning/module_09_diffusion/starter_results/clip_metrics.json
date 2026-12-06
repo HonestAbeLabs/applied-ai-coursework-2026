@@ -1,0 +1,172 @@
+{
+  "model": "openai/clip-vit-base-patch32",
+  "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "prompts": [
+    "a handwritten digit zero",
+    "a handwritten digit one",
+    "a handwritten digit two",
+    "a handwritten digit three",
+    "a handwritten digit four",
+    "a handwritten digit five",
+    "a handwritten digit six",
+    "a handwritten digit seven",
+    "a handwritten digit eight",
+    "a handwritten digit nine"
+  ],
+  "per_class_n": 20,
+  "metric": "Normalized image-text cosine and ten-prompt agreement; not probabilities or calibrated quality.",
+  "generated": {
+    "n": 200,
+    "mean_requested_cosine": 0.27035513520240784,
+    "prompt_label_agreement": 0.2549999952316284,
+    "per_class": [
+      {
+        "class": 0,
+        "n": 20,
+        "mean_requested_cosine": 0.2665872573852539,
+        "prompt_label_agreement": 0.4000000059604645
+      },
+      {
+        "class": 1,
+        "n": 20,
+        "mean_requested_cosine": 0.26316866278648376,
+        "prompt_label_agreement": 0.0
+      },
+      {
+        "class": 2,
+        "n": 20,
+        "mean_requested_cosine": 0.2651936411857605,
+        "prompt_label_agreement": 0.8999999761581421
+      },
+      {
+        "class": 3,
+        "n": 20,
+        "mean_requested_cosine": 0.28282976150512695,
+        "prompt_label_agreement": 0.6000000238418579
+      },
+      {
+        "class": 4,
+        "n": 20,
+        "mean_requested_cosine": 0.2702745497226715,
+        "prompt_label_agreement": 0.0
+      },
+      {
+        "class": 5,
+        "n": 20,
+        "mean_requested_cosine": 0.2674977779388428,
+        "prompt_label_agreement": 0.0
+      },
+      {
+        "class": 6,
+        "n": 20,
+        "mean_requested_cosine": 0.26018473505973816,
+        "prompt_label_agreement": 0.05000000074505806
+      },
+      {
+        "class": 7,
+        "n": 20,
+        "mean_requested_cosine": 0.28215327858924866,
+        "prompt_label_agreement": 0.15000000596046448
+      },
+      {
+        "class": 8,
+        "n": 20,
+        "mean_requested_cosine": 0.27291029691696167,
+        "prompt_label_agreement": 0.44999998807907104
+      },
+      {
+        "class": 9,
+        "n": 20,
+        "mean_requested_cosine": 0.2727512717247009,
+        "prompt_label_agreement": 0.0
+      }
+    ],
+    "highest": {
+      "index": 127,
+      "requested_class": 7,
+      "cosine": 0.3130344748497009
+    },
+    "lowest": {
+      "index": 81,
+      "requested_class": 1,
+      "cosine": 0.23875561356544495
+    }
+  },
+  "real_test_reference": {
+    "n": 200,
+    "mean_requested_cosine": 0.2655249536037445,
+    "prompt_label_agreement": 0.26499998569488525,
+    "per_class": [
+      {
+        "class": 0,
+        "n": 20,
+        "mean_requested_cosine": 0.2629719376564026,
+        "prompt_label_agreement": 0.800000011920929
+      },
+      {
+        "class": 1,
+        "n": 20,
+        "mean_requested_cosine": 0.2622464597225189,
+        "prompt_label_agreement": 0.0
+      },
+      {
+        "class": 2,
+        "n": 20,
+        "mean_requested_cosine": 0.26857465505599976,
+        "prompt_label_agreement": 0.949999988079071
+      },
+      {
+        "class": 3,
+        "n": 20,
+        "mean_requested_cosine": 0.27968746423721313,
+        "prompt_label_agreement": 0.8500000238418579
+      },
+      {
+        "class": 4,
+        "n": 20,
+        "mean_requested_cosine": 0.2661214768886566,
+        "prompt_label_agreement": 0.0
+      },
+      {
+        "class": 5,
+        "n": 20,
+        "mean_requested_cosine": 0.2568960189819336,
+        "prompt_label_agreement": 0.0
+      },
+      {
+        "class": 6,
+        "n": 20,
+        "mean_requested_cosine": 0.25537052750587463,
+        "prompt_label_agreement": 0.05000000074505806
+      },
+      {
+        "class": 7,
+        "n": 20,
+        "mean_requested_cosine": 0.2750735878944397,
+        "prompt_label_agreement": 0.0
+      },
+      {
+        "class": 8,
+        "n": 20,
+        "mean_requested_cosine": 0.26225927472114563,
+        "prompt_label_agreement": 0.0
+      },
+      {
+        "class": 9,
+        "n": 20,
+        "mean_requested_cosine": 0.2660483717918396,
+        "prompt_label_agreement": 0.0
+      }
+    ],
+    "highest": {
+      "index": 153,
+      "requested_class": 3,
+      "cosine": 0.30742260813713074
+    },
+    "lowest": {
+      "index": 145,
+      "requested_class": 5,
+      "cosine": 0.23371011018753052
+    }
+  }
+}

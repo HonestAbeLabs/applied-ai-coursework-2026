@@ -1,0 +1,12 @@
+{
+  "forward_reconstruction_max_error": 0.00047147274017333984,
+  "output_shape": [
+    4,
+    1,
+    28,
+    28
+  ],
+  "finite_gradients": true,
+  "last_reverse_step_deterministic": true,
+  "endpoint_alpha_bar": 6.071721259104379e-08
+}
