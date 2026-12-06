@@ -1,0 +1,10 @@
+torch
+torchvision
+einops
+numpy
+matplotlib
+Pillow
+certifi
+transformers
+accelerate
+jupyter
