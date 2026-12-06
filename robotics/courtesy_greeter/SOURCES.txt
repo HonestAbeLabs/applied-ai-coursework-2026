@@ -1,0 +1,54 @@
+SOURCE AND CONTRIBUTION RECORD - inspected December 6, 2026
+
+1. SunFounder PiDog documentation, kit introduction and version compatibility:
+https://docs.sunfounder.com/projects/pidog/en/latest/
+Supports: Standard vs V2 distinction and Pi 5 compatibility.
+
+2. SunFounder calibration:
+https://docs.sunfounder.com/projects/pidog/en/latest/python/py_0_calibrate.html
+Supports: 0_calibration.py, 60/90 degree ruler selection, alignment and recheck.
+
+3. SunFounder tail API:
+https://docs.sunfounder.com/projects/pidog/en/latest/python/py_b4_tail_move.html
+Supports: tail_move(angle groups, immediately, speed), tail stopping.
+
+4. SunFounder stop API:
+https://docs.sunfounder.com/projects/pidog/en/latest/python/py_b5_stop_action.html
+Supports: body_stop clears motion; close also returns to lie and cleans up.
+
+5. SunFounder distance documentation:
+https://docs.sunfounder.com/projects/pidog/en/latest/python/py_b8_read_distance.html
+Supports: ultrasonic units/range and read_distance API shown in documentation.
+
+6. Current upstream implementation (mutable main branch, not a pinned installed version):
+https://github.com/sunfounder/pidog/blob/main/pidog/pidog.py
+Inspected via https://raw.githubusercontent.com/sunfounder/pidog/main/pidog/pidog.py
+Supports: constructor may actuate; current ultrasonic reader uses read(), sensory_lock,
+and background distance caching. Adapter reads under the shared lock so a frozen
+cached value is not silently accepted as fresh. Installed library compatibility
+has NOT been tested on Ibrahim's Pi. No upstream source file is redistributed here.
+
+7. Seeded examples used for comparison, not claimed as original:
+Face Track: https://docs.sunfounder.com/projects/pidog/en/latest/python/py_7_face_track.html
+Preset actions: https://docs.sunfounder.com/projects/pidog/en/latest/python/py_b6_preset_action.html
+Balance: https://docs.sunfounder.com/projects/pidog/en/latest/python/py_10_balance.html
+The shipped Face Track example already combines camera interaction and a greeting.
+Courtesy Greeter's additional behavior is explicit colored-card gating, distance
+confirmation, encounter release/cooldown, and fault handling. It is not a claim
+to have invented robot greeting or supplied a new low-level servo driver.
+
+8. Raspberry Pi Picamera2 manual, image formats / Appendix A:
+https://pip-assets.raspberrypi.com/categories/652-raspberry-pi-camera-module-2/documents/RP-008156-DS-7-picamera2-manual.pdf
+Supports: BGR888 produces arrays of [R,G,B]; RGB888 produces [B,G,R].
+Camera capture uses BGR888 and downsamples a 320x240 frame to 80x60.
+
+9. Local evidence inspected:
+MIDTERM.mov in Ibrahim's Downloads; 588.260 seconds; representative video frames.
+PiDog.pdf, September 5, 2026: existing sensor/safety one-pager, Ibrahim Hasan.
+PiDog_Robot_HAT_Raspberry_Pi_5.pptx and variants 2/3: existing conceptual deck.
+Three Assignment_*_PiDog PDFs: instructions/reference materials, not evidence
+that the physical activities were performed.
+
+AI assistance: code, tests, synthetic fixtures, packaging, evidence review and
+document drafts prepared by Codex. No live robot action was performed. Audio
+was not transcribed. No teammate roles or personal learning experiences inferred.

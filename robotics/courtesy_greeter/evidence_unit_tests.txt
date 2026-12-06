@@ -1,0 +1,35 @@
+test_cli_cannot_arm_accidentally (test_greeter.AdapterTests.test_cli_cannot_arm_accidentally) ... ok
+test_full_simulation_and_no_log_overwrite (test_greeter.AdapterTests.test_full_simulation_and_no_log_overwrite) ... ok
+test_no_action_queue_growth_while_greeting (test_greeter.AdapterTests.test_no_action_queue_growth_while_greeting) ... ok
+test_snapshot_uses_older_sensor_timestamp (test_greeter.AdapterTests.test_snapshot_uses_older_sensor_timestamp) ... ok
+test_tail_only_bounded_movement (test_greeter.AdapterTests.test_tail_only_bounded_movement) ... ok
+test_worker_error_invalidates_camera (test_greeter.AdapterTests.test_worker_error_invalidates_camera) ... ok
+test_camera_failure_and_staleness (test_greeter.PolicyTests.test_camera_failure_and_staleness) ... ok
+test_clock_reversal_and_nan (test_greeter.PolicyTests.test_clock_reversal_and_nan) ... ok
+test_estop_is_latched (test_greeter.PolicyTests.test_estop_is_latched) ... ok
+test_fault_latches (test_greeter.PolicyTests.test_fault_latches) ... ok
+test_frame_counter_reversal (test_greeter.PolicyTests.test_frame_counter_reversal) ... ok
+test_future_and_nan_sample_time (test_greeter.PolicyTests.test_future_and_nan_sample_time) ... ok
+test_greeting_has_time_limit (test_greeter.PolicyTests.test_greeting_has_time_limit) ... ok
+test_held_card_never_repeats (test_greeter.PolicyTests.test_held_card_never_repeats) ... ok
+test_invalid_distances (test_greeter.PolicyTests.test_invalid_distances) ... ok
+test_lost_card_interrupts_motion (test_greeter.PolicyTests.test_lost_card_interrupts_motion) ... ok
+test_missing_consent_never_greets (test_greeter.PolicyTests.test_missing_consent_never_greets) ... ok
+test_near_obstacle_blocks_even_with_card (test_greeter.PolicyTests.test_near_obstacle_blocks_even_with_card) ... ok
+test_obstacle_interrupts_motion (test_greeter.PolicyTests.test_obstacle_interrupts_motion) ... ok
+test_out_of_zone_interrupts_motion (test_greeter.PolicyTests.test_out_of_zone_interrupts_motion) ... ok
+test_release_and_cooldown_allow_second_encounter (test_greeter.PolicyTests.test_release_and_cooldown_allow_second_encounter) ... ok
+test_release_without_cooldown_cannot_repeat (test_greeter.PolicyTests.test_release_without_cooldown_cannot_repeat) ... ok
+test_repeated_frame_does_not_confirm (test_greeter.PolicyTests.test_repeated_frame_does_not_confirm) ... ok
+test_requires_three_distinct_frames (test_greeter.PolicyTests.test_requires_three_distinct_frames) ... ok
+test_short_false_detection_is_rejected (test_greeter.PolicyTests.test_short_false_detection_is_rejected) ... ok
+test_zone_boundaries (test_greeter.PolicyTests.test_zone_boundaries) ... ok
+test_accepts_centered_green_rectangle (test_greeter.VisionTests.test_accepts_centered_green_rectangle) ... ok
+test_bad_shapes (test_greeter.VisionTests.test_bad_shapes) ... ok
+test_negative_fixtures (test_greeter.VisionTests.test_negative_fixtures) ... ok
+test_nonfinite_pixels_rejected (test_greeter.VisionTests.test_nonfinite_pixels_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.365s
+
+OK

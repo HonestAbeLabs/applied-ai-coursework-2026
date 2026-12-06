@@ -1,0 +1,11 @@
+  0.0s WAITING     need card and distance 45-120 cm
+  1.0s CONFIRMING  confirming distinct camera frames
+  1.2s GREETING    card plus distance confirmed
+  2.2s COOLDOWN    greeting window complete
+  4.5s BLOCKED     personal-space distance violated
+  5.5s COOLDOWN    waiting for cooldown and card removal
+  7.2s WAITING     need card and distance 45-120 cm
+  7.5s CONFIRMING  confirming distinct camera frames
+  7.7s GREETING    card plus distance confirmed
+  8.7s COOLDOWN    greeting window complete
+ 13.5s FAULT       invalid, failed, or stale sensing

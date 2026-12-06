@@ -1,0 +1,30 @@
+PIDOG HARDWARE RUN AND EVIDENCE CHECKLIST
+Ibrahim Hasan | Robotics final + lab evidence | December 6, 2026
+All physical steps are PENDING. Perform only with the operator present.
+
+1. PREPARE
+Confirm PiDog V2 / Pi 5-compatible HAT and servos. Verify assembly, power, camera cable and official calibration. Use a clear floor-level area, keep fingers away from joints, and keep the power switch accessible. Close other camera programs. Initialization and cleanup can move servos. Do not run unattended.
+
+2. CAPTURE LAB 1 / LAB 2 PROOF
+Photograph the actual Pi model marking and HAT revision; power off before moving parts/cables. Record real calibration date, ruler type, settings, before/after observations and saved configuration. On the Pi, from the final_project folder:
+python3 collect_environment.py --output environment_evidence.json
+Keep this JSON and a terminal screenshot. Do not replace missing observations with expected results.
+
+3. CHECK SOFTWARE, THEN ARM
+python3 -m unittest -v test_greeter.py
+python3 run_greeter.py
+When the calibrated robot and operator are ready:
+sudo python3 run_greeter.py --mode robot --arm --operator-present --calibrated --seconds 60
+Read the prompts and type ARM PIDOG. If any compatibility or sensor check fails, stop and inspect the error. Do not bypass the guard. Flags do not prove calibration.
+
+4. RECORD A CONTINUOUS REAL DEMONSTRATION
+Show the robot plus terminal/log context. At about 80 cm: no card -> no greeting; centered green card -> one tail greeting; keep card visible -> no repeat; remove it and wait past cooldown -> allow a new greeting. Test a red/blue card -> no greeting. Place a safe flat obstacle at about 25 cm before presenting the green card -> BLOCKED. Keep people clear of moving parts. Record actual distances and outcomes in hardware_results.csv, including failures.
+
+5. STOP AND RETAIN EVIDENCE
+Use Ctrl+C for normal cleanup. In a second terminal in the same folder, touch STOP requests a software stop. Use the physical power switch if software or movement is abnormal. close() returns to lie; keep clear. Inspect why STOP exists before removing it and restarting. Keep the real hardware JSONL log, environment JSON, video, and completed results CSV together. Label each repeat with its actual date.
+
+6. FINISH THE ASSESSMENT HONESTLY
+Update the final summary with measured hardware results and actual code edits. Complete personal-work/reflection fields in corrections. Record the real demo, then give the required live explanation in Ibrahim's own words without notes prepared by others. Preserve AI-assistance attribution. No supplied simulation or old midterm clip counts as the new hardware demo.
+
+Official calibration: docs.sunfounder.com/projects/pidog/en/latest/python/py_0_calibrate.html
+Full API sources and limitations: README.md and SOURCES.txt in final_project.
