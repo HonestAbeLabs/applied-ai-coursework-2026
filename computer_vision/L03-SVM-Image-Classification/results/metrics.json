@@ -1,0 +1,13 @@
+{
+  "provenance": "Transcribed from saved source notebook outputs, cells 10 and 13; not rerun.",
+  "selected_model": "RBF SVC, C=1, gamma=scale",
+  "validation_accuracy": 0.6453,
+  "final_test_accuracy_displayed": 0.6507,
+  "training_samples_after_refit": 7500,
+  "test_samples": 3000,
+  "largest_confusion": {
+    "true": "dog",
+    "predicted": "cat",
+    "count": 346
+  }
+}

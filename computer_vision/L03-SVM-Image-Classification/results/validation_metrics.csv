@@ -1,0 +1,5 @@
+configuration,validation_accuracy,recorded_fit_and_score_seconds
+Linear C=1,0.536,50.5
+RBF C=1,0.6453,36.6
+RBF C=10,0.638,40.2
+Polynomial degree=2 C=1,0.6207,33.7

@@ -1,0 +1,50 @@
+CELL 2, OUTPUT 0
+Libraries imported successfully.
+
+
+CELL 4, OUTPUT 0
+Downloading data from https://www.cs.toronto.edu/~kriz/cifar-10-python.tar.gz
+170498071/170498071 ━━━━━━━━━━━━━━━━━━━━ 2622s 15us/step
+Chosen classes: ['cat', 'dog', 'ship']
+Filtered training images: (15000, 32, 32, 3)
+Filtered test images: (3000, 32, 32, 3)
+Training count by class: {'cat': 5000, 'dog': 5000, 'ship': 5000}
+
+
+CELL 7, OUTPUT 0
+Model-training shape: (6000, 1024)
+Validation shape: (1500, 1024)
+Final test shape: (3000, 1024)
+Normalized range: 0.0 to 1.0
+
+
+CELL 10, OUTPUT 0
+Linear, C=1        | validation accuracy=0.5360 | time=50.5s
+RBF, C=1           | validation accuracy=0.6453 | time=36.6s
+RBF, C=10          | validation accuracy=0.6380 | time=40.2s
+Polynomial d=2     | validation accuracy=0.6207 | time=33.7s
+
+Selected configuration: RBF, C=1 (0.6453 validation accuracy)
+
+
+CELL 13, OUTPUT 0
+Best configuration: RBF, C=1
+Final test accuracy: 0.6507
+
+Classification Report:
+
+              precision    recall  f1-score   support
+
+         cat      0.557     0.585     0.570      1000
+         dog      0.592     0.565     0.578      1000
+        ship      0.807     0.802     0.804      1000
+
+    accuracy                          0.651      3000
+   macro avg      0.652     0.651     0.651      3000
+weighted avg      0.652     0.651     0.651      3000
+
+
+
+CELL 14, OUTPUT 1
+Most frequent confusion: true dog predicted as cat (346 images).
+

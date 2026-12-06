@@ -1,0 +1,44 @@
+[
+  {
+    "file": "sample_images.png",
+    "source_cell_index": 5,
+    "source_output_index": 0,
+    "sha256": "340cd2c4dbaf38324cefd762cfa8a05375df7a167a63f9ba61baddf2989751e4"
+  },
+  {
+    "file": "original_images.png",
+    "source_cell_index": 8,
+    "source_output_index": 0,
+    "sha256": "eefddfcd7d54ff667d1716ddc692ac1cf0ac8d1581c00fc84ffceb1aac46e20e"
+  },
+  {
+    "file": "grayscale_images.png",
+    "source_cell_index": 8,
+    "source_output_index": 1,
+    "sha256": "cdfb8362db3dd74f27ddf5244bed78de7c4c1942cb8c8b35c111aca1bf35be36"
+  },
+  {
+    "file": "normalized_images.png",
+    "source_cell_index": 8,
+    "source_output_index": 2,
+    "sha256": "f971cb97ee841145ed64b4b6923fe2296f27345299d0d925f1f816889d335b88"
+  },
+  {
+    "file": "validation_comparison.png",
+    "source_cell_index": 11,
+    "source_output_index": 0,
+    "sha256": "a49f822b92dce1d21c01cc7b0ceb7eb3c599ea2d2262a663546ed43a854da1f2"
+  },
+  {
+    "file": "confusion_matrix.png",
+    "source_cell_index": 14,
+    "source_output_index": 0,
+    "sha256": "cd1563e5096e073df5a97f349fa7188a01e57932eca0c77970b0e69f17f87e20"
+  },
+  {
+    "file": "sample_predictions.png",
+    "source_cell_index": 15,
+    "source_output_index": 0,
+    "sha256": "e63a32528cc5fe3d32905244ed2422a3d6da698d82f7d7460cb7cf1d419ae32b"
+  }
+]
