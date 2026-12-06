@@ -8,7 +8,7 @@ This local app estimates the material of one photographed waste item: cardboard,
 
 Actual training and test run completed December 6, 2026. **329/381 held-out images correct, 86.35% accuracy, macro F1 0.843.** The original targets were at least 85% accuracy and below one second per image. A randomized CPU application benchmark on Apple M5 measured **33.7 ms median and 35.2 ms p95** across 50 images after five warmups. This excludes startup and browser/HTTP overhead. Results apply to this TrashNet split. A 95% Wilson accuracy interval is 82.5–89.4%, and household-photo performance is unmeasured.
 
-**GitHub URL: pending publication. Demo video URL: pending recording.** The narrated 3–5 minute demo and 10-minute final presentation have not been recorded. The corrected blueprint also needs a five-minute narrated presentation if required for the student's course mode. Student review, revision, understanding and personal learning notes remain necessary. This package has not been submitted to Canvas.
+**GitHub repository: [https://github.com/HonestAbeLabs/waste-classifier-itai1378](https://github.com/HonestAbeLabs/waste-classifier-itai1378). Demo video URL: pending recording.** The narrated 3–5 minute demo and 10-minute final presentation have not been recorded. The corrected blueprint also needs a five-minute narrated presentation if required for the student's course mode. Student review, revision, understanding and personal learning notes remain necessary. This package has not been submitted to Canvas.
 
 ## Run the saved model
 
@@ -72,7 +72,7 @@ Next steps: collect new household photos, group by physical object, improve tras
 
 ## Milestones and risks
 
-The corrected phase sequence is blueprint, first working demo, custom training, evaluation, then package/present. Current implementation and evaluation are complete; publication and narrated recordings remain pending. This is a recovery plan prepared December 6, not a claim of work completed in earlier scheduled weeks.
+The corrected phase sequence is blueprint, first working demo, custom training, evaluation, then package/present. Current implementation and evaluation are complete, and the parent chat has published the repository. Student review and narrated recordings remain pending. This is a recovery plan prepared December 6, not a claim of work completed in earlier scheduled weeks.
 
 Risk: accuracy drops on household photos. Plan B: collect representative images and expose uncertainty/review. Risk: limited compute. Plan B: freeze the pretrained backbone and fit a small head. The local workflow uses existing hardware and open-source software with no paid API cost. No robotics dependency is required for this Tier 1 project.
 
